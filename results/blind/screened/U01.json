@@ -1,0 +1,233 @@
+{
+  "final": {
+    "budget": 6,
+    "family": "nfet_01v8_lvt",
+    "id": "dry-U01",
+    "length_um": 0.15,
+    "order": "screened",
+    "pmos_followup": false,
+    "pol": "n",
+    "pool": [
+      [
+        7,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          276.2,
+          630.1,
+          884.0
+        ],
+        "state": "ab7c679f2e384fd0f0f32523fd3bdfb14a8b928d3abd1f8049c757c3badb36cb",
+        "vd_mv": 370
+      }
+    ],
+    "width_um": 1.6
+  },
+  "initial": {
+    "budget": 6,
+    "family": "nfet_01v8_lvt",
+    "id": "dry-U01",
+    "length_um": 0.15,
+    "order": "screened",
+    "pmos_followup": false,
+    "pol": "n",
+    "pool": [
+      [
+        7,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [],
+    "width_um": 1.6
+  },
+  "requests": [
+    {
+      "id": "dry-U01",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        1110,
+        1480,
+        1850
+      ],
+      "sequence": 1,
+      "state": "ab7c679f2e384fd0f0f32523fd3bdfb14a8b928d3abd1f8049c757c3badb36cb",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": 370,
+      "vg_start_mv": 0,
+      "vg_step_mv": 10,
+      "vs_mv": 0
+    }
+  ],
+  "retrospective_audit": {
+    "covered": true,
+    "id": "dry-U01",
+    "loss": 0.0,
+    "refused": false,
+    "regret": 0.0,
+    "state": "b3a41e15de0a3f8bef7c85e383fa45c6a6f76511a3b7d5400b255433a411a6ac",
+    "truth": "single",
+    "wrong": false
+  },
+  "stop": {
+    "action": "single",
+    "active_drains_mv": [],
+    "answer": "single",
+    "certified": true,
+    "fallback_certificate_possible": false,
+    "interval_ua": [
+      797.7933333333333,
+      928.45
+    ],
+    "kind": "stop",
+    "measured_seconds": null,
+    "points": 186,
+    "primary": {
+      "action": "single",
+      "active_drains_mv": [],
+      "answer": "single",
+      "certified": true,
+      "fallback_certificate_possible": false,
+      "interval_ua": [
+        797.7933333333333,
+        928.45
+      ],
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "reason": "all feasible surfaces agree",
+      "single_certificate_possible": true,
+      "sweeps": 1,
+      "worst_loss": {
+        "abstain": 0.05,
+        "fallback": 1.0,
+        "single": 0.0
+      }
+    },
+    "proved_full_menu_refusal": false,
+    "reason": "all feasible surfaces agree",
+    "single_certificate_possible": true,
+    "state": "b3a41e15de0a3f8bef7c85e383fa45c6a6f76511a3b7d5400b255433a411a6ac",
+    "sweeps": 1,
+    "worst_loss": {
+      "abstain": 0.05,
+      "fallback": 1.0,
+      "single": 0.0
+    }
+  }
+}

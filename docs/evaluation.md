@@ -33,6 +33,12 @@ All robust comparisons use the same certificate and budget. The only mandatory f
 
 For ELR the slope divided by the low drain voltage is beta. With overdrive u = max(gate minus threshold, 0) and x = min(u, drain), predict beta times x times (u minus x/2). This is a deliberately simple textbook baseline. It does not reimplement the 77 K BSIM4 extraction paper. The standard and guarded variants expose the difference between ordering by a fit and trusting that fit.
 
+## Cost of a justified refusal
+
+[The stronger criterion](full-verdict.md) requires the same single, fallback or ambiguous verdict that a full consistent transcript would give. The two additional orders `screened` and `polarity` discard biases with no possible remaining witness. The polarity-specific first biases were chosen after seeing the archive. The `decision` order above is the original trained policy. The stronger comparison has a separate [set of traces](../results/identification/replays.json), [cost summaries](../results/identification/summary.csv) and [proofs](../results/identification/certificates.json). The 44 additional 77 K circuit tests are distinct from the original 2,376. Both screened orders follow exactly the tested decision paths at 4 K.
+
+In every feasible result, `worst_loss` reports the largest loss of each action over the final capacity interval. A separate [price analysis](../results/sensitivity/prices.csv) holds the acquisition paths fixed and allows a terminal action when its worst regret is strictly below the refusal charge. At charge 0.05, this yields four extra choices in MPW-5 and two at 77 K. The extra choices carry positive worst-case regret. The default rule continues to require sign agreement.
+
 ## Reading the outputs
 
 - Error among decisions divides wrong nonrefusals by the number decided. Refusals include infeasibility. Mean design regret excludes refusals. Mean charged loss adds a fixed 0.05 per refusal and divides by all cases. A threshold is never moved after an individual reveal.
@@ -41,4 +47,6 @@ For ELR the slope divided by the low drain voltage is beta. With overdrive u = m
 - The oracle sees all transfer columns only after replay. An absent certificate is reported as null. The per-case bound applies to robust decisions. There is no positive lower bound on the price of always refusing. The average excess excludes ambiguous outcomes and the point estimator.
 - `sweeps` is a count. `points` charges 181 readings per NIST sweep and 186 per 77 K sweep. Duration is null. Simulator execution and downloads are not device acquisition time. No wall-clock gain is inferred.
 - `results/uta/stress.csv` separates frozen historical data with a shifted test device from rescaling and retraining on the entire archive. The independent-file reference is fixed in both scenarios. Threshold and budget sensitivity analyses reuse the same records. No additional sample size is claimed.
-- The choices of class, bias points, tolerances and design threshold are retrospective. These are paired archive results, not a randomized prospective study. The [blind protocol](../blind/PROTOCOL.md) fixes proposed new-cohort criteria.
+- [Selection by polarity](../results/sensitivity/selection.csv) compares qualifying devices with those actually selected. Every qualifying pMOS in the three cryogenic cohorts is refused. The [extra-probe analysis](../results/sensitivity/extra_probe.csv) reuses sealed outcomes after scoring to propose candidate drain biases. It gives no independent estimate of actual transfer yield.
+- The [full-trace audit](../results/fulltrace/records.csv) uses every signed gate reading, including zero gate, to recompute order bounds and joint feasibility with the same bands. It is a diagnostic of a stricter model. All NIST verdicts agree. The five conflicts at 77 K occur on the 10 mV column.
+- The choices of class, bias points, tolerances and design threshold are retrospective. The comparisons pair archived records. The [blind protocol](../blind/PROTOCOL.md) fixes proposed new-cohort criteria.

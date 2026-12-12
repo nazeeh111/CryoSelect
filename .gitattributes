@@ -1,0 +1,4 @@
+# The blind protocol binds source bytes and the replay validates card text.
+* text=auto eol=lf
+*.pdf binary
+*.gz binary

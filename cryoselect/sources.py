@@ -36,16 +36,25 @@ def verify(file, expected, git=False):
     return data
 
 
-def fetch_nist(directory):
+def fetch_nist(directory, archive=None):
     directory.mkdir(parents=True, exist_ok=True)
     for name, expected in NIST.items():
         target = directory / name
         if target.exists():
             verify(target, expected)
             continue
-        url = "https://data.nist.gov/od/ds/mds2-2997/" + quote(name)
-        with urlopen(url, timeout=180) as response:
-            data = response.read(55_000_000)
+        if archive is None:
+            url = "https://data.nist.gov/od/ds/mds2-2997/" + quote(name)
+            with urlopen(url, timeout=180) as response:
+                data = response.read(55_000_000)
+        else:
+            # Read only the three allowlisted members, never extract paths
+            # supplied by the NIST shopping-cart container.
+            with zipfile.ZipFile(archive) as src:
+                matches = [f for f in src.infolist() if Path(f.filename).name == name]
+                if len(matches) != 1 or matches[0].file_size > 55_000_000:
+                    raise ValueError(f"missing, duplicate or oversized NIST entry {name}")
+                data = src.read(matches[0])
         if digest(data) != expected:
             raise ValueError(f"NIST download failed digest check for {name}")
         with target.open("xb") as stream:
@@ -69,7 +78,7 @@ def uta_hashes(lock):
     return result
 
 
-def fetch_uta(directory, lock):
+def fetch_uta(directory, lock, archive=None):
     expected = uta_hashes(lock)
     missing = []
     for path, sha in expected.items():
@@ -79,9 +88,10 @@ def fetch_uta(directory, lock):
             missing.append(path)
     if not missing:
         return
-    url = f"https://codeload.github.com/{UTA}/zip/{REV}"
-    with urlopen(url, timeout=180) as response:
-        archive = io.BytesIO(response.read(25_000_000))
+    if archive is None:
+        url = f"https://codeload.github.com/{UTA}/zip/{REV}"
+        with urlopen(url, timeout=180) as response:
+            archive = io.BytesIO(response.read(25_000_000))
     with zipfile.ZipFile(archive) as src:
         prefix = UTA.split("/")[-1] + "-" + REV + "/"
         for path in missing:
@@ -116,15 +126,15 @@ def geometry(folder):
     return m[1], float(m[3].replace("p", ".")), float(m[2].replace("p", "."))
 
 
-def read_csv(content, polarity, file):
+def read_csv(content, polarity, file, *, stop_mv=1850, step_mv=10):
     """Check axis order and actual bias, even when a name looks right."""
     m = re.fullmatch(r"idv([dg])_V([gd])(-?[\dp.]+)\.csv", file)
-    if not m or m[1] == m[2]:
+    if not m or m[1] == m[2] or polarity not in ("n", "p"):
         raise ValueError("invalid curve name")
     sign = 1 if polarity == "n" else -1
     fixed = round(sign * 1000 * float(m[3].replace("p", ".")))
     rows = csv.reader(io.StringIO(content.decode("ascii")))
-    if [v.strip() for v in next(rows)] != ["Vd_src", "Vg_src", "Id", "Ig"]:
+    if [v.strip() for v in next(rows, [])] != ["Vd_src", "Vg_src", "Id", "Ig"]:
         raise ValueError("unexpected header")
     readings = []
     for i, row in enumerate(rows):
@@ -132,10 +142,10 @@ def read_csv(content, polarity, file):
         if not all(map(math.isfinite, (d, g, drain, gate))):
             raise ValueError("non-finite CSV")
         a, b = (d, g) if m[1] == "d" else (g, d)
-        if abs(a * sign * 1000 - i * 10) > 1e-6 or abs(b * sign * 1000 - fixed) > 1e-6:
+        if abs(a * sign * 1000 - i * step_mv) > 1e-6 or abs(b * sign * 1000 - fixed) > 1e-6:
             raise ValueError(f"unexpected CSV grid at row {i + 2} of {file}")
         readings.append(sign * drain * 1e6)
-    if len(readings) != 186:
+    if (len(readings) - 1) * step_mv != stop_mv:
         raise ValueError("incomplete sweep")
     return m[1], fixed, readings
 

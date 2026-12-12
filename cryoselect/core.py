@@ -7,7 +7,42 @@ not rectified. Source and body are at the same potential.
 
 import math
 from dataclasses import dataclass
+from fractions import Fraction
+from functools import lru_cache
 from itertools import combinations
+
+
+@lru_cache(maxsize=65536)
+def _endpoints(absolute, relative, cap, y):
+    # For the declared grid, every endpoint is an integer multiple of
+    # 1/200 uA. Form this integer before rounding to a float. Computing
+    # y +/- (a + r*abs(y)) in binary can turn a shared endpoint into a gap.
+    if absolute == 0.25 and relative == 0.05 and abs(y) <= 10000:
+        q = round(10 * y)
+        if q / 10 == y:
+            return max(0.0, (20 * q - 50 - abs(q)) / 200), min(cap, (20 * q + 50 + abs(q)) / 200)
+    # Other decimal inputs and the unrounded diagnostic use a rational
+    # calculation before the single conversion for display and storage.
+    x = Fraction(str(y))
+    radius = Fraction(str(absolute)) + Fraction(str(relative)) * abs(x)
+    return float(max(0, x - radius)), float(min(Fraction(str(cap)), x + radius))
+
+
+@lru_cache(maxsize=65536)
+def normalized(current, weight):
+    """Preserve decimal threshold ties such as 0.3 / 0.1 == 3."""
+    if weight in (1.0, 0.25):
+        return current / weight
+    return float(Fraction(str(current)) / Fraction(str(weight)))
+
+
+def unique_object(pairs):
+    result = {}
+    for key, value in pairs:
+        if key in result:
+            raise ValueError(f"duplicate JSON key {key}")
+        result[key] = value
+    return result
 
 
 def number(x):
@@ -36,8 +71,7 @@ class Spec:
 
     def __post_init__(self):
         if self.available and (
-            len(self.available) < 2
-            or any(type(v) is not int or v not in self.drains for v in self.available)
+            any(type(v) is not int or v not in self.drains for v in self.available)
             or tuple(sorted(set(self.available))) != self.available
         ):
             raise ValueError("menu must be a strictly increasing subset of drain knots")
@@ -73,21 +107,20 @@ class Spec:
         )
 
     def capacity(self, grid):
-        return min(grid[i][j] / w for i, j, w in self.modes)
+        return min(normalized(grid[i][j], w) for i, j, w in self.modes)
 
     def interval(self, y):
         if not number(y):
             raise ValueError("reading must be finite")
-        radius = self.absolute + self.relative * abs(y)
-        return max(0.0, y - radius), min(self.cap, y + radius)
+        return _endpoints(self.absolute, self.relative, self.cap, y)
 
 
 @dataclass
 class Box:
     lower: list
     upper: list
-    lo: float
-    hi: float
+    lo: float | None
+    hi: float | None
     status: str
 
     def center(self):
@@ -181,3 +214,46 @@ def assess(spec, box, reference):
         loss=spec.refusal if refused else regret,
         covered=box.lo is not None and box.lo <= reference <= box.hi,
     )
+
+
+def advice(spec, box, *, request=None, point_only=False, proved_refusal=False):
+    """Turn an identification interval into the next action and regret bounds.
+
+    The primary rule requires unanimous feasibility. The price of refusal is
+    reported for transparency, not used to override a missing certificate.
+    """
+    valid = box.status != "mismatch"
+    definite = box.status in ("single", "fallback")
+    if request is not None and (request not in spec.menu or box.status != "ambiguous"):
+        raise ValueError("only an unresolved decision can request a menu column")
+    if proved_refusal and (box.status != "ambiguous" or request is not None):
+        raise ValueError("only an ambiguous stopped interval can be a proven refusal")
+    if point_only and definite:
+        return dict(
+            action=box.status,
+            certified=False,
+            worst_loss=None,
+            reason="point estimate without an uncertainty certificate",
+        )
+    risk = None
+    if valid:
+        risk = dict(
+            single=min(1.0, max(0.0, 1.0 - box.lo / spec.target)),
+            fallback=min(1.0, max(0.0, box.hi / spec.target - 1.0)),
+            abstain=spec.refusal,
+        )
+    if definite:
+        action = box.status
+        reason = "all feasible surfaces agree"
+    elif request is not None:
+        action = "measure"
+        reason = "interval straddles the requirement"
+    elif proved_refusal:
+        action = "abstain"
+        reason = "all feasible full-menu continuations still straddle the requirement"
+    else:
+        action = "abstain"
+        reason = (
+            "no jointly feasible surface" if not valid else "ambiguous at the acquisition limit"
+        )
+    return dict(action=action, certified=definite, worst_loss=risk, reason=reason)

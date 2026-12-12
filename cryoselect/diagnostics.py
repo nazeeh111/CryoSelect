@@ -90,8 +90,17 @@ def coverage(cases, raw, spec=Spec()):
 
 def main(source, out, spice):
     out.mkdir(parents=True, exist_ok=True)
-    devices = inventory_uta(source, Path("data/uta_blobs.txt"), Path(".work/diagnostics"))
     cases, _ = inputs(Path("data"))
+    offgrid = interior(cases, out, spice)
+    if any(
+        (m["capacity_ua"] >= 1000) != (name == "early") for name, m in offgrid["models"].items()
+    ):
+        raise ValueError("missing reversal at the interior voltage")
+    save(out / "posthoc.json", posthoc(Spec(), cases))
+    if source is None:
+        save(out / "offgrid.json", offgrid)
+        return
+    devices = inventory_uta(source, Path("data/uta_blobs.txt"), out / "reconstructed")
     raw = {
         d["code"]: {g: dict(zip(range(0, 1860, 10), v, strict=False)) for g, v in d["rows"].items()}
         for d in devices.values()
@@ -103,8 +112,6 @@ def main(source, out, spice):
         for k in ("covered_modes", "all_modes", "covered_knots", "all_knots"):
             totals[row["method"]][k] += row[k]
     save(out / "coverage.json", totals)
-    save(out / "posthoc.json", posthoc(Spec(), cases))
-    offgrid = interior(cases, out, spice)
     offgrid["nominal_held_out_ua"] = round(raw["U01"][1850][550], 5)
     save(out / "offgrid.json", offgrid)
 
@@ -113,7 +120,7 @@ if __name__ == "__main__":
     import argparse
 
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("source", type=Path)
+    p.add_argument("source", type=Path, nargs="?", help="77 K data for additional held-out checks")
     p.add_argument("--out", type=Path, default=Path(".work/details"))
     p.add_argument("--spice", action="store_true")
     args = p.parse_args()

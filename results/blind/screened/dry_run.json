@@ -1,0 +1,324 @@
+{
+  "order": "screened",
+  "prospective": false,
+  "results": [
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U01",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U02",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U03",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U04",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U05",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U06",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U07",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        370
+      ],
+      "id": "U08",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -740,
+        -370,
+        -1480,
+        -1110,
+        -1850
+      ],
+      "id": "U09",
+      "loss": 0.05,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": true,
+      "refused": true,
+      "status": "ambiguous",
+      "sweeps": 5,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -740,
+        -370,
+        -1480
+      ],
+      "id": "U10",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 3,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U11",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U12",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480,
+        -370,
+        -1110,
+        -1850
+      ],
+      "id": "U13",
+      "loss": 0.05,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": true,
+      "refused": true,
+      "status": "ambiguous",
+      "sweeps": 4,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U14",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U15",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U16",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U17",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U18",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U19",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U20",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U21",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "drains_mv": [
+        -1480
+      ],
+      "id": "U22",
+      "loss": 0.0,
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    }
+  ],
+  "source": "UTA77 archive"
+}

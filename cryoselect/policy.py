@@ -5,7 +5,7 @@ from functools import lru_cache
 from itertools import permutations
 from statistics import mean
 
-from .core import Box, bounds, number
+from .core import Box, bounds, normalized, number
 
 METHODS = (
     "grid",
@@ -26,16 +26,29 @@ def token(spec, drain, readings):
         return -2
     if proof.status == "fallback":
         return -1
-    return sum(1 << i for i, j, w in spec.modes if proof.lower[i][j] >= spec.target * w)
+    return sum(1 << i for i, j, w in spec.modes if normalized(proof.lower[i][j], w) >= spec.target)
 
 
 def catalogue(spec, donors):
     """Each donor is an acquisition-only mapping. Exclude inconsistent donors."""
-    return tuple(
-        tuple(token(spec, d, cols[d]) if d in spec.menu else -2 for d in spec.drains)
-        for cols in donors
-        if bounds(spec, cols).status != "mismatch"
-    )
+    rows = []
+    for cols in donors:
+        if set(cols) != set(spec.menu):
+            raise ValueError("donor has a different acquisition menu")
+        frozen = tuple(tuple(cols[d]) for d in spec.menu)
+        row = _symbols(spec, frozen)
+        if row is not None:
+            rows.append(row)
+    return tuple(rows)
+
+
+@lru_cache(maxsize=4096, typed=True)
+def _symbols(spec, values):
+    """Cache a training record by its numeric inputs, never by its identifier."""
+    cols = dict(zip(spec.menu, values, strict=True))
+    if bounds(spec, cols).status == "mismatch":
+        return None
+    return tuple(token(spec, d, cols[d]) if d in spec.menu else -2 for d in spec.drains)
 
 
 def space_filling(drains):
@@ -220,7 +233,7 @@ def run(method, spec, reveal, pool=(), budget=None):
                 for i, j, w in spec.modes
                 if spec.drains[j] in spec.menu
                 and spec.drains[j] not in seen
-                and box.lower[i][j] < w * spec.target
+                and normalized(box.lower[i][j], w) < spec.target
             ]
             d = min(pending)[1] if pending else next_sweep(method, spec, seen, pool)
         else:

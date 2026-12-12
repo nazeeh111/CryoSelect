@@ -1,0 +1,838 @@
+% PDFLaTeX-compatible source. Graphics and references are self-contained.
+\documentclass[11pt,letterpaper]{article}
+\usepackage[letterpaper,left=1.02in,right=1.02in,top=0.94in,bottom=1.04in,footskip=29pt]{geometry}
+\usepackage{amsmath,booktabs,graphicx}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{pdftitle={How many cryogenic MOSFET sweeps certify a DC design decision?},pdfauthor={}}
+\urlstyle{same}
+\setlength{\parskip}{3.2pt plus 0.6pt}
+\setlength{\parindent}{0pt}
+\setlength{\abovedisplayskip}{7pt}
+\setlength{\belowdisplayskip}{7pt}
+\setlength{\textfloatsep}{11pt}
+\setlength{\intextsep}{11pt}
+\setlength{\abovecaptionskip}{5pt}
+\setlength{\emergencystretch}{1.6em}
+\renewcommand{\arraystretch}{1.13}
+\newcommand{\ua}{\,\mu\mathrm{A}}
+\newcommand{\mv}{\,\mathrm{mV}}
+\newcommand{\volt}{\,\mathrm{V}}
+\newcommand{\kohm}{\,\mathrm{k}\Omega}
+\newcommand{\um}{\,\mu\mathrm{m}}
+
+\newcommand{\one}{\mathbf{1}}
+\newcommand{\eqcase}[1]{\textsf{#1}}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{\nolinkurl{#1}}}
+\newcommand{\qedmark}{\hfill\rule{5.5pt}{5.5pt}}
+\newtheorem{prop}{Proposition}
+\newtheorem{thm}{Theorem}
+\raggedbottom
+\title{How many cryogenic MOSFET sweeps certify a DC design decision?}
+\author{}
+\date{}
+\begin{document}
+\begin{center}
+{\LARGE\bfseries How many cryogenic MOSFET sweeps\\[3pt]
+certify a DC design decision?\par}
+\end{center}
+\begin{abstract}
+How many transfer sweeps establish whether a single transistor meets
+three DC load constraints? We bound the decision over monotone current
+surfaces with bounded observation errors. Two extreme completions also
+determine whether \emph{any} remaining measurement could settle an
+ambiguity. We derive an exact cost certificate for each realized record
+and a matching three-sweep worst case for independent crossing tests.
+On two nominal 4\,K SKY130 dies, the planner used 32 and 333 sweeps
+against lower bounds of 31 and 309. It refused 6 of 25 and 63 of 246
+records, including every qualifying pMOS. In a separate 77\,K study the
+screened policy used 31 sweeps for 22 records. A retrospective polarity
+rule attained the lower bound of 28, with one sweep per decision and
+four to justify each of two refusals. The decisions agreed with separately
+measured output curves. A simulated gain shift caused errors even under
+dense acquisition. Prospective reliability remains untested.
+\end{abstract}
+
+\section{The choice and its physical meaning}
+Consider a pull device with body and source tied together. At a given gate
+bias, a resistor connects its drain to a supply of magnitude \(V_S\).
+Measure voltages relative to the source and use positive magnitudes \(g,d\).
+Write \(F(g,d)\) for drain current directed into an nMOS or out of a pMOS,
+retaining signed measurement offsets. For a pull resistance \(R\), the load
+delivers \((V_S-d)/R\). A continuous nondecreasing device current with
+\(F(g,0)=0\) intersects this decreasing line exactly once. The output magnitude
+is at most \(d_i\) precisely when
+\begin{equation}
+   F(g_i,d_i)\ \ge\ (V_S-d_i)/R = w_i T .
+   \label{eq:load}
+\end{equation}
+The cell must pass all three modes to be used alone. Otherwise the design
+takes a fallback route, whose implementation is outside this test. The common
+demand is \(T=100\ua\), with \(w=(1/4,3/4,1)\).
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrll@{}}
+\toprule
+Study & \(V_S\) (V) & \(R\) (k\(\Omega\)) & Gates \(g_i\) (V) & Limits \(d_i\) (V) \\
+\midrule
+NIST & 1.80 & 16.0 & 1.20, 1.50, 1.80 & 1.40, 0.60, 0.20 \\
+77 K & 1.85 & 14.8 & 1.11, 1.48, 1.85 & 1.48, 0.74, 0.37 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+These retrospective load lines place each reference reading on an output
+grid in the archives \cite{nist,beall}. We estimate the number of \emph{whole}
+transfer sweeps needed for this specific test. Changing the load, admissible
+curves or accessible biases changes the question.
+
+Beall et al.\ \cite{beall} fitted isothermal BSIM4 models and reported
+systematic low-drain deviations for pMOS. A curve fit can be useful
+across many biases yet leave a particular load decision unresolved.
+We therefore evaluate the design choice and curve errors separately.
+
+\clearpage
+\section{Inventory and separation of the measurements}
+The starting point is the NIST record mds2-2997 \cite{nist}. Its three
+distribution files were checked against the catalogue SHA-256 digests. The
+archives contain 1,110 files. Of these, 812 are transistor DC files forming
+406 pairs of transfer and output measurements. Parsing the current column by
+name gives 9,346 sweep blocks with 1,400,298 readings. The column order changes
+across files. The chip, module, pins, family, width, length, multiplicity
+when available, terminal biases and measurement direction are retained.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrrrl@{}}
+\toprule
+Source & Pairs & Used & \(I_D\)--\(V_G\) & Output step and population \\
+\midrule
+ETest, 4 K &114&25&181&25 mV, five 1.8 V families\\
+MPW-5, 4 K &287&246&181&20 mV, four 1.8 V families\\
+MPW-5, RT &5&4&181&20 mV, reference only\\
+\midrule
+77 K study &\multicolumn{1}{c}{---}&22&186&10 mV, nMOS and pMOS LVT\\
+\bottomrule
+\end{tabular}
+\caption{Inventory before pooling. The fourth column counts readings per
+eligible transfer sweep. The last study groups CSV files by folder.
+RT denotes the source's room-temperature label.}
+\label{tab:source}
+\end{table}
+
+\textbf{ETest.} The commercial die was characterized in March 2022. The
+1.8 V groups contain five devices each of standard and low-threshold (LVT)
+nMOS, and standard, LVT and high-threshold pMOS. The other 89 keys are
+native or higher-voltage families. Their different devices and bias schedules
+are retained in the inventory only.
+
+\textbf{MPW-5.} The custom die was measured in November 2023. In the supplied
+module workbook, a section offset and column number identify a module. The
+adjacent source and drain pins identify a position. This maps each measured
+site to a width and length without consulting current. Of 288 relevant
+positions one has a disconnected gate (17\_6) and no files. Site 23\_4 carries
+an issue flag and is excluded. The remaining core sample has 80 standard nMOS,
+55 LVT nMOS, 71 standard pMOS and 40 LVT pMOS. Forty native devices are
+outside scope. Ring-oscillator temperatures do not label these transistors.
+
+\textbf{Eligible biases.} Both NIST dies have transfer sweeps at drain
+magnitudes 0.10 and \(1.80\volt\) with 10 mV gate increments. The 4 K label
+describes the chuck environment. Only zero source and body bias is used.
+Other body conditions, including opposite-sign offsets, remain separate.
+An entire output family is sealed on each specimen.
+
+\textbf{Independent study.} Beall et al.\ \cite{beall,uta} measured LVT
+devices at 77 K. We verified 242 CSV files against their Git blob IDs. Each
+of eight nMOS and fourteen pMOS folders has six transfer sweeps at
+\(d=0.01,0.37,0.74,1.11,1.48,1.85\volt\) and five output sweeps.
+The folders encode 21 distinct polarity--geometry groups. Two pMOS folders
+label \(W/L=1.6/0.35\um\) with different currents. They share a holdout
+fold. We keep the studies and the two NIST dies separate throughout.
+
+\clearpage
+\section{A decision certificate with a refusal option}
+For one record and temperature, take the grid of gate and drain magnitudes
+that contains the queried and required knots. The model is a table \(F\)
+with entries in \([0,M]\), \(M=10\,\mathrm{mA}\), nondecreasing in each
+coordinate. A behavioral circuit can interpolate the table. Inferences below
+apply to grid entries, including \emph{unobserved} compliance knots. The
+archive's gate sweeps are indivisible actions. At each selected drain the
+main estimator uses three drain-current readings,
+one at each \(g_i\). All readings of that sweep are charged. Section~\ref{sec:selection}
+also checks complete gate traces.
+
+Define normalized capacity, the ideal choice, and the design regret by
+\begin{align}
+ C(F)&=\min_i F(g_i,d_i)/w_i, &
+ a^*(F)&=\one\{C(F)\ge T\}, \label{eq:cap}\\
+ \ell(a,F)&=\one\{a\ne a^*(F)\}\min\{1,|C(F)/T-1|\},
+ && a\in\{0,1\}. \label{eq:loss}
+\end{align}
+One denotes use of the single cell. A refusal has a separate charge
+\(\ell(\bot,F)=0.05\). This price makes comparisons explicit. Our policy
+requires agreement on the sign even at a small regret. It does not minimize
+an unconstrained sum of regret, refusal and sweep cost. This distinction
+matters in selective decisions \cite{chow}.
+
+\textbf{Reading model.} At a measured node \(x\), let \(y_x\) be the
+sign-corrected drain current rounded to \(0.1\ua\). Intersect \([0,M]\)
+with the band
+\begin{equation}
+    [a_x,b_x]=[y_x-e_x,y_x+e_x],\qquad
+    e_x=0.25\ua+0.05|y_x|.
+    \label{eq:band}
+\end{equation}
+The absolute allowance combines \(0.1\ua\) instrumentation, \(0.05\ua\)
+rounding and \(0.1\ua\) discrepancy. The relative terms are 1\% gain and
+4\% discrepancy. Beall et al.\ report a 100 nA noise floor. The allocations
+are assumptions. Neither instrument has a demonstrated simultaneous error
+bound here. Errors may be correlated. We test the effect of larger errors.
+
+\begin{prop}[Sharp order bounds]
+For node order \(x\preceq z\) given by both coordinates and observed nodes
+\(S\), let
+\begin{align}
+ L(z)&=\max\bigl(\{0\}\cup\{a_x:x\in S,\ x\preceq z\}\bigr),\\
+ U(z)&=\min\bigl(\{M\}\cup\{b_x:x\in S,\ z\preceq x\}\bigr).
+\end{align}
+A fit exists exactly when \(L\le U\) everywhere. Its attainable capacity
+range is then \([C(L),C(U)]\).
+\end{prop}
+\textit{Proof.} As in isotone extension \cite{isotone}, every feasible table lies between the envelopes. Moving
+up the order adds predecessors and removes successors, so both envelopes
+are monotone. When they do not cross, both satisfy every observation.
+Capacity is monotone and continuous along their feasible convex combinations.
+This proves the claim.\qedmark
+
+Accept if \(C(L)\ge T\), take the fallback if \(C(U)<T\), otherwise continue
+or refuse. An empty set is a separate mismatch refusal. Adaptive stopping
+preserves this implication on the event that all bands contain the same
+admissible surface. No confidence level is implied.
+
+\clearpage
+\section{The cost of identification}
+\textbf{A realized lower bound.} Fix a consistent full transcript and assign
+each sweep \(s\) a positive cost \(c_s\). Its passing set \(P_s\) contains
+the modes whose required current is reached by a lower endpoint at a
+predecessor within \(s\). Let \(B_s=1\) when an upper endpoint at a successor
+is strictly below some mode's requirement. With \(I\) the set of modes, the
+least cost of a certificate on this transcript is
+\begin{equation}
+ b_*=\min\left\{\min_{A:\,\cup_{s\in A} P_s=I}\ \sum_{s\in A}c_s,\quad
+                    \min_{s:B_s=1}c_s\right\}.
+ \label{eq:cover}
+\end{equation}
+Empty minima are infinite. The two tests suffice by order. If neither
+holds on the acquired subset, \(L\) fails a mode while \(U\) passes all
+modes. Hence no universally correct decision can cost less on this transcript.
+Enumeration is exact for our menus. This oracle sees the full transcript
+only \emph{after} replay. An infinite bound means even the full menu cannot
+decide. It does not lower-bound the price of refusing.
+
+\begin{thm}[Independent crossings]
+Suppose \(k\) target gates increase strictly while their compliance voltages
+decrease strictly. Every target column is available separately at cost \(c_i\).
+With exact observations the worst-case cost of a zero-error, nonrefusing
+policy on the monotone class is \(\sum_i c_i\). With uniform wrong-choice
+probability at most \(\alpha\) and refusal probability at most \(\rho\), there
+is an instance with expected cost at least
+\((1-2\alpha-\rho)_+\sum_i c_i\).
+\end{thm}
+\textit{Proof.} The targets \(z_i\) are mutually incomparable. Choose
+\(0<\eta<1\) small enough that \((1+\eta)T\max_i w_i<M\). Set
+\[
+ F_+(z)=\max\left(\{0\}\cup
+       \{(1+\eta)Tw_i:z_i\preceq z\}\right).
+\]
+At any subset of targets independently replace the current by
+\((1-\eta)Tw_i\). Each strict predecessor has zero current, and each strict
+successor retains at least the original good value. Thus each replacement is
+monotone and changes just one column. On the all-good table, skipping a target
+leaves its single-flip alternative indistinguishable. Buying all target
+columns attains the bound.
+
+For a randomized rule, use the same random seed on the all-good instance
+and its \(i\)-th flip. Accepting and skipping \(i\) on the former has
+probability at most \(\alpha\), since those paths are wrong on the latter.
+Acceptance on the former has probability at least \(1-\alpha-\rho\).
+Sum the resulting purchase probabilities times costs.\qedmark
+
+This construction embeds the conjunction of \(k\) hidden bits in a
+measurement problem. In stochastic Boolean function evaluation
+\cite{sbfe}, one typically minimizes expected testing cost under an input
+distribution. Our lower bound uses distinguishability on a fixed instance.
+
+The lower bound remains valid when exact readings are one allowed noise
+realization. A matching upper bound with noise requires that direct bands
+separate their respective thresholds. The construction with \(k=3\) and
+\(\eta=0.2\) has eight states. Exhaustive replay buys three sweeps in the
+worst case. The coupling is specific to the action menu. Statistical
+information bounds for repeated stochastic samples address a different
+experiment \cite{kaufmann}.
+
+\clearpage
+\section{Can extra sweeps ever settle a refusal?}
+\label{sec:completion}
+A designer may want to know whether exhausting the allowed menu could
+help. We therefore impose a stronger task. On \emph{every feasible full
+transcript} return the verdict that the complete menu would give.
+The options are single, fallback and ambiguous. We exclude full transcripts with an empty
+model class. No partial observation can guarantee detection of an arbitrary
+violation at an unobserved node.
+
+Let \(\mathcal Y\) be the signed grid of \(0.1\ua\) reports between
+\(-M\) and \(M\), inclusive. The clipped band endpoints \(a(y),b(y)\)
+in (\ref{eq:band}) are nondecreasing. Every latent current in \([0,M]\)
+lies in some band. Allow all combinations of reports consistent with one
+monotone table. There is no additional joint constraint on errors.
+
+\begin{prop}[Identification of an unavoidable refusal]
+Keep a feasible prefix fixed. At each unobserved \emph{purchasable} node
+\(x\), form the high and low reports
+\begin{align}
+ y^+(x)&=\max\{y\in\mathcal Y:a(y)\le U(x)\},\\
+ y^-(x)&=\min\{y\in\mathcal Y:b(y)\ge L(x)\}.
+\end{align}
+Some completion certifies a single cell exactly when appending all high
+reports does. Some completion certifies fallback exactly when appending
+all low reports does. An ambiguous prefix proves that the full menu is
+ambiguous if and only if both tests fail.
+\end{prop}
+\textit{Proof.} Some band contains \(U(x)\). Increasing its report to the
+largest one whose lower endpoint is at most \(U(x)\) preserves containment
+by monotonicity of the upper endpoint. Thus the high reports jointly admit
+\(U\). Likewise, the low reports admit \(L\). Every other feasible report
+lies between these limits since its underlying current lies between \(L\)
+and \(U\). Increasing reports only raises the two order envelopes. Hence
+the high completion maximizes the lower capacity and the low completion
+minimizes the upper capacity.\qedmark
+
+\textbf{Cost including ambiguity.} On a realized ambiguous transcript,
+enumerate subsets by increasing cost. The first subset with neither
+certificate possible gives the minimum cost of proving ambiguity. Each
+cheaper subset has a feasible extension with a different verdict. On a
+decisive transcript (\ref{eq:cover}) still applies. Indeed if the prefix
+straddles demand, its two extremal tables both admit complete reports.
+Choosing the cell would fail on the low table and fallback would fail
+on the high one. This proves both lower bounds for the stronger task.
+
+\textbf{Screening requests.} Retain a column if its high reports can
+certify a missing mode of a possible pass, or if its low reports can
+certify a possible failure. Every new witness in any feasible deciding
+continuation must come from a retained column, by (\ref{eq:cover}).
+While a verdict can still change, at least one such column exists.
+Recompute after each purchase and stop when none remains. This finite
+procedure can prove ambiguity without exhausting the menu. It assumes
+the unobserved reports would be jointly feasible.
+
+\clearpage
+\section{Planning and evaluation}
+The policy learns how to \emph{order} the sweeps. A certificate alone
+determines when the designer may act. This separates the role of a prior in
+experiment selection from the role of the observations in certification.
+This approach is related to decision-region identification and active learning
+\cite{golovin,javdani}.
+
+\textbf{Finite decision tree.} Each historical transfer column produces
+either a failure symbol or the bit mask \(P_s\) in (\ref{eq:cover}).
+Exclude inconsistent training tables. At a nonterminal prefix let \(A\)
+be the modes already certified, \(D\) the available unused columns and
+\(H\) the historical records whose symbols match the observed prefix.
+If any unresolved mode can still be measured directly, let \(J\) contain
+those direct columns. Otherwise take \(J=D\). With unit costs and nonempty
+\(H\), minimize
+\begin{equation}
+ V(A,D,H)=\min_{s\in J}\left[
+ 1+\sum_{p\ne\mathrm{fail}}\frac{|H_{s,p}|}{|H|}
+ V(A\cup p,D\setminus\{s\},H_{s,p})\right].
+ \label{eq:bellman}
+\end{equation}
+Here \(H_{s,p}\) is the nonempty subset with symbol \(p\) on \(s\).
+Continuation costs vanish on failure, complete coverage or exhaustion.
+Induction on \(|D|\) proves optimality for this restricted empirical tree
+at full budget. Break ties toward lower drain voltage. An unseen history
+uses the first unresolved direct test or the nearest remaining column.
+Recheck joint feasibility on the actual readings after every step. A smaller
+budget truncates the policy. The normalized masks do not encode uncertainty
+about other test conditions or future fabrication lots.
+
+\textbf{Grouping.} Before a trial, remove every record sharing its polarity,
+width and length from the same family, study and temperature. Only transfer
+summaries from this remaining group enter \(H\). The two NIST dies never
+train each other. In a separate temperature check the four RT records are
+withheld together and only MPW-5 cold records of the same family and other
+dimensions train the order. There are no RT donor currents. After acquisition,
+the evaluator reads the separately swept output current at every required
+\((g_i,d_i)\) and computes a nominal \(C_{\rm ref}\). No such output value
+enters a policy, a fitted device card or a stopping test.
+
+\textbf{Comparators.} The endpoint grid starts at the lowest drain, takes
+the highest, then maximizes distance from acquired columns. A direct grid
+starts at 0.37, 1.48 and 0.74 V for the 77 K study. The trained fixed order
+minimizes total donor cost over all permutations. Uncertainty sampling
+maximizes \(\sum_i[U(g_i,d)-L(g_i,d)]^2\), breaking ties toward the central
+index and then lower voltage. Dense characterization takes every permitted
+transfer sweep, withholding the output curves as for every other policy.
+
+For a standard extraction baseline we take the maximum-slope local linear
+extrapolation (ELR) \cite{ortiz} on the lowest-drain trace. Use 11 consecutive
+samples at every interior window, take the tangent intercept minus \(d/2\)
+as \(V_t\), and the slope divided by \(d\) as \(\beta\). With
+\(u=(g-V_t)_+\) and \(x=\min(u,d)\), predict \(\beta x(u-x/2)\), capped
+at \(M\). The point estimator decides immediately. A guarded variant uses
+the fit to prioritize unresolved direct tests, retaining order certificates
+and using the endpoint grid when no direct test is available.
+
+\clearpage
+\section{Competing fits and an experiment that distinguishes them}
+\label{sec:fits}
+\textbf{NIST, 4 K.} Consider the standard nMOS ETest site
+\texttt{8392\_11\_12}, \(W=0.42\um\), \(L=0.15\um\).
+At the three design gates the low-drain currents round to
+\((36.4,62.8,77.4)\ua\). The high-drain values round to
+\((97.9,181.5,261.3)\ua\). Equation~(\ref{eq:band}) leaves
+\(C\in[73.28,254.44]\ua\) with outward rounding. Treating the six
+rounded observations as exact would still leave \([77.4,242]\ua\).
+
+A stronger witness retains all 362 measured values in these two sweeps.
+At each positive gate use the midpoints of the sharp endpoint envelopes
+based on the unrounded readings and (\ref{eq:band}). Anchor the zero gate
+at zero after checking its bands. Call the resulting gate curves \(f_0,f_1\).
+Between the two drain endpoints take
+\begin{equation}
+ F(g,d)=(1-q(d))f_0(g)+q(d)f_1(g).
+\end{equation}
+Linearly interpolate \(q\) at drains \(0.1,0.2,0.6,1.4,1.8\volt\).
+Choose \(q=(0,.02,.15,.65,1)\) or \(q=(0,.60,.85,.97,1)\).
+Both are monotone and match the same fitted endpoints. The largest
+endpoint residual is 0.501 times the allowance or less. The capacities
+are \(81.09\) and \(187.76\ua\). Both cards thus fit the observations, yet
+the first requires fallback and the second qualifies the cell.
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=\linewidth]{crossings.pdf}
+\caption{Highest-gate sections of competing surfaces, magnified around the
+critical crossing. At left the diamond comes from a sealed output sweep.
+At right it is the new transfer reading. The horizontal line is the third
+mode's current requirement. Only the plotted drain range is shown.}
+\label{fig:split}
+\end{figure}
+
+\textbf{77 K.} For record U01 (LVT nMOS, \(W=1.6\um\), \(L=0.15\um\)),
+retain the three-mode summaries at drains \(0.01,0.74,1.48\volt\).
+Set the unknown 0.37 V column to a fraction 0.025 or 0.85 of the rise from
+0.01 to 0.74 V. Continue linearly between other known points and hold the last
+level flat. The resulting capacities are \(73.425\) and \(922.35\ua\).
+A previously withheld 0.37 V sweep gives \((276.2,630.1,884.0)\ua\),
+eliminating the weak fit and certifying \(C\in[839.55,928.45]\ua\)
+with the prefix. The stronger fit survives this reveal. Its flat extension
+fails the 1.85 V drain data, illustrating the local scope of the test.
+
+\clearpage
+\section{What two transfer biases can resolve at 4 K}
+Every NIST compliance voltage lies strictly between the two available
+columns. Only the low column can prove a sufficient current, and only the
+high column can prove a shortfall. Therefore every decidable record has
+a one-sweep hindsight certificate. In other records even all six design-gate
+readings fail to determine the sign. There is just one ordering decision.
+After choosing the first bias, there is only one unmeasured bias left.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Order or fit & Sweeps & Calls & Wrong & Refuse & Cover & Regret & Loss\\
+\midrule
+\multicolumn{8}{@{}l}{\textit{ETest, 25 records}}\\
+Low first & 45&19&0&6&23&0&.0120\\
+High first &36&19&0&6&23&0&.0120\\
+ELR point fit &25&25&2&0&---&.0563&.0563\\
+Decision / trained fixed &32&19&0&6&23&0&.0120\\
+Dense &50&19&0&6&23&0&.0120\\
+\midrule
+\multicolumn{8}{@{}l}{\textit{MPW-5, 246 records}}\\
+Low first &431&183&0&63&246&0&.0128\\
+High first &370&183&0&63&246&0&.0128\\
+ELR point fit &246&246&17&0&---&.0295&.0295\\
+Decision / trained fixed &333&183&0&63&246&0&.0128\\
+Dense &492&183&0&63&246&0&.0128\\
+\bottomrule
+\end{tabular}
+\caption{Counts from separate NIST replays. Calls exclude refusals. Cover
+counts scalar intervals containing \(C_{\rm ref}\) among all records.
+Regret averages (\ref{eq:loss}) over calls. Loss includes refusals and
+divides by all records. Guarded ELR and uncertainty sampling both reproduce
+low-first here. The point-only estimator has no interval.}
+\label{tab:nist}
+\end{table}
+
+The decision policy selected one device in five ETest and 61 MPW-5 records
+and chose fallback in 14 and 122. Among decided records, 18/19 and 159/183
+met the hindsight bound. The total of 32 ETest sweeps comprises 20 on
+decisions and 12 on refusals. MPW-5 spent 207 on decisions and 126 on
+refusals. The resulting acquisition counts are 5,792 and 60,273 readings.
+The refusal rates were 24.0\% and 25.6\%. There was no advantage over a
+family-trained fixed order in either study.
+
+\textbf{A candidate next measurement.} Holding the rounded endpoint values
+exact still leaves 6 ETest and 59 MPW-5 refusals ambiguous. To prioritize
+a future test we inspected the already sealed output curves \emph{after}
+scoring. At 0.20 V, the three crossing currents would resolve 4/6 and
+50/63 refusals if supplied as a transfer summary. At 0.60 V the corresponding
+counts are 1 and 4, and at 1.40 V they are 1 and 3. This comparison reuses
+outcome data. It motivates a new 0.20 V transfer measurement but supplies
+no independent validation of that measurement.
+
+\textbf{Temperature holdout.} The four RT references yield two correct fallbacks
+and two refusals in six sweeps with a cold-trained order, or eight without
+donors. One RT reference per family and no verified paired-die series
+provide little evidence about temperature transfer.
+
+\clearpage
+\section{When more biases are available at 77 K}
+A denser choice of drain biases permits direct queries at every target.
+For the 20 decidable records the hindsight certificate again costs one.
+The decision policy used one sweep for 19 and three for the remaining
+record U10. Two records exhausted all six sweeps. Thus 34 sweeps
+(6,324 readings) produced 20 decisions, compared with 132 sweeps
+(24,552 readings) for dense transfer characterization. None of the 20
+disagreed with the separately measured reference.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Method & Sweeps & Calls & Wrong & Refuse & Cover & Loss & NMAE\\
+\midrule
+Endpoint grid &72&20&0&2&22&.0045&.319\\
+Direct grid &35&20&0&2&22&.0045&.228\\
+Trained fixed &36&20&0&2&22&.0045&.226\\
+ELR point fit &22&22&3&0&---&.0190&.797\\
+Guarded ELR &53&20&0&2&22&.0045&.216\\
+Uncertainty &58&20&0&2&22&.0045&.098\\
+Decision &34&20&0&2&22&.0045&.226\\
+Dense &132&20&0&2&22&.0045&.019\\
+\bottomrule
+\end{tabular}
+\caption{Full-budget results at 77 K, 22 records. Regret among calls is zero
+except for ELR (0.0190). Refusal among the bounded methods is 9.1\%.
+NMAE measures held-out curve prediction, defined in Section~\ref{sec:checks}.}
+\label{tab:77}
+\end{table}
+
+\begin{figure}[!ht]
+\centering\includegraphics[width=\linewidth]{ambiguity.pdf}
+\caption{Left, all 63 MPW-5 refusals sorted by the sealed reference. Vertical
+intervals are clipped below \(1\ua\) for the logarithmic axis. Right, number
+of 77 K decisions by maximum sweep count. Each record has its own
+cap. All curves coincide at the largest budget.}
+\label{fig:budget}
+\end{figure}
+
+The small difference from the direct grid is important. Truncating that
+order at two sweeps gives 20 calls in 27 sweeps, compared with 28 for
+the decision policy at a cap of three. An exhaustive \emph{post hoc} check
+finds that starting at 0.37 V for nMOS and 1.48 V for pMOS settles all 20
+decidable records immediately. With a one-sweep cap it costs 22, including
+the two refusals. Following those refusals to exhaustion costs 32 in total.
+This rule was selected on the evaluation archive. It needs a fresh test.
+
+\clearpage
+\section{How much does it cost to justify abstention?}
+\label{sec:minimum}
+The earlier budget curves count a refusal when the budget is reached.
+Here a refusal must come with the proof in Section~\ref{sec:completion}.
+With no constraints coupling devices, each cheaper subset for one record
+can be challenged while keeping all other records fixed. Summing the
+per-record minima therefore lower-bounds the number of sweeps for each
+cohort. The bound is specific to the realized observations and the
+three-gate reporting model.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+& \multicolumn{3}{c}{Minimum sweeps} &
+\multicolumn{3}{c}{Actual sweeps}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Cohort & Calls & Refusals & Total & Original & Screened & Polarity \\
+\midrule
+ETest  & 19 & 12 & 31 & 32 & 32 & 32\\
+MPW-5  &183 &126 &309 &333 &333 &333\\
+77 K   & 20 &  8 & 28 & 34 & 31 & 28\\
+\bottomrule
+\end{tabular}
+\caption{Cost to identify what the full menu would conclude. The original
+decision order exhausts the menu on a refusal. Both other orders screen
+out uninformative columns. The polarity order is retrospective.}
+\label{tab:minimum}
+\end{table}
+
+\textbf{Orders.} The screened policy keeps the trained request whenever
+it survives screening. Otherwise it takes the retained bias nearest an
+unresolved compliance voltage, breaking ties toward the lower bias. At
+77 K the polarity rule tries 370 then 1480 mV for nMOS and the reverse
+for pMOS, then uses the same nearest-bias rule. At 4 K it tries the
+lower endpoint first for nMOS and the higher one for pMOS. Both orders
+have the original decision counts, errors, losses and capacity coverage.
+The screened order attains the individual minima on 24/25 ETest,
+222/246 MPW-5 and 20/22 records at 77 K.
+
+\textbf{A four-sweep proof.} On U09 and U13, query drain magnitudes
+\(1.48,0.37,1.11,1.85\volt\) in that order. The second column suffices
+for modes two and three. For mode one the \(1.48\volt\) band straddles
+\(25\ua\). The \(1.11\volt\) upper endpoints at the first gate are
+\(22.93\ua\) and \(20.305\ua\), respectively. This caps every unbought
+predecessor below \(25\ua\). All successors have now been measured,
+so no new reading can show a shortfall. The full verdict must be ambiguous.
+For each record all
+\[
+  \sum_{j=0}^{3}\binom{6}{j}=42
+\]
+cheaper subsets admit a contrary feasible completion. At 4 K all three
+cheaper subsets for each refusal also admit a decision. Both endpoints
+are necessary in each case. An independent check in units of
+\(1/200\ua\) verifies all 291 contrary completions and the sufficiency
+of the reported subsets.
+
+The trained order spends five sweeps on U09 after screening and four
+on U13. The retrospective polarity order attains the cohort bound at
+77 K. The 27-sweep capped grid above buys less because it need not justify
+its refusals. A new cohort could have different minima and a different
+best first bias.
+
+\clearpage
+\section{Which devices remain unresolved?}
+\label{sec:selection}
+The number of decisions conceals which devices are selected. Table~\ref{tab:selection}
+separates cases above demand in the reference from cells the policy would
+actually use. At 4 K only 5 of 10 qualifying ETest cells and 61 of 104
+qualifying MPW-5 cells were selected. Every qualifying pMOS was refused.
+The same pattern occurs on the two qualifying 77 K pMOS records.
+
+\begin{table}[!ht]
+\centering\small
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Cohort & Type & Records & Qualify & Single & Fallback & Refuse & Missed\\
+\midrule
+ETest & nMOS &10&8&5&1&4&3\\
+      & pMOS &15&2&0&13&2&2\\
+MPW-5 & nMOS &135&95&61&24&50&34\\
+      & pMOS &111&9&0&98&13&9\\
+77 K  & nMOS &8&6&6&2&0&0\\
+      & pMOS &14&2&0&12&2&2\\
+\bottomrule
+\end{tabular}
+\caption{Decisions by polarity. Qualify means \(C_{\rm ref}\ge T\).
+Missed counts qualifying cells among the refusals. Every observed
+fallback was below demand.}
+\label{tab:selection}
+\end{table}
+
+\textbf{Value of another column.} The 4 K learned order always started
+at 0.10 V for nMOS and 1.80 V for pMOS. Its second sweep added only
+fallbacks, one on ETest and 24 on MPW-5. The post-scoring 0.20 V proxy
+settles 4/4 and 47/50 nMOS refusals, but only 0/2 and 3/13 pMOS refusals.
+All three new pMOS calls are fallbacks. Adding a 1.40 V proxy for the
+still ambiguous pMOS would select both remaining ETest cells and 8/10
+remaining MPW-5 cells. This sequence was chosen after inspecting the
+outcomes. Each additional column needs an actual transfer measurement.
+
+\textbf{Using every gate reading.} We recomputed the order bounds on
+all 181 gate samples at both NIST biases, allowing a nonzero current at
+zero gate. All 271 tables are feasible. All 69 refusals still straddle
+demand. Enforcing the same order on all \(186\times6\) samples at 77 K
+instead rules out a joint fit for five nMOS records (U02--U06). Each
+has a conflict among the gate readings at 10 mV drain. The stronger test
+leaves 15 calls and the same two ambiguous pMOS records. Both audits give
+these counts with rounded and original readings under (\ref{eq:band}).
+A certificate at three gates need not describe the whole gate trace.
+
+\textbf{Price of abstention.} For a nonempty final interval \([l,u]\),
+the worst regrets for single and fallback are
+\[
+ R_1=\min\{1,(1-l/T)_+\},\qquad R_0=\min\{1,(u/T-1)_+\}.
+\]
+Keeping all requests fixed, an alternative accepts the less costly action
+on an ambiguous record if \(\min(R_1,R_0)<0.05\). It adds no calls on
+ETest, four on MPW-5 and two at 77 K, all agreeing with the references.
+These extra choices tolerate a possible wrong sign. The primary results
+keep the stricter rule throughout.
+
+\clearpage
+\section{Model error, circuit checks and reliability}
+\label{sec:checks}
+\textbf{Convergence.} We export source-referenced behavioral current
+subcircuits. At each gate knot use piecewise-linear interpolation in drain,
+anchored at zero current for zero drain. Combine these functions with linear
+gate weights. A representative sparse card uses the midpoint of the projected
+interval at each measured knot and holds its last drain level flat. The
+ELR card uses the square-law predictions on the same grid. Clamps outside
+the domain aid simulation. They carry no physical guarantee. The full-sweep
+pair instead blends the two complete gate curves.
+
+Each ngspice 47 operating-point deck has three independent loaded cells and
+three voltage-clamped probes \cite{spice}. We check all outputs for finiteness,
+verify supply limits, compare each clamped current with the lattice to
+\(0.0002\ua\), and require a load-line residual below \(0.002\ua\).
+All 2,376 benchmark decks passed, with 200 ETest, 1,968 MPW-5, 32 RT reference
+and 176 at 77 K. These cover eight methods per record, including repeated
+completions and representative cards for refusals. The two screened orders
+passed 44 additional tests at 77 K and reused identical 4 K trajectories.
+Every nonrefusal agreed with its loaded voltage classification. The 4 K pair's simulated
+highest-gate output magnitudes were 354.62 and \(124.73\mv\), on opposite
+sides of the \(200\mv\) limit. No loaded circuit was measured.
+
+\textbf{Curve prediction.} At each record, on all samples \(z\) of the
+three sealed output sweeps, compute
+\[
+ E=\frac{\sum_z|\widehat F(z)-I_{\rm out}(z)|}{\sum_z|I_{\rm out}(z)|}.
+\]
+We report the median \(E\) across records as NMAE. The decision and dense
+medians are 0.335 and 0.260 on ETest, 0.386 and 0.269 on MPW-5, and
+0.226 and 0.019 at 77 K. The six transfer sweeps improve curve prediction
+even though the sparse policy makes all the same certifiable choices.
+At 77 K both policies cover all 66 mode readings individually. Requiring
+simultaneous coverage of all 18 checked gate--drain crossings per record
+leaves only 18/22 sparse and 5/22 dense records covered. Narrower bands
+expose discrepancies away from the decision. The two ETest capacity misses
+are sign-corrected reference values of \(-1.48\) and \(-0.12\) pA, just
+outside the nonnegative class. Both are well below demand.
+
+\textbf{A failure with dense measurements.} At 77 K the dense intervals for
+U09 and U13 are \([99.70,112.30]\) and \([97.42,109.78]\ua\).
+Both pairs of extremal cards reverse the decision. In a separate stress
+test, multiplying only each test record's transfer summaries by 0.8
+while freezing training and output references produces two wrong decisions
+and no refusals at 77 K. Scalar coverage falls to 10/22 for the decision
+policy and 9/22 for dense. Under the same shift, ETest and MPW-5 still make
+zero observed errors, refusing 7 and 66 records. Bias can preserve order
+and evade a feasibility check. The frequency of such errors in either
+laboratory remains unknown.
+
+\clearpage
+\section{A prospective test and the limits of inference}
+The replays are retrospective. The decision thresholds and model assumptions
+were developed with access to the archives. Grouped evaluation removes
+within-fold transfer leakage but does not undo design selection. Different
+geometries on one die are not independent draws from fabrication lots.
+The nominal reference comes from another sweep direction on the same
+transistor. It can share systematic errors. We therefore give denominators,
+abstentions and discrepancies instead of turning zero observed mistakes into
+a device-population error guarantee.
+
+\textbf{Proposed blind procedure.} Freeze the sampling frame, eligibility,
+source revision, historical ordering table, measurement ranges and competing
+policies. A custodian assigns anonymous specimens and retains the curves.
+For each request the custodian returns only the three signed drain readings
+from the specified transfer sweep and the measured duration if available.
+The state digest binds the order, replies and version. The custodian must
+independently retain an append-only record to prevent forks. After the
+planner's terminal commitment, acquire or open the independent output
+curves and score the result on the custodian side.
+
+At 4 K, lock the primary endpoint refusal before any \(200\mv\) transfer.
+An optional pMOS arm requests \(1.40\volt\) only after an unresolved
+\(200\mv\) test. Prespecify yield and cost by stage and polarity. Freeze the
+screened and polarity orders in both studies and a two-sweep direct
+order at 77 K. Collect missing columns for post-lock comparisons at
+separate cost. The archives lack usable acquisition durations. A new
+experiment must time the sweeps and log resets, interruptions and changes
+of range.
+
+One proposed criterion per cohort is 100 independent draws from a fixed
+mixture, with at least 80 decisions, no wrong calls, complete outcomes and
+no protocol violations. Conditional on \(n\) calls from independent,
+identically distributed draws under a fixed rule, the chance of zero errors
+at conditional error rate \(p\) is \((1-p)^n\). A one-sided 95\% upper limit
+after zero errors is then \(1-0.05^{1/n}\), at most 3.68\% for \(n\ge80\).
+This criterion does not apply to the present data. The protocol was rehearsed
+on archival records only. There has been no prospective validation.
+
+\textbf{Implications.} For these load lines, paying for a second endpoint
+can certify a minority of additional 4 K cases. It cannot locate the rise
+between endpoints. At 77 K, choosing a useful first bias dominates small
+differences among ordering algorithms. A lab seeking more calls should test
+the intermediate bias and calibrate cross-sweep disagreement before spending
+the same effort on denser repetitions.
+
+\textbf{Reproducibility.} The \href{https://github.com/nazeeh111/CryoSelect}{companion
+repository} provides file and sweep inventories, geometry folds, derived
+summaries, all action traces, the exact certificate search, example circuits,
+per-run simulator checks, sensitivity analyses and the custodian protocol.
+The original measurement archives remain with their providers. The DC
+subcircuits should not be used for transient, noise, self-heating or
+cross-temperature simulation.
+
+\clearpage
+\appendix
+\section{Sensitivity to the error model}
+The replay uses integer millivolts and microamperes. Negating pMOS voltages
+and drain currents preserves signed offsets. We vary the held-out current
+gain while keeping historical records and the default bands fixed.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Cohort & Gain & Sweeps & Calls & Wrong & Refuse & Cover \\
+\midrule
+ETest &0.8&33&18&0&7&23\\
+      &1.2&32&19&0&6&23\\
+MPW-5 &0.8&342&180&0&66&246\\
+      &1.2&327&186&0&60&246\\
+77 K  &0.8&24&22&2&0&10\\
+      &1.2&28&22&0&0&11\\
+\bottomrule
+\end{tabular}
+\end{center}
+\noindent Applying the 0.8 factor to training as well changes the 77 K
+total to 22 sweeps and coverage to 9/22, still with two errors. With only
+\(0.05\ua\) absolute allowance and no relative term, the unshifted 77 K
+dense intervals cover just 9/22 references despite zero decision errors.
+
+\begin{thebibliography}{99}
+\small
+\setlength{\itemsep}{1.5pt}
+\bibitem{nist} A. Akturk, A. Li, M. Saligane, J. Riem, G. Adam,
+B. D. Hoskins and P. Shrestha. \emph{CMOS Sky130 Primitives measured at
+cryogenic temperatures}. NIST, 2023, revised 2024. \doi{10.18434/mds2-2997}.
+\bibitem{beall} F. Beall et al. DC cryogenic modeling of open-source
+SkyWater 130 nm MOSFETs at 77 K using BSIM4.
+\emph{J. Instrum.} \textbf{21}, P11014 (2026).
+\doi{10.1088/1748-0221/21/11/P11014}.
+\href{https://arxiv.org/abs/2604.21625}{arXiv:2604.21625}.
+\bibitem{uta} UTA Advanced Detector Technologies.
+\href{https://github.com/UTA-Advanced-Detector-Technologies/Skywater-130nm-77K-Cryogenic-Models/tree/851edf82a17546a305cb54ca60dbb813879fad27/cryo_data}{Skywater
+130 nm 77 K cryogenic models, measurement CSV files}. Git revision
+\texttt{851edf82a17546a305cb54ca60dbb813879fad27}.
+\bibitem{chow} C. K. Chow. On optimum recognition error and reject tradeoff.
+\emph{IEEE Trans. Inf. Theory} \textbf{16}, 41--46 (1970).
+\doi{10.1109/TIT.1970.1054406}.
+\bibitem{kaufmann} E. Kaufmann, O. Capp\'e and A. Garivier.
+\href{https://jmlr.org/papers/v17/kaufman16a.html}{On the complexity of
+best-arm identification in multi-armed bandit models}.
+\emph{J. Mach. Learn. Res.} \textbf{17}(1), 1--42 (2016).
+\bibitem{golovin} D. Golovin, A. Krause and D. Ray.
+\href{https://proceedings.neurips.cc/paper_files/paper/2010/hash/1e6e0a04d20f50967c64dac2d639a577-Abstract.html}{Near-optimal Bayesian active learning with noisy observations}.
+\emph{Advances in Neural Information Processing Systems} \textbf{23} (2010).
+\bibitem{javdani} S. Javdani, Y. Chen, A. Karbasi, A. Krause, D. Bagnell
+and S. Srinivasa.
+\href{https://proceedings.mlr.press/v33/javdani14.html}{Near optimal Bayesian
+active learning for decision making}. \emph{PMLR} \textbf{33}, 430--438 (2014).
+\bibitem{ortiz} A. Ortiz-Conde et al. A review of recent MOSFET threshold
+voltage extraction methods. \emph{Microelectron. Reliab.} \textbf{42},
+583--596 (2002). \doi{10.1016/S0026-2714(02)00027-6}.
+\bibitem{spice} H. Vogt, G. Atkinson, D. Warning and P. Nenzi.
+\href{https://ngspice.sourceforge.io/docs/ngspice-46-manual.pdf}{\emph{Ngspice
+User's Manual}}, version 46, Sec.~5.1, nonlinear dependent sources.
+\bibitem{isotone} O. Dovgoshey.
+\href{https://arxiv.org/abs/1306.1209}{Isotone extension of mappings}.
+arXiv:1306.1209 (2013), Sec.~2.
+\bibitem{sbfe} A. Deshpande, L. Hellerstein and D. Kletenik.
+\href{https://arxiv.org/abs/1303.0726}{Approximation algorithms for
+stochastic Boolean function evaluation and stochastic submodular set cover}.
+arXiv:1303.0726 (2013).
+\end{thebibliography}
+\end{document}

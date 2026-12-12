@@ -44,6 +44,27 @@ class BlindTests(unittest.TestCase):
                 [s * t["vd_mv"] for t in state["transcript"]], [r["drain_mv"] for r in trace]
             )
 
+    def test_early_refusal_is_consistent_in_both_stop_fields(self):
+        c = self.cases["U09"]
+        for order, stop_after in (("screened", 5), ("polarity", 4)):
+            initial = start("A", "p", c["w_um"], c["l_um"], donors=self.cases, order=order)
+            job = initial
+            while (q := next_message(job))["kind"] == "request":
+                data = c["columns"][-q["vd_mv"]]
+                job = record(
+                    job,
+                    dict(
+                        state=q["state"], vd_mv=q["vd_mv"], id_ua=[-y for y in data], elapsed_s=None
+                    ),
+                )
+            self.assertEqual(q["sweeps"], stop_after)
+            for msg in (q, q["primary"]):
+                self.assertEqual(msg["action"], "abstain")
+                self.assertTrue(msg["proved_full_menu_refusal"])
+                self.assertIn("continuations", msg["reason"])
+            with self.assertRaisesRegex(ValueError, "initial job"):
+                score(job, q, Path("sealed"), initial=dict(initial, order="decision"))
+
     def test_fail_closed(self):
         for mod in (
             dict(vd_mv=100),
@@ -67,7 +88,7 @@ class BlindTests(unittest.TestCase):
             # so this assertion detects an attempted sealed-input read only.
             with patch("cryoselect.blind.protocol_id", return_value=self.job["protocol"]):
                 with self.assertRaises(ValueError):
-                    score(self.job, {}, Path("nonexistent"))
+                    score(self.job, {}, Path("nonexistent"), initial=self.job)
 
     def test_duration_and_exhaustion(self):
         job = start("T", "n", 1.6, 0.15, 1)
@@ -82,7 +103,7 @@ class BlindTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             record(final, response)
         with self.assertRaises(ValueError):
-            score(final, dict(stop, answer="single"), Path("nonexistent"))
+            score(final, dict(stop, answer="single"), Path("nonexistent"), initial=job)
 
     def test_sealed_range_is_enforced_on_every_sample(self):
         job = start("T", "n", 1.6, 0.15, 1)
@@ -100,4 +121,4 @@ class BlindTests(unittest.TestCase):
             patch.object(Path, "read_bytes", return_value=invalid.encode()),
         ):
             with self.assertRaisesRegex(ValueError, "sealed reference exceeds"):
-                score(state, stop, Path("unused"))
+                score(state, stop, Path("unused"), initial=job)

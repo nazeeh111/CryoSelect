@@ -47,6 +47,23 @@ def check():
         total += len(sims)
         print(study, len(sims), "DC decks, checks passed")
     assert total == 2376
+    aux = read("results/identification/simulations.json")
+    assert len(aux) == len({(s["method"], s["id"]) for s in aux}) == 44
+    for s in aux:
+        assert s["converged"] and s["max_kcl_error_ua"] < 0.002 and s["max_probe_error_ua"] < 0.0002
+    logs = read("results/identification/replays.json")
+    assert len(logs) == 2 * (25 + 246 + 22)
+    for row in read("results/identification/summary.json"):
+        group = [r for r in logs if r["track"] == row["track"] and r["method"] == row["method"]]
+        assert len(group) == row["n"]
+        assert row["sweeps"] == sum(len(r["steps"]) for r in group)
+        assert row["lower_bound"] == sum(r["lower_bound"] for r in group)
+        assert all(
+            r["lower_bound"] <= r["cost"] and r["refused"] == r["proved_full_menu_refusal"]
+            for r in group
+        )
+        assert not any(r["wrong"] or r["measured_seconds"] is not None for r in group)
+    print(len(aux), "supplementary 77 K DC decks, checks passed")
     with Path("results/limits/post_lock_proxies.csv").open() as stream:
         rows = list(csv.DictReader(stream))
     assert len(rows) == 69
@@ -83,7 +100,11 @@ def check():
                 text = p.read_text()
                 assert "/Users/" not in text.replace('"/Users/"', ""), p
                 assert "BEGIN PRIVATE KEY" not in text.replace('"BEGIN PRIVATE KEY"', ""), p
-    print("Verified", total, "archived operating-point records. No live simulation in this check.")
+    print(
+        "Verified",
+        total + len(aux),
+        "archived operating-point records. No live simulation in this check.",
+    )
 
 
 if __name__ == "__main__":

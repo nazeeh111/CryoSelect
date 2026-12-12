@@ -1,0 +1,429 @@
+{
+  "final": {
+    "budget": 6,
+    "family": "pfet_01v8_lvt",
+    "id": "dry-U09",
+    "length_um": 0.35,
+    "order": "screened",
+    "pmos_followup": false,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -16.7,
+          -169.0,
+          -379.4
+        ],
+        "state": "22dadefa0145743fce7e31f001dc1ec138db7db7ca6bd36d24dc39c956ebbcd4",
+        "vd_mv": -740
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -8.9,
+          -121.0,
+          -234.8
+        ],
+        "state": "0edf2b3c7d705356a0b5118b1f451e9f41f6559e367b20fc394c4987e9f1c456",
+        "vd_mv": -370
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -26.5,
+          -205.1,
+          -460.4
+        ],
+        "state": "459111a9f9d6785fcfa18e5ce22da62ed54ead49b0d2f8d043c1638141acc90b",
+        "vd_mv": -1480
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -21.6,
+          -190.7,
+          -433.1
+        ],
+        "state": "a461296ee7b632e9b0a946120fda2522dac17a0a1321270b12990bd6b44c4d62",
+        "vd_mv": -1110
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -30.9,
+          -215.7,
+          -479.4
+        ],
+        "state": "d44c7c7173f3bfcef334fa384a1364c93b1b520a0573351206b6a0a15cc0ba0b",
+        "vd_mv": -1850
+      }
+    ],
+    "width_um": 1.6
+  },
+  "initial": {
+    "budget": 6,
+    "family": "pfet_01v8_lvt",
+    "id": "dry-U09",
+    "length_um": 0.35,
+    "order": "screened",
+    "pmos_followup": false,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [],
+    "width_um": 1.6
+  },
+  "requests": [
+    {
+      "id": "dry-U09",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 1,
+      "state": "22dadefa0145743fce7e31f001dc1ec138db7db7ca6bd36d24dc39c956ebbcd4",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -740,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U09",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 2,
+      "state": "0edf2b3c7d705356a0b5118b1f451e9f41f6559e367b20fc394c4987e9f1c456",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -370,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U09",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 3,
+      "state": "459111a9f9d6785fcfa18e5ce22da62ed54ead49b0d2f8d043c1638141acc90b",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -1480,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U09",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 4,
+      "state": "a461296ee7b632e9b0a946120fda2522dac17a0a1321270b12990bd6b44c4d62",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -1110,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U09",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 5,
+      "state": "d44c7c7173f3bfcef334fa384a1364c93b1b520a0573351206b6a0a15cc0ba0b",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -1850,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    }
+  ],
+  "retrospective_audit": {
+    "covered": true,
+    "id": "dry-U09",
+    "loss": 0.05,
+    "refused": true,
+    "regret": null,
+    "state": "88b304b05f95c4fc4f83cd0cd3698b79387e792a2f8afd644d923227e18422a6",
+    "truth": "single",
+    "wrong": false
+  },
+  "stop": {
+    "action": "abstain",
+    "active_drains_mv": [],
+    "answer": "ambiguous",
+    "certified": false,
+    "fallback_certificate_possible": false,
+    "interval_ua": [
+      99.7,
+      112.3
+    ],
+    "kind": "stop",
+    "measured_seconds": null,
+    "points": 930,
+    "primary": {
+      "action": "abstain",
+      "active_drains_mv": [],
+      "answer": "ambiguous",
+      "certified": false,
+      "fallback_certificate_possible": false,
+      "interval_ua": [
+        99.7,
+        112.3
+      ],
+      "measured_seconds": null,
+      "proved_full_menu_refusal": true,
+      "reason": "all feasible full-menu continuations still straddle the requirement",
+      "single_certificate_possible": false,
+      "sweeps": 5,
+      "worst_loss": {
+        "abstain": 0.05,
+        "fallback": 0.123,
+        "single": 0.0030000000000000027
+      }
+    },
+    "proved_full_menu_refusal": true,
+    "reason": "all feasible full-menu continuations still straddle the requirement",
+    "single_certificate_possible": false,
+    "state": "88b304b05f95c4fc4f83cd0cd3698b79387e792a2f8afd644d923227e18422a6",
+    "sweeps": 5,
+    "worst_loss": {
+      "abstain": 0.05,
+      "fallback": 0.123,
+      "single": 0.0030000000000000027
+    }
+  }
+}

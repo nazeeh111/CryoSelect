@@ -1,0 +1,313 @@
+{
+  "final": {
+    "budget": 6,
+    "family": "pfet_01v8_lvt",
+    "id": "dry-U10",
+    "length_um": 0.35,
+    "order": "polarity",
+    "pmos_followup": false,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -7.4,
+          -102.5,
+          -241.2
+        ],
+        "state": "4b8c2e64a272937813d85d767ccafe068e9b59db77b18106fe76fafe8349a150",
+        "vd_mv": -1480
+      }
+    ],
+    "width_um": 1.6
+  },
+  "initial": {
+    "budget": 6,
+    "family": "pfet_01v8_lvt",
+    "id": "dry-U10",
+    "length_um": 0.35,
+    "order": "polarity",
+    "pmos_followup": false,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [],
+    "width_um": 1.6
+  },
+  "requests": [
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 1,
+      "state": "4b8c2e64a272937813d85d767ccafe068e9b59db77b18106fe76fafe8349a150",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -1480,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    }
+  ],
+  "retrospective_audit": {
+    "covered": true,
+    "id": "dry-U10",
+    "loss": 0.0,
+    "refused": false,
+    "regret": 0.0,
+    "state": "d7689f79fafa15e1bfa34efb15b79633dda79cee766d216163d18892bc926139",
+    "truth": "fallback",
+    "wrong": false
+  },
+  "stop": {
+    "action": "fallback",
+    "active_drains_mv": [],
+    "answer": "fallback",
+    "certified": true,
+    "fallback_certificate_possible": true,
+    "interval_ua": [
+      0.0,
+      32.08
+    ],
+    "kind": "stop",
+    "measured_seconds": null,
+    "points": 186,
+    "primary": {
+      "action": "fallback",
+      "active_drains_mv": [],
+      "answer": "fallback",
+      "certified": true,
+      "fallback_certificate_possible": true,
+      "interval_ua": [
+        0.0,
+        32.08
+      ],
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "reason": "all feasible surfaces agree",
+      "single_certificate_possible": false,
+      "sweeps": 1,
+      "worst_loss": {
+        "abstain": 0.05,
+        "fallback": 0.0,
+        "single": 1.0
+      }
+    },
+    "proved_full_menu_refusal": false,
+    "reason": "all feasible surfaces agree",
+    "single_certificate_possible": false,
+    "state": "d7689f79fafa15e1bfa34efb15b79633dda79cee766d216163d18892bc926139",
+    "sweeps": 1,
+    "worst_loss": {
+      "abstain": 0.05,
+      "fallback": 0.0,
+      "single": 1.0
+    }
+  }
+}

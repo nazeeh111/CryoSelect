@@ -181,7 +181,7 @@ def extract(folder, data, output):
                             curves[d] = list(vec.values())
                     fitted, worst = fit(curves)
                     save(
-                        data / "anchors.json",
+                        output / "anchors.json",
                         dict(id=SITE, fit=fitted, max_fraction_of_allowed_error=worst),
                     )
                 cols = case["columns"]
@@ -202,6 +202,9 @@ def extract(folder, data, output):
                         track=track,
                         id=case["id"],
                         **state,
+                        proxy_200_1400mV=bounds(
+                            TILE, {**cols, 200: cross[200], 1400: cross[1400]}
+                        ).status,
                         all_three=bounds(TILE, {**cols, **cross}).status,
                         zero_error=bounds(TILE, cols, exact=True).status,
                     )
@@ -219,4 +222,4 @@ if __name__ == "__main__":
     args = p.parse_args()
     if args.raw:
         extract(args.raw, args.data, args.out)
-    print(witness(args.data, args.out, args.spice))
+    print(witness(args.out if args.raw else args.data, args.out, args.spice))

@@ -9,7 +9,7 @@ from .blind import next_message, record, score, start
 from .sources import read_csv, save, uta_hashes, verify
 
 
-def exercise(source, out, data=Path("data")):
+def exercise(source, out, data=Path("data"), order="decision"):
     cases, labels = inputs(data)
     files = {}
     hashes = uta_hashes(data / "uta_blobs.txt")
@@ -19,7 +19,7 @@ def exercise(source, out, data=Path("data")):
     results = []
     for uid, case in cases.items():
         pol = case["polarity"]
-        job = start("dry-" + uid, pol, case["w_um"], case["l_um"], donors=cases)
+        job = start("dry-" + uid, pol, case["w_um"], case["l_um"], donors=cases, order=order)
         cold = dict(job)
         history = []
         while True:
@@ -46,14 +46,17 @@ def exercise(source, out, data=Path("data")):
         for g in (1110, 1480, 1850):
             name = files[uid, "Vd", g]
             verify(source / name, hashes[name], git=True)
-        audit = score(job, request, folder)
+        audit = score(job, request, folder, initial=cold)
         if audit["truth"] != ("single" if labels[uid]["reference_ua"] >= 100 else "fallback"):
             raise RuntimeError("custodian reference disagreement")
         results.append(
             dict(
                 id=uid,
+                drains_mv=[r["vd_mv"] for r in history],
+                measured_seconds=request["measured_seconds"],
                 sweeps=request["sweeps"],
                 status=request["answer"],
+                proved_full_menu_refusal=request.get("proved_full_menu_refusal"),
                 **{k: audit[k] for k in ("wrong", "refused", "covered", "loss")},
             )
         )
@@ -68,12 +71,16 @@ def exercise(source, out, data=Path("data")):
                     retrospective_audit=audit,
                 ),
             )
-    save(out / "dry_run.json", dict(source="UTA77 archive", prospective=False, results=results))
+    save(
+        out / "dry_run.json",
+        dict(source="UTA77 archive", order=order, prospective=False, results=results),
+    )
 
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("source", type=Path)
     p.add_argument("--out", type=Path, default=Path(".work/dry"))
+    p.add_argument("--order", choices=("decision", "screened", "polarity"), default="decision")
     args = p.parse_args()
-    exercise(args.source, args.out)
+    exercise(args.source, args.out, order=args.order)

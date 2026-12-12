@@ -6,7 +6,7 @@ For gate magnitudes $g_i$, drain magnitudes $d_j$, and current cap $M$, let $F_{
 
 $$C(F)=\min_i F_{i,j_i}/w_i,\qquad w_i>0.$$
 
-Use one device for $C\ge T$, otherwise take the fallback. The fallback is an engineering route for an inadequate cell. Its performance is outside the data. A wrong decision costs $\min(1,|C/T-1|)$, a correct one zero and a refusal 0.05. This is a declared engineering loss scale. The planner requires sign agreement even at small regret. It minimizes measurement cost subject to a certificate requirement, without optimizing a trade-off against the refusal price.
+Use one device for $C\ge T$, otherwise take the fallback. The fallback is an engineering route for an inadequate cell. Its performance is outside the data. A wrong decision costs $\min(1,|C/T-1|)$, a correct one zero and a refusal 0.05. This is a declared engineering loss scale. The planner requires sign agreement even at small regret. Its ordering rule minimizes expected sweep count on the restricted donor tree described below. The refusal price enters the reported loss.
 
 ## Sharp bounds and impossibility
 
@@ -18,6 +18,8 @@ $$L(z)=\max(\{0\}\cup\{a_x:x\in S,x\le z\}),\qquad
 Every feasible model lies between $L$ and $U$. Both surfaces are monotone because the predecessor set expands and the successor set shrinks. If $L\le U$ everywhere, both obey every measured band, including at points away from the decision. Otherwise there is no fit. Thus $[C(L),C(U)]$ has attainable endpoints. Continuity along convex combinations gives every intermediate value. Decide single if $C(L)\ge T$, fallback if $C(U)<T$ and abstain otherwise. A contradiction is reported separately as a mismatch. None of these bands is a probabilistic confidence interval.
 
 The result survives adaptive stopping whenever all applicable bands contain the same monotone surface simultaneously. An adversarial common gain error larger than the allowance can be undetectable. The model concerns grid values only. Between knots, shape-preserving interpolation is one choice for simulation. The proof gives no universal claim about a circuit at an unqueried intermediate bias.
+
+For the stronger task of proving that a refusal would persist after all remaining sweeps, see [the two extreme completions](full-verdict.md). A proof of persistent ambiguity can have positive cost even though a policy is free to stop early when a budget expires.
 
 ## Instance cost
 

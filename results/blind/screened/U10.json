@@ -1,0 +1,371 @@
+{
+  "final": {
+    "budget": 6,
+    "family": "pfet_01v8_lvt",
+    "id": "dry-U10",
+    "length_um": 0.35,
+    "order": "screened",
+    "pmos_followup": false,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -3.9,
+          -84.6,
+          -199.6
+        ],
+        "state": "3bd88825c5582050ef7092ed2521625a002302ce9d7aefbda775507e4c1c6e42",
+        "vd_mv": -740
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -1.5,
+          -60.8,
+          -126.4
+        ],
+        "state": "7f052f03a914cc69f30aef42182f20c65d0d45c5d92da240045d77fe0bc4464e",
+        "vd_mv": -370
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -7.4,
+          -102.5,
+          -241.2
+        ],
+        "state": "c0a335b12b5a8e4132a7fed53a990591ce42b5791845722bbaa7e2ca88a867ee",
+        "vd_mv": -1480
+      }
+    ],
+    "width_um": 1.6
+  },
+  "initial": {
+    "budget": 6,
+    "family": "pfet_01v8_lvt",
+    "id": "dry-U10",
+    "length_um": 0.35,
+    "order": "screened",
+    "pmos_followup": false,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
+    "transcript": [],
+    "width_um": 1.6
+  },
+  "requests": [
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 1,
+      "state": "3bd88825c5582050ef7092ed2521625a002302ce9d7aefbda775507e4c1c6e42",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -740,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 2,
+      "state": "7f052f03a914cc69f30aef42182f20c65d0d45c5d92da240045d77fe0bc4464e",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -370,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "phase": "primary",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 3,
+      "state": "c0a335b12b5a8e4132a7fed53a990591ce42b5791845722bbaa7e2ca88a867ee",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -1480,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    }
+  ],
+  "retrospective_audit": {
+    "covered": true,
+    "id": "dry-U10",
+    "loss": 0.0,
+    "refused": false,
+    "regret": 0.0,
+    "state": "3d2732063a42cecfbd5c3288b627eecc8ecf46ae821941d52f2d1510a6e9bdfb",
+    "truth": "fallback",
+    "wrong": false
+  },
+  "stop": {
+    "action": "fallback",
+    "active_drains_mv": [],
+    "answer": "fallback",
+    "certified": true,
+    "fallback_certificate_possible": true,
+    "interval_ua": [
+      27.12,
+      32.08
+    ],
+    "kind": "stop",
+    "measured_seconds": null,
+    "points": 558,
+    "primary": {
+      "action": "fallback",
+      "active_drains_mv": [],
+      "answer": "fallback",
+      "certified": true,
+      "fallback_certificate_possible": true,
+      "interval_ua": [
+        27.12,
+        32.08
+      ],
+      "measured_seconds": null,
+      "proved_full_menu_refusal": false,
+      "reason": "all feasible surfaces agree",
+      "single_certificate_possible": false,
+      "sweeps": 3,
+      "worst_loss": {
+        "abstain": 0.05,
+        "fallback": 0.0,
+        "single": 0.7288
+      }
+    },
+    "proved_full_menu_refusal": false,
+    "reason": "all feasible surfaces agree",
+    "single_certificate_possible": false,
+    "state": "3d2732063a42cecfbd5c3288b627eecc8ecf46ae821941d52f2d1510a6e9bdfb",
+    "sweeps": 3,
+    "worst_loss": {
+      "abstain": 0.05,
+      "fallback": 0.0,
+      "single": 0.7288
+    }
+  }
+}

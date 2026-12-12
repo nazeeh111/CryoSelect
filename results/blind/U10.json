@@ -1,8 +1,11 @@
 {
   "final": {
     "budget": 6,
+    "family": "pfet_01v8_lvt",
     "id": "dry-U10",
     "length_um": 0.35,
+    "order": "decision",
+    "pmos_followup": false,
     "pol": "p",
     "pool": [
       [
@@ -102,7 +105,9 @@
         -1
       ]
     ],
-    "protocol": "02f1b4a9f1e7985507f7b7863477a009e933d52a0724ba7127ad1a777bffc53d",
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
     "transcript": [
       {
         "elapsed_s": null,
@@ -111,7 +116,7 @@
           -84.6,
           -199.6
         ],
-        "state": "3d4565f60b191129336f38fcc6641bbab2702ddbd2f2c6c677f5b49a8f7b1f41",
+        "state": "85be9dbb00ce856503a44537c1f2f1ea4cb0d12193b87670b2fc899c2a9ec316",
         "vd_mv": -740
       },
       {
@@ -121,7 +126,7 @@
           -60.8,
           -126.4
         ],
-        "state": "d4ded45d74830c844ac1fac0949351cf88bd578a87234abfd2c82db6f999e62c",
+        "state": "e5a685ccb243552b2ce4d2ee6ec79ec3bf97c01e0cabcb5bab4275d636ac591d",
         "vd_mv": -370
       },
       {
@@ -131,7 +136,7 @@
           -102.5,
           -241.2
         ],
-        "state": "31285811dfc64dc2092aac23c631eaa9bfc83c9ef755b09b9556ec9c4d7bb781",
+        "state": "2e37acf49a01bf8515fc39ebfba46257de77280d1d56e0804d00b6386b90fa15",
         "vd_mv": -1480
       }
     ],
@@ -139,8 +144,11 @@
   },
   "initial": {
     "budget": 6,
+    "family": "pfet_01v8_lvt",
     "id": "dry-U10",
     "length_um": 0.35,
+    "order": "decision",
+    "pmos_followup": false,
     "pol": "p",
     "pool": [
       [
@@ -240,7 +248,9 @@
         -1
       ]
     ],
-    "protocol": "02f1b4a9f1e7985507f7b7863477a009e933d52a0724ba7127ad1a777bffc53d",
+    "probe": false,
+    "protocol": "b6963387d1c2c7bf5835b29b6da0d211fd2dd8a92e59893f39b91e2c4bd1d468",
+    "track": "uta",
     "transcript": [],
     "width_um": 1.6
   },
@@ -248,6 +258,7 @@
     {
       "id": "dry-U10",
       "kind": "request",
+      "phase": "primary",
       "points": 186,
       "report_vg_mv": [
         -1110,
@@ -255,7 +266,7 @@
         -1850
       ],
       "sequence": 1,
-      "state": "3d4565f60b191129336f38fcc6641bbab2702ddbd2f2c6c677f5b49a8f7b1f41",
+      "state": "85be9dbb00ce856503a44537c1f2f1ea4cb0d12193b87670b2fc899c2a9ec316",
       "temp_K": 77,
       "vb_mv": 0,
       "vd_mv": -740,
@@ -266,6 +277,7 @@
     {
       "id": "dry-U10",
       "kind": "request",
+      "phase": "primary",
       "points": 186,
       "report_vg_mv": [
         -1110,
@@ -273,7 +285,7 @@
         -1850
       ],
       "sequence": 2,
-      "state": "d4ded45d74830c844ac1fac0949351cf88bd578a87234abfd2c82db6f999e62c",
+      "state": "e5a685ccb243552b2ce4d2ee6ec79ec3bf97c01e0cabcb5bab4275d636ac591d",
       "temp_K": 77,
       "vb_mv": 0,
       "vd_mv": -370,
@@ -284,6 +296,7 @@
     {
       "id": "dry-U10",
       "kind": "request",
+      "phase": "primary",
       "points": 186,
       "report_vg_mv": [
         -1110,
@@ -291,7 +304,7 @@
         -1850
       ],
       "sequence": 3,
-      "state": "31285811dfc64dc2092aac23c631eaa9bfc83c9ef755b09b9556ec9c4d7bb781",
+      "state": "2e37acf49a01bf8515fc39ebfba46257de77280d1d56e0804d00b6386b90fa15",
       "temp_K": 77,
       "vb_mv": 0,
       "vd_mv": -1480,
@@ -306,12 +319,14 @@
     "loss": 0.0,
     "refused": false,
     "regret": 0.0,
-    "state": "b6243002788e459b05a4c2d1b5793f9cd77ccea36f0c80b7958e5cb426c5ebd1",
+    "state": "d3e65f24ad22b1e39456404d717b6837be1470c4f8fcdc533d4651c669f1a654",
     "truth": "fallback",
     "wrong": false
   },
   "stop": {
+    "action": "fallback",
     "answer": "fallback",
+    "certified": true,
     "interval_ua": [
       27.12,
       32.08
@@ -319,7 +334,30 @@
     "kind": "stop",
     "measured_seconds": null,
     "points": 558,
-    "state": "b6243002788e459b05a4c2d1b5793f9cd77ccea36f0c80b7958e5cb426c5ebd1",
-    "sweeps": 3
+    "primary": {
+      "action": "fallback",
+      "answer": "fallback",
+      "certified": true,
+      "interval_ua": [
+        27.12,
+        32.08
+      ],
+      "measured_seconds": null,
+      "reason": "all feasible surfaces agree",
+      "sweeps": 3,
+      "worst_loss": {
+        "abstain": 0.05,
+        "fallback": 0.0,
+        "single": 0.7288
+      }
+    },
+    "reason": "all feasible surfaces agree",
+    "state": "d3e65f24ad22b1e39456404d717b6837be1470c4f8fcdc533d4651c669f1a654",
+    "sweeps": 3,
+    "worst_loss": {
+      "abstain": 0.05,
+      "fallback": 0.0,
+      "single": 0.7288
+    }
   }
 }
