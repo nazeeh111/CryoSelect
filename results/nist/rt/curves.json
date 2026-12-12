@@ -1,0 +1,194 @@
+[
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "grid",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "high-first",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "fixed-trained",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "elr",
+    "norm_mae": 0.36137477809196966,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "elr-guarded",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "uncertainty",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "decision",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "method": "dense",
+    "norm_mae": 0.24312414389907747,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "grid",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "high-first",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "fixed-trained",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "elr",
+    "norm_mae": 0.38712502650843106,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "elr-guarded",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "uncertainty",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "decision",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "method": "dense",
+    "norm_mae": 0.25095056041367303,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "grid",
+    "norm_mae": 0.2185988854411693,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "high-first",
+    "norm_mae": 0.29039688029753963,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "fixed-trained",
+    "norm_mae": 0.2185988854411693,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "elr",
+    "norm_mae": 0.11177289704808342,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "elr-guarded",
+    "norm_mae": 0.2185988854411693,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "uncertainty",
+    "norm_mae": 0.2185988854411693,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "decision",
+    "norm_mae": 0.2185988854411693,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "method": "dense",
+    "norm_mae": 0.2185988854411693,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "grid",
+    "norm_mae": 0.24238707560885983,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "high-first",
+    "norm_mae": 0.3167508917615783,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "fixed-trained",
+    "norm_mae": 0.24238707560885983,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "elr",
+    "norm_mae": 0.06529301887097841,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "elr-guarded",
+    "norm_mae": 0.24238707560885983,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "uncertainty",
+    "norm_mae": 0.24238707560885983,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "decision",
+    "norm_mae": 0.24238707560885983,
+    "points": 273
+  },
+  {
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "method": "dense",
+    "norm_mae": 0.24238707560885983,
+    "points": 273
+  }
+]

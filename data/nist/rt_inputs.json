@@ -1,0 +1,114 @@
+[
+  {
+    "columns": {
+      "100": [
+        20.1,
+        32.8,
+        42.0
+      ],
+      "1800": [
+        59.9,
+        117.1,
+        177.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000508981818,
+      "vt_mv": 752.56698
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.36x0.15",
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "W0u36_L0u15",
+    "study": "rt",
+    "temp_K": null,
+    "w_um": 0.36
+  },
+  {
+    "columns": {
+      "100": [
+        24.6,
+        36.3,
+        45.0
+      ],
+      "1800": [
+        80.1,
+        141.3,
+        203.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000517812727,
+      "vt_mv": 662.12397
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x0.15",
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "W0u42_L0u15",
+    "study": "rt",
+    "temp_K": null,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        5.7,
+        8.9,
+        11.4
+      ],
+      "1800": [
+        28.2,
+        53.5,
+        83.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000117908182,
+      "vt_mv": 667.46251
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.15",
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "W0u42_L0u15",
+    "study": "rt",
+    "temp_K": null,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        5.7,
+        8.1,
+        10.0
+      ],
+      "1800": [
+        27.0,
+        46.8,
+        69.9
+      ]
+    },
+    "elr": {
+      "beta": 8.812e-05,
+      "vt_mv": 501.75731
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x0.35",
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "W0u42_L0u35",
+    "study": "rt",
+    "temp_K": null,
+    "w_um": 0.42
+  }
+]

@@ -1,0 +1,204 @@
+{
+  "prospective": false,
+  "results": [
+    {
+      "covered": true,
+      "id": "U01",
+      "loss": 0.0,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U02",
+      "loss": 0.0,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U03",
+      "loss": 0.0,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U04",
+      "loss": 0.0,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U05",
+      "loss": 0.0,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U06",
+      "loss": 0.0,
+      "refused": false,
+      "status": "single",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U07",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U08",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U09",
+      "loss": 0.05,
+      "refused": true,
+      "status": "ambiguous",
+      "sweeps": 6,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U10",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 3,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U11",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U12",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U13",
+      "loss": 0.05,
+      "refused": true,
+      "status": "ambiguous",
+      "sweeps": 6,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U14",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U15",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U16",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U17",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U18",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U19",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U20",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U21",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    },
+    {
+      "covered": true,
+      "id": "U22",
+      "loss": 0.0,
+      "refused": false,
+      "status": "fallback",
+      "sweeps": 1,
+      "wrong": false
+    }
+  ],
+  "source": "UTA77 archive"
+}

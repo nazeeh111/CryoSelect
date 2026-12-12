@@ -1,0 +1,1086 @@
+[
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.36x0.15",
+    "hi": 96.44523619056608,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 96.44523619056608,
+    "loss": 0.0,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 77.503,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 96.44523619056608,
+        "lo": 96.44523619056608,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.36x0.15",
+    "hi": 164.27333333333334,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "lo": 39.65,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.42x0.15",
+    "hi": 107.48508347644675,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 107.48508347644675,
+    "loss": 0.1602800000000001,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 83.972,
+    "refused": false,
+    "regret": 0.1602800000000001,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 107.48508347644675,
+        "lo": 107.48508347644675,
+        "status": "single"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": true
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 198.15333333333334,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "lo": 42.5,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 10.58,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 10.58,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 10.58,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 10.58,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 10.58,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 10.58,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x0.15",
+    "hi": 24.348923658548642,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 24.348923658548642,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 24.348923658548642,
+        "lo": 24.348923658548642,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 10.58,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 10.58,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 10.58,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 10.58,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 10.58,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 10.58,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 10.58,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 10.58,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 10.58,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 75.23333333333333,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "lo": 10.58,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 10.58,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 10.58,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 9.25,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 9.25,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 9.25,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 9.25,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 9.25,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 9.25,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x0.35",
+    "hi": 21.11782916856,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 21.11782916856,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 21.11782916856,
+        "lo": 21.11782916856,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 9.25,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 9.25,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 9.25,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 9.25,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 9.25,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 9.25,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 9.25,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 9.25,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 9.25,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 65.85333333333334,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "lo": 9.25,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 9.25,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 9.25,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  }
+]

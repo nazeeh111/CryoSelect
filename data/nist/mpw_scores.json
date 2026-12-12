@@ -1,0 +1,1724 @@
+[
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2037.1
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1752.2
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1131.6
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 757.81
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 457.57
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 287.43
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 162.86
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-10_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 71.575
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 121.54
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 125.03
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 111.63
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 107.74
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 95.44
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 61.835
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 38.849
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-1_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 25.176
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 15.111
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 8.9485
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.8439
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 146.49
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 145.89
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 142.05
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 152.22
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-2_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 113.12
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 76.979
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 49.782
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 33.192
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 20.28
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 11.733
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 163.89
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 167.18
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-3_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 126.54
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 187.1
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 141.91
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 173.27
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 145.36
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 90.81
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 60.286
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 38.468
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-4_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 23.727
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 13.703
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 5.9882
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 224.7
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 165.06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 15.553
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 245.72
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 293.18
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-5_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 268.3
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 221.69
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 94.21
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 60.624
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 36.761
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 21.581
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 354.58
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 528.01
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-6_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 481.35
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 382.49
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 168.73
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 107.24
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 65.592
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 37.416
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 16.072
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 646.24
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-7_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 971.53
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 865.74
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 741.28
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 497.06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 319.28
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 197.55
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 119.58
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 68.246
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-8_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1616.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1465.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1260.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 840.6
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 545.37
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 337.5
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 206.3
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 116.78
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8-9_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2294.1
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 132.35
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 122.2
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 102.27
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 43.171
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 10.2175
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 167.94
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 128.83
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-20_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 52.216
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 13.618
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 203.87
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 191.5
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 157.91
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 106.53
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 66.533
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 43.382
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-21_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 15.749
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 276.72
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 342.04
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 311.88
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 267.12
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 182.16
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 111.24
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 69.504
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-22_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 44.156
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 25.847
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 554.53
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 523.73
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 300.31
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 189.01
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 120.95
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-23_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 43.593
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1083.88
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 979.6
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 842.17
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 582.75
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 378.65
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 232.23
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 144.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-24_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 82.964
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1076.43
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1793.5
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1647.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1434.0
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 996.57
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 629.15
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 398.0
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-25_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 242.88
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 140.34
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2509.1
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2328.3
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1999.1
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1387.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 897.57
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 566.6
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-nfet_01v8_lvt-26_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 198.91
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-11_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 16.018
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 11.4532
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1.20488
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00341844
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 6.12e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.64e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.52e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-11_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.24e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.4e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-12_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 20.449
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.902
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0051524
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.748e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 4.68e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.44e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-12_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.24e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.4e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-13_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 27.864
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 22.0272
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.69484
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0097904
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 5.496e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.24e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-13_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.04e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-14_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 31.356
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-14_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 42.401
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-14_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 29.8352
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-14_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1.17732
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-14_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00441108
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-14_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 4.604e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-14_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.4e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-14_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.4e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-15_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.32e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-15_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 53.429
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-15_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 4.02e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-15_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.68e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-15_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 79.353
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-15_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 79.035
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-15_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 49.84
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-15_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.63368
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-16_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0048992
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-16_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 4.392e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-16_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.52e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-16_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.04e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-16_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.32e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-16_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 95.045
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-16_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 146.34
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-16_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 107.064
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-17_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 9.3072
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-17_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.011304
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-17_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.592e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-17_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.52e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-17_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.08e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-17_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.16e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-17_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 264.24
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 120.832
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 7.9212
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0070624
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.428e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.48e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.32e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-18_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.16e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8-18_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 380.36
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 155.892
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 10.2696
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.009828
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 1.948e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.32e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.32e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.56e-06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8-19_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.28e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8_lvt-27_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 16.036
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-27_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 2.81596
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-27_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0276428
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-27_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00315092
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-27_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00032792
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-27_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 8.992e-05
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-27_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 4.216e-05
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8_lvt-27_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 21.48
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 3.89632
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00210876
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00147368
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0007848
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00012308
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8_lvt-28_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 40.193
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 7.2408
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-28_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.123572
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00239624
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00064972
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00034596
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 9.948e-05
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8_lvt-29_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 146.23
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.196292
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0141068
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-29_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0091224
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00082152
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00038036
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8_lvt-30_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 256.06
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 44.226
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.287624
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.029122
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0108892
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-30_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00207712
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_1",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0004842
+  },
+  {
+    "bottleneck": 3,
+    "id": "mpw-pfet_01v8_lvt-31_2",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 379.34
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_3",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 61.62
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_4",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.399776
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_5",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.0304188
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_6",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.011642
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_7",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00051824
+  },
+  {
+    "bottleneck": 1,
+    "id": "mpw-pfet_01v8_lvt-31_8",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 0.00015332
+  }
+]

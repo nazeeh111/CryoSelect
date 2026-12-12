@@ -1,0 +1,6846 @@
+[
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 839.55,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1129.1533333333334,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 1050.7533333333333,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 1000.7733333333334,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 1000.7733333333334,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 797.7933333333334,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 797.7933333333334,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 797.7933333333334,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 797.7933333333334,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-1.6x0.15",
+    "hi": 1965.7011561361326,
+    "id": "U01",
+    "lo": 1965.7011561361326,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 1965.7011561361326,
+        "lo": 1965.7011561361326,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 3,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 839.55,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 558,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 1000.7733333333334,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 839.55,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 930,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 1000.7733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 1000.7733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 1000.7733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1000.7733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 797.7933333333334,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 797.7933333333334,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x0.15",
+    "hi": 928.45,
+    "id": "U01",
+    "lo": 839.55,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 884.3,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 45.065000000000005,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 928.45,
+        "lo": 797.7933333333334,
+        "status": "single"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 928.45,
+        "lo": 839.55,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 10000.0,
+    "id": "U02",
+    "lo": 191.175,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      10
+    ],
+    "points": 186,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 191.175,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 3747.7,
+    "id": "U02",
+    "lo": 3390.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      10
+    ],
+    "points": 186,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 3747.7,
+    "id": "U02",
+    "lo": 3390.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      10
+    ],
+    "points": 186,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-7x0.19",
+    "hi": 470.487218085104,
+    "id": "U02",
+    "lo": 470.487218085104,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      10
+    ],
+    "points": 186,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 470.487218085104,
+        "lo": 470.487218085104,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 10000.0,
+    "id": "U02",
+    "lo": 191.175,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      10
+    ],
+    "points": 186,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 191.175,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 3747.7,
+    "id": "U02",
+    "lo": 3390.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      10
+    ],
+    "points": 930,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 4285.733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 4285.733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 4285.733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 4285.733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 3747.7,
+    "id": "U02",
+    "lo": 3390.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      10
+    ],
+    "points": 186,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-7x0.19",
+    "hi": 3747.7,
+    "id": "U02",
+    "lo": 3390.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      10
+    ],
+    "points": 1116,
+    "reference_ua": 3562.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 191.175,
+        "status": "single"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 3747.7,
+        "lo": 3390.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 692.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 896.3333333333334,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 861.4733333333334,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 834.1733333333333,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 834.1733333333333,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 692.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 666.3133333333333,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 666.3133333333333,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 666.3133333333333,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 666.3133333333333,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-1.6x0.25",
+    "hi": 1912.9756126921022,
+    "id": "U03",
+    "lo": 1912.9756126921022,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 1912.9756126921022,
+        "lo": 1912.9756126921022,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 3,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 666.3133333333333,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 558,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 879.5333333333333,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 666.3133333333333,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 692.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 930,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 834.1733333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 834.1733333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 834.1733333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 834.1733333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 692.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 666.3133333333333,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 666.3133333333333,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x0.25",
+    "hi": 765.7,
+    "id": "U03",
+    "lo": 692.3,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 729.4,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 36.135,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 765.7,
+        "lo": 666.3133333333333,
+        "status": "single"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 765.7,
+        "lo": 692.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 765.7,
+        "lo": 692.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 765.7,
+        "lo": 692.3,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 765.7,
+        "lo": 692.3,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 801.1333333333333,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 701.7333333333332,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 683.5333333333333,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 683.5333333333333,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-100x100",
+    "hi": 1059.4532956941998,
+    "id": "U04",
+    "lo": 1059.4532956941998,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 1059.4532956941998,
+        "lo": 1059.4532956941998,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 930,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 683.5333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 683.5333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 683.5333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 683.5333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-100x100",
+    "hi": 439.15,
+    "id": "U04",
+    "lo": 396.85,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 418.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 14.094999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 439.15,
+        "lo": 396.85,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 498.73333333333335,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 487.5333333333333,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 477.73333333333335,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 477.73333333333335,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-1.6x1",
+    "hi": 1082.8016343472177,
+    "id": "U05",
+    "lo": 1082.8016343472177,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 1082.8016343472177,
+        "lo": 1082.8016343472177,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 930,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 477.73333333333335,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 477.73333333333335,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 477.73333333333335,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 477.73333333333335,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x1",
+    "hi": 383.395,
+    "id": "U05",
+    "lo": 346.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 364.79,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 16.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 383.395,
+        "lo": 346.405,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 935.5333333333333,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 908.9333333333334,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 890.7333333333332,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 890.7333333333332,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-3x1",
+    "hi": 2212.7681801301064,
+    "id": "U06",
+    "lo": 2212.7681801301064,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 2212.7681801301064,
+        "lo": 2212.7681801301064,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 930,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 890.7333333333332,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 890.7333333333332,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 890.7333333333332,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 890.7333333333332,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-3x1",
+    "hi": 709.0,
+    "id": "U06",
+    "lo": 641.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 668.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 34.805,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 709.0,
+        "lo": 641.0,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 22.873333333333335,
+    "id": "U07",
+    "lo": 0.1399999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 22.873333333333335,
+        "lo": 0.1399999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 13.48,
+    "id": "U07",
+    "lo": 11.719999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 13.48,
+    "id": "U07",
+    "lo": 11.719999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.64x20",
+    "hi": 29.908916383871787,
+    "id": "U07",
+    "lo": 29.908916383871787,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 29.908916383871787,
+        "lo": 29.908916383871787,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 13.48,
+    "id": "U07",
+    "lo": 11.719999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 20.773333333333333,
+    "id": "U07",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 20.773333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 13.48,
+    "id": "U07",
+    "lo": 11.719999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-0.64x20",
+    "hi": 13.48,
+    "id": "U07",
+    "lo": 11.719999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 12.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 13.48,
+        "lo": 11.719999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 3,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 99.87333333333333,
+    "id": "U08",
+    "lo": 2.3150000000000004,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 558,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 2.3150000000000004,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 100.85333333333334,
+        "lo": 2.3150000000000004,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 99.87333333333333,
+        "lo": 2.3150000000000004,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 71.44,
+    "id": "U08",
+    "lo": 64.16,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 71.44,
+    "id": "U08",
+    "lo": 64.16,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-1.6x8",
+    "hi": 158.33914461223694,
+    "id": "U08",
+    "lo": 158.33914461223694,
+    "loss": 0.32010000000000005,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.32010000000000005,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 158.33914461223694,
+        "lo": 158.33914461223694,
+        "status": "single"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": true
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 71.44,
+    "id": "U08",
+    "lo": 64.16,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 2.3150000000000004,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 98.33333333333333,
+    "id": "U08",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 98.33333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 71.44,
+    "id": "U08",
+    "lo": 64.16,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "n-1.6x8",
+    "hi": 71.44,
+    "id": "U08",
+    "lo": 64.16,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 67.99,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 2.3150000000000004,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 71.44,
+        "lo": 64.16,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 130.78,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 130.78,
+        "lo": 2.0733333333333333,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 130.78,
+        "lo": 2.885,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 2.885,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 246.79000000000002,
+        "lo": 32.82,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 236.9333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 236.9333333333333,
+        "lo": 2.885,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 236.9333333333333,
+        "lo": 62.459999999999994,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 236.9333333333333,
+        "lo": 81.08000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-1.6x0.35",
+    "hi": 0.0,
+    "id": "U09",
+    "lo": 0.0,
+    "loss": 0.06240000000000001,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 186,
+    "reference_ua": 106.24,
+    "refused": false,
+    "regret": 0.06240000000000001,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "single",
+    "wrong": true
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 2.0733333333333333,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 112.3,
+        "lo": 2.885,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 236.9333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 236.9333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 112.3,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 236.9333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 236.9333333333333,
+        "lo": 62.459999999999994,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 112.3,
+    "id": "U09",
+    "lo": 99.7,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 106.24,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 246.79000000000002,
+        "lo": 32.82,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 236.9333333333333,
+        "lo": 62.459999999999994,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 236.9333333333333,
+        "lo": 81.08000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 112.3,
+        "lo": 99.7,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 41.32,
+    "id": "U10",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 372,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 41.32,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 32.08,
+    "id": "U10",
+    "lo": 27.12,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 372,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 132.97,
+        "lo": 4.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 32.08,
+        "lo": 27.12,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 5,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 32.08,
+    "id": "U10",
+    "lo": 27.12,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 930,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 118.77333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 118.77333333333333,
+        "lo": 1.27,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 118.77333333333333,
+        "lo": 13.82,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 118.77333333333333,
+        "lo": 21.42,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 32.08,
+        "lo": 27.12,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-1.6x0.35",
+    "hi": 0.0,
+    "id": "U10",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 186,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 32.08,
+    "id": "U10",
+    "lo": 0.9333333333333332,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 372,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 32.08,
+        "lo": 0.9333333333333332,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 3,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 32.08,
+    "id": "U10",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 558,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 118.77333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 118.77333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 32.08,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 3,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 32.08,
+    "id": "U10",
+    "lo": 27.12,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 558,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 118.77333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 118.77333333333333,
+        "lo": 13.82,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 32.08,
+        "lo": 27.12,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x0.35",
+    "hi": 32.08,
+    "id": "U10",
+    "lo": 27.12,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1480
+    ],
+    "points": 1116,
+    "reference_ua": 30.48,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 132.97,
+        "lo": 4.7,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 118.77333333333333,
+        "lo": 13.82,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 118.77333333333333,
+        "lo": 21.42,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 32.08,
+        "lo": 27.12,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 32.08,
+        "lo": 27.12,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 8.98,
+    "id": "U11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 8.98,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 48.13,
+    "id": "U11",
+    "lo": 2.42,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 48.13,
+        "lo": 2.42,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 8.56,
+    "id": "U11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 8.56,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.84x0.5",
+    "hi": 0.0,
+    "id": "U11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 8.56,
+    "id": "U11",
+    "lo": 0.17333333333333334,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 8.56,
+        "lo": 0.17333333333333334,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 39.67333333333334,
+    "id": "U11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 39.67333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 8.56,
+    "id": "U11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 8.56,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-0.84x0.5",
+    "hi": 8.56,
+    "id": "U11",
+    "lo": 5.84,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 7.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 48.13,
+        "lo": 2.42,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 39.67333333333334,
+        "lo": 4.319999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 39.67333333333334,
+        "lo": 5.08,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 8.56,
+        "lo": 5.84,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 8.56,
+        "lo": 5.84,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 11.08,
+    "id": "U12",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 11.08,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 20.935,
+    "id": "U12",
+    "lo": 0.52,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 20.935,
+        "lo": 0.52,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 9.4,
+    "id": "U12",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 9.4,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.55x0.35",
+    "hi": 0.0,
+    "id": "U12",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 23.153333333333336,
+    "id": "U12",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 23.153333333333336,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 23.153333333333336,
+    "id": "U12",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 23.153333333333336,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 9.4,
+    "id": "U12",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 9.4,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-0.55x0.35",
+    "hi": 9.4,
+    "id": "U12",
+    "lo": 6.6,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 8.04,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 20.935,
+        "lo": 0.52,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 20.935,
+        "lo": 3.1800000000000006,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 20.935,
+        "lo": 5.08,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 9.4,
+        "lo": 6.6,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 9.4,
+        "lo": 6.6,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 140.02,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 140.02,
+        "lo": 4.4799999999999995,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 140.02,
+        "lo": 5.45,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 5.45,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 453.85,
+        "lo": 16.1,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 109.78,
+        "lo": 4.4799999999999995,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-5x0.35",
+    "hi": 0.0,
+    "id": "U13",
+    "lo": 0.0,
+    "loss": 0.03600000000000003,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 186,
+    "reference_ua": 103.6,
+    "refused": false,
+    "regret": 0.03600000000000003,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "single",
+    "wrong": true
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 4.4799999999999995,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 109.78,
+        "lo": 5.45,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 411.93333333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 411.93333333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 109.78,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 10,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x0.35",
+    "hi": 109.78,
+    "id": "U13",
+    "lo": 97.41999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 1116,
+    "reference_ua": 103.6,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 453.85,
+        "lo": 16.1,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 411.93333333333334,
+        "lo": 45.36,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 411.93333333333334,
+        "lo": 71.58000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 109.78,
+        "lo": 97.41999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 5.2,
+    "id": "U14",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 5.2,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 26.919999999999998,
+    "id": "U14",
+    "lo": 0.8999999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 26.919999999999998,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 5.2,
+    "id": "U14",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 5.2,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x0.5",
+    "hi": 0.0,
+    "id": "U14",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 5.2,
+    "id": "U14",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 5.2,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 24.55333333333333,
+    "id": "U14",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 24.55333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 5.2,
+    "id": "U14",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 5.2,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-0.42x0.5",
+    "hi": 5.2,
+    "id": "U14",
+    "lo": 2.8,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 3.72,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 26.919999999999998,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 24.55333333333333,
+        "lo": 2.04,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 24.55333333333333,
+        "lo": 2.42,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 5.2,
+        "lo": 2.8,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 5.2,
+        "lo": 2.8,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 6.46,
+    "id": "U15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 6.46,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 30.595,
+    "id": "U15",
+    "lo": 1.2799999999999998,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 30.595,
+        "lo": 1.2799999999999998,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 5.62,
+    "id": "U15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 5.62,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.55x0.5",
+    "hi": 0.0,
+    "id": "U15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 5.62,
+    "id": "U15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 5.62,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 27.353333333333335,
+    "id": "U15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 27.353333333333335,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 5.62,
+    "id": "U15",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 5.62,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-0.55x0.5",
+    "hi": 5.62,
+    "id": "U15",
+    "lo": 3.1800000000000006,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 4.24,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 30.595,
+        "lo": 1.2799999999999998,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 27.353333333333335,
+        "lo": 2.42,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 27.353333333333335,
+        "lo": 2.8,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 5.62,
+        "lo": 3.1800000000000006,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 5.62,
+        "lo": 3.1800000000000006,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 9.82,
+    "id": "U16",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 9.82,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 26.71,
+    "id": "U16",
+    "lo": 2.42,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 26.71,
+        "lo": 2.42,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 8.98,
+    "id": "U16",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 8.98,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.64x0.5",
+    "hi": 0.0,
+    "id": "U16",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 8.98,
+    "id": "U16",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 8.98,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 29.453333333333333,
+    "id": "U16",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 29.453333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 8.98,
+    "id": "U16",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 8.98,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-0.64x0.5",
+    "hi": 8.98,
+    "id": "U16",
+    "lo": 6.22,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 7.96,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 26.71,
+        "lo": 2.42,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 26.71,
+        "lo": 4.319999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 26.71,
+        "lo": 5.46,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 8.98,
+        "lo": 6.22,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 8.98,
+        "lo": 6.22,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 4.36,
+    "id": "U17",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      740
+    ],
+    "points": 372,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 4.36,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 4.36,
+    "id": "U17",
+    "lo": 2.04,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      740
+    ],
+    "points": 372,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 131.395,
+        "lo": 1.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 4.36,
+        "lo": 2.04,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 4.36,
+    "id": "U17",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 4.36,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-5x2",
+    "hi": 0.0,
+    "id": "U17",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 4.36,
+    "id": "U17",
+    "lo": 1.4399999999999997,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      740
+    ],
+    "points": 372,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 4.36,
+        "lo": 1.4399999999999997,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 77.89333333333333,
+    "id": "U17",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 77.89333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 4.36,
+    "id": "U17",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 4.36,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x2",
+    "hi": 4.36,
+    "id": "U17",
+    "lo": 2.04,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      740
+    ],
+    "points": 1116,
+    "reference_ua": 3.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 131.395,
+        "lo": 1.66,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 77.89333333333333,
+        "lo": 1.66,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 77.89333333333333,
+        "lo": 2.04,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 4.36,
+        "lo": 2.04,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 4.36,
+        "lo": 2.04,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 2.68,
+    "id": "U18",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      740
+    ],
+    "points": 372,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 2.68,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 2.68,
+    "id": "U18",
+    "lo": 0.8999999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      740
+    ],
+    "points": 372,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 111.13,
+        "lo": 0.8999999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 2.68,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 2.68,
+    "id": "U18",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 2.68,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x4",
+    "hi": 0.0,
+    "id": "U18",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 58.85333333333333,
+    "id": "U18",
+    "lo": 0.52,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      740
+    ],
+    "points": 372,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 58.85333333333333,
+        "lo": 0.52,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 58.85333333333333,
+    "id": "U18",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 58.85333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 2.68,
+    "id": "U18",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      740
+    ],
+    "points": 186,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 2.68,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-7x4",
+    "hi": 2.68,
+    "id": "U18",
+    "lo": 0.8999999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      740
+    ],
+    "points": 1116,
+    "reference_ua": 1.76,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 111.13,
+        "lo": 0.8999999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 58.85333333333333,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 58.85333333333333,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 2.68,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 2.68,
+        "lo": 0.8999999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 1.0,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 5.1850000000000005,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 5.1850000000000005,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 1.0,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.84x8",
+    "hi": 0.0,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 2.7133333333333334,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 2.7133333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 2.7133333333333334,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 2.7133333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 1.0,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-0.84x8",
+    "hi": 1.0,
+    "id": "U19",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 0.084,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 5.1850000000000005,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 2.7133333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 2.7133333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 1.0,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 10.015,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 10.015,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 1.0,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-1.6x8",
+    "hi": 0.0,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 1.0,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 5.093333333333333,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 5.093333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 1.0,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-1.6x8",
+    "hi": 1.0,
+    "id": "U20",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 0.196,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 10.015,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 5.093333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 5.093333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 1.84,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1.84,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 35.53,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 35.53,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 1.42,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 1.42,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-5x8",
+    "hi": 0.0,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 17.973333333333333,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 17.973333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 17.973333333333333,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 17.973333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 1.42,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 1.42,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-5x8",
+    "hi": 1.42,
+    "id": "U21",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 0.56,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 35.53,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 17.973333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 17.973333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 1.42,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 1.42,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 2.68,
+    "id": "U22",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 2.68,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 53.38,
+    "id": "U22",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "direct",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 370,
+        "hi": 53.38,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 2.26,
+    "id": "U22",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 2.26,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x8",
+    "hi": 0.0,
+    "id": "U22",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 2.26,
+    "id": "U22",
+    "lo": 0.1399999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      370
+    ],
+    "points": 372,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 2.26,
+        "lo": 0.1399999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 26.793333333333333,
+    "id": "U22",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 740,
+        "hi": 26.793333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 2.26,
+    "id": "U22",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      370
+    ],
+    "points": 186,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1480,
+        "hi": 2.26,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 6,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 2.26,
+    "id": "U22",
+    "lo": 0.1399999999999999,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      370
+    ],
+    "points": 1116,
+    "reference_ua": 1.6,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 10,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 370,
+        "hi": 53.38,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 740,
+        "hi": 26.793333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1110,
+        "hi": 26.793333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1480,
+        "hi": 2.26,
+        "lo": 0.1399999999999999,
+        "status": "fallback"
+      },
+      {
+        "drain_mv": 1850,
+        "hi": 2.26,
+        "lo": 0.1399999999999999,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  }
+]

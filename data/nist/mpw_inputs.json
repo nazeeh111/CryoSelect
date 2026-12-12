@@ -1,0 +1,6890 @@
+[
+  {
+    "columns": {
+      "100": [
+        526.1,
+        941.8,
+        1174.6
+      ],
+      "1800": [
+        1365.4,
+        2521.3,
+        3694.1
+      ]
+    },
+    "elr": {
+      "beta": 0.018771545455,
+      "vt_mv": 867.48439
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x0.18",
+    "id": "mpw-nfet_01v8-10_1",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        470.5,
+        812.5,
+        1009.0
+      ],
+      "1800": [
+        1088.9,
+        2146.0,
+        3181.3
+      ]
+    },
+    "elr": {
+      "beta": 0.015652090909,
+      "vt_mv": 845.67127
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x0.25",
+    "id": "mpw-nfet_01v8-10_2",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        322.8,
+        521.4,
+        630.4
+      ],
+      "1800": [
+        746.7,
+        1499.4,
+        2259.2
+      ]
+    },
+    "elr": {
+      "beta": 0.009461363636,
+      "vt_mv": 800.31227
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x0.5",
+    "id": "mpw-nfet_01v8-10_3",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        222.3,
+        352.1,
+        421.5
+      ],
+      "1800": [
+        520.1,
+        1066.1,
+        1635.0
+      ]
+    },
+    "elr": {
+      "beta": 0.006313954545,
+      "vt_mv": 788.50029
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x1",
+    "id": "mpw-nfet_01v8-10_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        140.6,
+        217.6,
+        254.9
+      ],
+      "1800": [
+        325.0,
+        684.9,
+        1079.6
+      ]
+    },
+    "elr": {
+      "beta": 0.003936454545,
+      "vt_mv": 778.80673
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x2",
+    "id": "mpw-nfet_01v8-10_5",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        88.7,
+        134.2,
+        154.1
+      ],
+      "1800": [
+        203.0,
+        436.4,
+        702.3
+      ]
+    },
+    "elr": {
+      "beta": 0.002412272727,
+      "vt_mv": 766.82156
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x4",
+    "id": "mpw-nfet_01v8-10_6",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        51.3,
+        75.4,
+        85.3
+      ],
+      "1800": [
+        116.6,
+        255.1,
+        416.4
+      ]
+    },
+    "elr": {
+      "beta": 0.001372518182,
+      "vt_mv": 755.49216
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x8",
+    "id": "mpw-nfet_01v8-10_7",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        23.1,
+        33.1,
+        36.9
+      ],
+      "1800": [
+        53.5,
+        118.5,
+        194.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000603373636,
+      "vt_mv": 736.24555
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x20",
+    "id": "mpw-nfet_01v8-10_8",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "10_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        29.6,
+        55.6,
+        70.5
+      ],
+      "1800": [
+        77.7,
+        154.0,
+        229.5
+      ]
+    },
+    "elr": {
+      "beta": 0.001112236364,
+      "vt_mv": 883.34265
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.36x0.15",
+    "id": "mpw-nfet_01v8-1_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.36
+  },
+  {
+    "columns": {
+      "100": [
+        32.2,
+        57.8,
+        72.5
+      ],
+      "1800": [
+        82.2,
+        161.6,
+        239.3
+      ]
+    },
+    "elr": {
+      "beta": 0.001163090909,
+      "vt_mv": 870.42989
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.39x0.15",
+    "id": "mpw-nfet_01v8-1_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.39
+  },
+  {
+    "columns": {
+      "100": [
+        19.3,
+        47.6,
+        65.6
+      ],
+      "1800": [
+        54.4,
+        131.1,
+        208.0
+      ]
+    },
+    "elr": {
+      "beta": 0.001053027273,
+      "vt_mv": 966.67944
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x0.15",
+    "id": "mpw-nfet_01v8-1_3",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        27.1,
+        48.7,
+        62.0
+      ],
+      "1800": [
+        66.7,
+        137.3,
+        207.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000949118182,
+      "vt_mv": 860.20316
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x0.18",
+    "id": "mpw-nfet_01v8-1_4",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        22.9,
+        43.0,
+        55.4
+      ],
+      "1800": [
+        54.4,
+        116.2,
+        179.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000829945455,
+      "vt_mv": 873.29857
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x0.25",
+    "id": "mpw-nfet_01v8-1_5",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        16.3,
+        28.2,
+        36.0
+      ],
+      "1800": [
+        39.8,
+        83.6,
+        130.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000478418182,
+      "vt_mv": 808.3702
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x0.5",
+    "id": "mpw-nfet_01v8-1_6",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        10.4,
+        17.9,
+        22.4
+      ],
+      "1800": [
+        23.8,
+        53.0,
+        86.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000305695455,
+      "vt_mv": 804.60277
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x1",
+    "id": "mpw-nfet_01v8-1_7",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        7.2,
+        11.8,
+        14.3
+      ],
+      "1800": [
+        15.2,
+        34.5,
+        57.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000202579091,
+      "vt_mv": 787.73229
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x2",
+    "id": "mpw-nfet_01v8-1_8",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "1_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        4.3,
+        6.9,
+        8.2
+      ],
+      "1800": [
+        8.7,
+        20.3,
+        34.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000121846364,
+      "vt_mv": 793.158
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x4",
+    "id": "mpw-nfet_01v8-2_1",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        2.6,
+        4.1,
+        4.7
+      ],
+      "1800": [
+        5.8,
+        13.2,
+        22.0
+      ]
+    },
+    "elr": {
+      "beta": 7.0026273e-05,
+      "vt_mv": 762.80483
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x8",
+    "id": "mpw-nfet_01v8-2_2",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        1.2,
+        1.7,
+        2.0
+      ],
+      "1800": [
+        2.6,
+        6.1,
+        10.2
+      ]
+    },
+    "elr": {
+      "beta": 3.1204182e-05,
+      "vt_mv": 765.15193
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.42x20",
+    "id": "mpw-nfet_01v8-2_3",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        33.1,
+        65.3,
+        84.1
+      ],
+      "1800": [
+        91.0,
+        188.0,
+        283.5
+      ]
+    },
+    "elr": {
+      "beta": 0.001384845455,
+      "vt_mv": 910.81558
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.52x0.15",
+    "id": "mpw-nfet_01v8-2_4",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.52
+  },
+  {
+    "columns": {
+      "100": [
+        31.6,
+        64.8,
+        84.0
+      ],
+      "1800": [
+        90.2,
+        188.6,
+        286.0
+      ]
+    },
+    "elr": {
+      "beta": 0.001392936364,
+      "vt_mv": 922.54472
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.54x0.15",
+    "id": "mpw-nfet_01v8-2_5",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.54
+  },
+  {
+    "columns": {
+      "100": [
+        38.0,
+        65.3,
+        81.2
+      ],
+      "1800": [
+        94.0,
+        186.4,
+        277.9
+      ]
+    },
+    "elr": {
+      "beta": 0.001273109091,
+      "vt_mv": 849.25722
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.54x0.18",
+    "id": "mpw-nfet_01v8-2_6",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.54
+  },
+  {
+    "columns": {
+      "100": [
+        38.8,
+        69.5,
+        87.0
+      ],
+      "1800": [
+        101.4,
+        201.1,
+        299.9
+      ]
+    },
+    "elr": {
+      "beta": 0.001471954545,
+      "vt_mv": 882.82587
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x0.15",
+    "id": "mpw-nfet_01v8-2_7",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        25.5,
+        50.2,
+        65.5
+      ],
+      "1800": [
+        61.6,
+        138.0,
+        217.3
+      ]
+    },
+    "elr": {
+      "beta": 0.001004063636,
+      "vt_mv": 896.40914
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x0.25",
+    "id": "mpw-nfet_01v8-2_8",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "2_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        19.0,
+        34.4,
+        44.5
+      ],
+      "1800": [
+        44.9,
+        99.8,
+        159.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000602340909,
+      "vt_mv": 834.16851
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x0.5",
+    "id": "mpw-nfet_01v8-3_1",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        13.2,
+        23.0,
+        29.0
+      ],
+      "1800": [
+        29.2,
+        66.9,
+        109.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000403460909,
+      "vt_mv": 820.9939
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x1",
+    "id": "mpw-nfet_01v8-3_2",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        9.5,
+        15.6,
+        18.8
+      ],
+      "1800": [
+        19.6,
+        44.7,
+        73.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000279713636,
+      "vt_mv": 803.47368
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x2",
+    "id": "mpw-nfet_01v8-3_3",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        5.8,
+        9.4,
+        11.1
+      ],
+      "1800": [
+        12.3,
+        27.9,
+        46.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000172087273,
+      "vt_mv": 798.05257
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x4",
+    "id": "mpw-nfet_01v8-3_4",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        3.4,
+        5.3,
+        6.2
+      ],
+      "1800": [
+        7.5,
+        17.3,
+        28.7
+      ]
+    },
+    "elr": {
+      "beta": 9.7416364e-05,
+      "vt_mv": 782.73521
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.55x8",
+    "id": "mpw-nfet_01v8-3_5",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        35.8,
+        73.8,
+        95.0
+      ],
+      "1800": [
+        97.4,
+        206.9,
+        315.6
+      ]
+    },
+    "elr": {
+      "beta": 0.0015634,
+      "vt_mv": 920.82489
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.6x0.15",
+    "id": "mpw-nfet_01v8-3_6",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.6
+  },
+  {
+    "columns": {
+      "100": [
+        39.6,
+        75.7,
+        95.8
+      ],
+      "1800": [
+        109.2,
+        220.2,
+        328.9
+      ]
+    },
+    "elr": {
+      "beta": 0.001675818182,
+      "vt_mv": 910.87773
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.61x0.15",
+    "id": "mpw-nfet_01v8-3_7",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.61
+  },
+  {
+    "columns": {
+      "100": [
+        27.8,
+        55.8,
+        73.4
+      ],
+      "1800": [
+        68.1,
+        153.6,
+        242.0
+      ]
+    },
+    "elr": {
+      "beta": 0.0010961,
+      "vt_mv": 896.65434
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.61x0.25",
+    "id": "mpw-nfet_01v8-3_8",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "3_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.61
+  },
+  {
+    "columns": {
+      "100": [
+        44.5,
+        84.9,
+        109.3
+      ],
+      "1800": [
+        116.4,
+        234.8,
+        351.8
+      ]
+    },
+    "elr": {
+      "beta": 0.001704390909,
+      "vt_mv": 888.05406
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.64x0.15",
+    "id": "mpw-nfet_01v8-4_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        32.5,
+        63.1,
+        77.3
+      ],
+      "1800": [
+        95.0,
+        200.0,
+        304.4
+      ]
+    },
+    "elr": {
+      "beta": 0.001408072727,
+      "vt_mv": 918.70577
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x0.15",
+    "id": "mpw-nfet_01v8-4_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        39.6,
+        77.5,
+        101.7
+      ],
+      "1800": [
+        100.1,
+        211.2,
+        323.2
+      ]
+    },
+    "elr": {
+      "beta": 0.001582163636,
+      "vt_mv": 899.32279
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x0.18",
+    "id": "mpw-nfet_01v8-4_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        35.4,
+        65.6,
+        84.6
+      ],
+      "1800": [
+        84.7,
+        178.6,
+        274.3
+      ]
+    },
+    "elr": {
+      "beta": 0.0012867,
+      "vt_mv": 874.59244
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x0.25",
+    "id": "mpw-nfet_01v8-4_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        21.5,
+        38.2,
+        48.5
+      ],
+      "1800": [
+        52.0,
+        114.1,
+        180.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000693172727,
+      "vt_mv": 837.9041
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x0.5",
+    "id": "mpw-nfet_01v8-4_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        16.2,
+        27.8,
+        34.9
+      ],
+      "1800": [
+        35.8,
+        80.8,
+        131.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000479112727,
+      "vt_mv": 810.53686
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x1",
+    "id": "mpw-nfet_01v8-4_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        10.7,
+        17.9,
+        21.9
+      ],
+      "1800": [
+        22.1,
+        51.1,
+        85.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000315436364,
+      "vt_mv": 805.89256
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x2",
+    "id": "mpw-nfet_01v8-4_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        6.7,
+        10.8,
+        12.9
+      ],
+      "1800": [
+        14.1,
+        32.5,
+        54.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000199901818,
+      "vt_mv": 803.71628
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x4",
+    "id": "mpw-nfet_01v8-4_8",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "4_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        4.0,
+        6.2,
+        7.2
+      ],
+      "1800": [
+        8.6,
+        19.9,
+        33.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000110350909,
+      "vt_mv": 778.70809
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x8",
+    "id": "mpw-nfet_01v8-5_1",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        1.8,
+        2.7,
+        3.1
+      ],
+      "1800": [
+        3.9,
+        9.3,
+        15.7
+      ]
+    },
+    "elr": {
+      "beta": 4.9104182e-05,
+      "vt_mv": 775.92795
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.65x20",
+    "id": "mpw-nfet_01v8-5_2",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.65
+  },
+  {
+    "columns": {
+      "100": [
+        52.0,
+        101.4,
+        131.0
+      ],
+      "1800": [
+        141.5,
+        283.9,
+        423.5
+      ]
+    },
+    "elr": {
+      "beta": 0.0020833,
+      "vt_mv": 899.76366
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.74x0.15",
+    "id": "mpw-nfet_01v8-5_3",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.74
+  },
+  {
+    "columns": {
+      "100": [
+        38.1,
+        74.1,
+        96.7
+      ],
+      "1800": [
+        91.9,
+        200.8,
+        310.9
+      ]
+    },
+    "elr": {
+      "beta": 0.001502018182,
+      "vt_mv": 895.44044
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.74x0.25",
+    "id": "mpw-nfet_01v8-5_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.74
+  },
+  {
+    "columns": {
+      "100": [
+        4.5,
+        7.0,
+        8.2
+      ],
+      "1800": [
+        9.6,
+        22.3,
+        37.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000133663636,
+      "vt_mv": 796.87411
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.74x8",
+    "id": "mpw-nfet_01v8-5_5",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.74
+  },
+  {
+    "columns": {
+      "100": [
+        57.9,
+        111.4,
+        142.9
+      ],
+      "1800": [
+        152.9,
+        310.6,
+        464.6
+      ]
+    },
+    "elr": {
+      "beta": 0.002287054545,
+      "vt_mv": 895.565
+    },
+    "family": "nfet_01v8",
+    "group": "n-0.84x0.15",
+    "id": "mpw-nfet_01v8-5_6",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.84
+  },
+  {
+    "columns": {
+      "100": [
+        57.4,
+        129.2,
+        171.0
+      ],
+      "1800": [
+        165.5,
+        353.6,
+        538.1
+      ]
+    },
+    "elr": {
+      "beta": 0.0028095,
+      "vt_mv": 945.82197
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x0.15",
+    "id": "mpw-nfet_01v8-5_7",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        57.2,
+        119.4,
+        157.1
+      ],
+      "1800": [
+        139.2,
+        312.1,
+        484.3
+      ]
+    },
+    "elr": {
+      "beta": 0.002496018182,
+      "vt_mv": 921.00007
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x0.18",
+    "id": "mpw-nfet_01v8-5_8",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "5_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        54.0,
+        100.2,
+        128.1
+      ],
+      "1800": [
+        128.5,
+        273.8,
+        420.3
+      ]
+    },
+    "elr": {
+      "beta": 0.001989963636,
+      "vt_mv": 876.85339
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x0.25",
+    "id": "mpw-nfet_01v8-6_1",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        24.3,
+        43.1,
+        54.5
+      ],
+      "1800": [
+        54.0,
+        124.0,
+        202.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000783227273,
+      "vt_mv": 836.89107
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x1",
+    "id": "mpw-nfet_01v8-6_2",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        17.1,
+        28.4,
+        34.5
+      ],
+      "1800": [
+        35.1,
+        80.7,
+        133.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000503541818,
+      "vt_mv": 805.04073
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x2",
+    "id": "mpw-nfet_01v8-6_3",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        10.9,
+        17.3,
+        20.4
+      ],
+      "1800": [
+        22.8,
+        51.4,
+        85.4
+      ]
+    },
+    "elr": {
+      "beta": 0.00030901,
+      "vt_mv": 788.57345
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x4",
+    "id": "mpw-nfet_01v8-6_4",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        6.3,
+        9.8,
+        11.3
+      ],
+      "1800": [
+        13.6,
+        31.5,
+        52.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000178201818,
+      "vt_mv": 780.71563
+    },
+    "family": "nfet_01v8",
+    "group": "n-1x8",
+    "id": "mpw-nfet_01v8-6_5",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        82.1,
+        160.4,
+        202.9
+      ],
+      "1800": [
+        222.0,
+        451.4,
+        674.1
+      ]
+    },
+    "elr": {
+      "beta": 0.003383,
+      "vt_mv": 907.23833
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.26x0.15",
+    "id": "mpw-nfet_01v8-6_6",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.26
+  },
+  {
+    "columns": {
+      "100": [
+        123.5,
+        241.4,
+        310.4
+      ],
+      "1800": [
+        332.7,
+        652.7,
+        960.4
+      ]
+    },
+    "elr": {
+      "beta": 0.004908563636,
+      "vt_mv": 898.06457
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x0.15",
+    "id": "mpw-nfet_01v8-6_7",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        111.2,
+        218.6,
+        282.1
+      ],
+      "1800": [
+        274.4,
+        575.1,
+        866.4
+      ]
+    },
+    "elr": {
+      "beta": 0.004481527273,
+      "vt_mv": 901.36974
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x0.18",
+    "id": "mpw-nfet_01v8-6_8",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "6_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        93.2,
+        173.0,
+        220.8
+      ],
+      "1800": [
+        215.9,
+        461.1,
+        707.5
+      ]
+    },
+    "elr": {
+      "beta": 0.003442081818,
+      "vt_mv": 877.43794
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x0.25",
+    "id": "mpw-nfet_01v8-7_1",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        45.0,
+        77.2,
+        96.6
+      ],
+      "1800": [
+        101.4,
+        223.5,
+        356.3
+      ]
+    },
+    "elr": {
+      "beta": 0.001411663636,
+      "vt_mv": 826.17524
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x1",
+    "id": "mpw-nfet_01v8-7_2",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        30.9,
+        50.3,
+        60.4
+      ],
+      "1800": [
+        66.1,
+        147.3,
+        239.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000897463636,
+      "vt_mv": 798.95038
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x2",
+    "id": "mpw-nfet_01v8-7_3",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        19.3,
+        30.3,
+        35.5
+      ],
+      "1800": [
+        41.3,
+        92.6,
+        152.7
+      ]
+    },
+    "elr": {
+      "beta": 0.000545391818,
+      "vt_mv": 787.45817
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x4",
+    "id": "mpw-nfet_01v8-7_4",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        11.1,
+        17.1,
+        19.7
+      ],
+      "1800": [
+        24.4,
+        55.4,
+        92.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000315762727,
+      "vt_mv": 779.78566
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x8",
+    "id": "mpw-nfet_01v8-7_5",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        4.9,
+        7.3,
+        8.3
+      ],
+      "1800": [
+        10.8,
+        25.2,
+        42.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000133231818,
+      "vt_mv": 767.16966
+    },
+    "family": "nfet_01v8",
+    "group": "n-1.68x20",
+    "id": "mpw-nfet_01v8-7_6",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        159.6,
+        298.3,
+        376.9
+      ],
+      "1800": [
+        439.9,
+        831.8,
+        1202.0
+      ]
+    },
+    "elr": {
+      "beta": 0.006033390909,
+      "vt_mv": 884.47294
+    },
+    "family": "nfet_01v8",
+    "group": "n-2x0.15",
+    "id": "mpw-nfet_01v8-7_7",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 2.0
+  },
+  {
+    "columns": {
+      "100": [
+        239.0,
+        446.5,
+        561.3
+      ],
+      "1800": [
+        646.9,
+        1238.5,
+        1795.2
+      ]
+    },
+    "elr": {
+      "beta": 0.008968272727,
+      "vt_mv": 882.09111
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x0.15",
+    "id": "mpw-nfet_01v8-7_8",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "7_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        210.7,
+        397.1,
+        503.7
+      ],
+      "1800": [
+        522.2,
+        1053.2,
+        1561.0
+      ]
+    },
+    "elr": {
+      "beta": 0.008103818182,
+      "vt_mv": 888.79922
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x0.18",
+    "id": "mpw-nfet_01v8-8_1",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        194.0,
+        341.8,
+        428.6
+      ],
+      "1800": [
+        444.1,
+        899.9,
+        1345.6
+      ]
+    },
+    "elr": {
+      "beta": 0.006540181818,
+      "vt_mv": 850.52987
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x0.25",
+    "id": "mpw-nfet_01v8-8_2",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        135.4,
+        227.8,
+        281.1
+      ],
+      "1800": [
+        314.8,
+        646.1,
+        979.0
+      ]
+    },
+    "elr": {
+      "beta": 0.004143554545,
+      "vt_mv": 818.51136
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x0.5",
+    "id": "mpw-nfet_01v8-8_3",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        91.1,
+        148.9,
+        181.0
+      ],
+      "1800": [
+        210.6,
+        442.4,
+        686.8
+      ]
+    },
+    "elr": {
+      "beta": 0.0026347,
+      "vt_mv": 797.41892
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x1",
+    "id": "mpw-nfet_01v8-8_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        57.4,
+        91.5,
+        108.5
+      ],
+      "1800": [
+        130.1,
+        280.9,
+        449.2
+      ]
+    },
+    "elr": {
+      "beta": 0.001643945455,
+      "vt_mv": 790.53607
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x2",
+    "id": "mpw-nfet_01v8-8_5",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        35.6,
+        54.9,
+        63.5
+      ],
+      "1800": [
+        78.8,
+        173.1,
+        281.6
+      ]
+    },
+    "elr": {
+      "beta": 0.000999309091,
+      "vt_mv": 781.78905
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x4",
+    "id": "mpw-nfet_01v8-8_6",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        20.9,
+        31.4,
+        35.8
+      ],
+      "1800": [
+        46.8,
+        103.7,
+        170.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000574288182,
+      "vt_mv": 767.22257
+    },
+    "family": "nfet_01v8",
+    "group": "n-3x8",
+    "id": "mpw-nfet_01v8-8_7",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        406.5,
+        743.1,
+        926.9
+      ],
+      "1800": [
+        1097.9,
+        2070.2,
+        2988.0
+      ]
+    },
+    "elr": {
+      "beta": 0.015122090909,
+      "vt_mv": 879.70747
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x0.15",
+    "id": "mpw-nfet_01v8-8_8",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "8_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        375.2,
+        676.7,
+        846.2
+      ],
+      "1800": [
+        921.5,
+        1815.6,
+        2663.0
+      ]
+    },
+    "elr": {
+      "beta": 0.013527909091,
+      "vt_mv": 870.43519
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x0.18",
+    "id": "mpw-nfet_01v8-9_1",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        334.5,
+        584.8,
+        729.4
+      ],
+      "1800": [
+        764.1,
+        1529.1,
+        2271.2
+      ]
+    },
+    "elr": {
+      "beta": 0.011077545455,
+      "vt_mv": 845.66913
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x0.25",
+    "id": "mpw-nfet_01v8-9_2",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        235.2,
+        388.8,
+        477.4
+      ],
+      "1800": [
+        544.6,
+        1100.0,
+        1657.4
+      ]
+    },
+    "elr": {
+      "beta": 0.007022818182,
+      "vt_mv": 809.75366
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x0.5",
+    "id": "mpw-nfet_01v8-9_3",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        157.4,
+        254.2,
+        307.3
+      ],
+      "1800": [
+        367.4,
+        760.3,
+        1171.4
+      ]
+    },
+    "elr": {
+      "beta": 0.004476572727,
+      "vt_mv": 791.21042
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x1",
+    "id": "mpw-nfet_01v8-9_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        100.6,
+        158.2,
+        186.4
+      ],
+      "1800": [
+        229.2,
+        486.8,
+        772.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002808563636,
+      "vt_mv": 781.98439
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x2",
+    "id": "mpw-nfet_01v8-9_5",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        63.6,
+        96.3,
+        110.8
+      ],
+      "1800": [
+        144.2,
+        310.4,
+        500.4
+      ]
+    },
+    "elr": {
+      "beta": 0.001711136364,
+      "vt_mv": 764.60061
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x4",
+    "id": "mpw-nfet_01v8-9_6",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        36.6,
+        53.9,
+        61.2
+      ],
+      "1800": [
+        83.0,
+        181.9,
+        297.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000957336364,
+      "vt_mv": 750.61715
+    },
+    "family": "nfet_01v8",
+    "group": "n-5x8",
+    "id": "mpw-nfet_01v8-9_7",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        603.6,
+        1067.4,
+        1316.4
+      ],
+      "1800": [
+        1627.2,
+        2992.0,
+        4269.2
+      ]
+    },
+    "elr": {
+      "beta": 0.021468454545,
+      "vt_mv": 866.527
+    },
+    "family": "nfet_01v8",
+    "group": "n-7x0.15",
+    "id": "mpw-nfet_01v8-9_8",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "9_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        39.4,
+        62.0,
+        75.6
+      ],
+      "1800": [
+        103.6,
+        186.0,
+        265.4
+      ]
+    },
+    "elr": {
+      "beta": 0.001173959091,
+      "vt_mv": 796.84827
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x0.15",
+    "id": "mpw-nfet_01v8_lvt-20_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        39.7,
+        59.0,
+        70.2
+      ],
+      "1800": [
+        103.4,
+        177.7,
+        249.0
+      ]
+    },
+    "elr": {
+      "beta": 0.001030627273,
+      "vt_mv": 746.2002
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x0.18",
+    "id": "mpw-nfet_01v8_lvt-20_2",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        32.3,
+        48.6,
+        58.6
+      ],
+      "1800": [
+        83.6,
+        148.6,
+        212.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000827841818,
+      "vt_mv": 739.7874
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x0.25",
+    "id": "mpw-nfet_01v8_lvt-20_3",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        13.3,
+        20.5,
+        24.8
+      ],
+      "1800": [
+        34.9,
+        68.8,
+        105.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000306807273,
+      "vt_mv": 714.17615
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x1",
+    "id": "mpw-nfet_01v8_lvt-20_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        3.7,
+        4.9,
+        5.3
+      ],
+      "1800": [
+        8.8,
+        17.6,
+        27.3
+      ]
+    },
+    "elr": {
+      "beta": 8.3688727e-05,
+      "vt_mv": 670.8126
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x8",
+    "id": "mpw-nfet_01v8_lvt-20_5",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        49.4,
+        78.6,
+        95.8
+      ],
+      "1800": [
+        137.8,
+        244.5,
+        348.6
+      ]
+    },
+    "elr": {
+      "beta": 0.001428418182,
+      "vt_mv": 795.23083
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.55x0.15",
+    "id": "mpw-nfet_01v8_lvt-20_6",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        37.6,
+        59.7,
+        73.7
+      ],
+      "1800": [
+        98.5,
+        182.5,
+        265.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000995354545,
+      "vt_mv": 764.55735
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.55x0.25",
+    "id": "mpw-nfet_01v8_lvt-20_7",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        16.5,
+        25.1,
+        30.1
+      ],
+      "1800": [
+        42.8,
+        83.6,
+        127.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000374116364,
+      "vt_mv": 704.52446
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.55x1",
+    "id": "mpw-nfet_01v8_lvt-20_8",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "20_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        0.1,
+        0.1
+      ],
+      "1800": [
+        11.9,
+        23.5,
+        36.3
+      ]
+    },
+    "elr": {
+      "beta": 5.931909e-06,
+      "vt_mv": 585.03011
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.55x8",
+    "id": "mpw-nfet_01v8_lvt-21_1",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        59.4,
+        96.1,
+        117.7
+      ],
+      "1800": [
+        159.2,
+        283.2,
+        403.5
+      ]
+    },
+    "elr": {
+      "beta": 0.001862227273,
+      "vt_mv": 822.38253
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x0.15",
+    "id": "mpw-nfet_01v8_lvt-21_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        59.3,
+        91.2,
+        110.2
+      ],
+      "1800": [
+        155.6,
+        271.1,
+        382.5
+      ]
+    },
+    "elr": {
+      "beta": 0.0015822,
+      "vt_mv": 763.01985
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x0.18",
+    "id": "mpw-nfet_01v8_lvt-21_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        47.8,
+        74.1,
+        90.6
+      ],
+      "1800": [
+        121.8,
+        221.2,
+        319.2
+      ]
+    },
+    "elr": {
+      "beta": 0.001257290909,
+      "vt_mv": 756.84864
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x0.25",
+    "id": "mpw-nfet_01v8_lvt-21_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        32.1,
+        49.9,
+        61.0
+      ],
+      "1800": [
+        84.8,
+        158.9,
+        235.3
+      ]
+    },
+    "elr": {
+      "beta": 0.0007696,
+      "vt_mv": 725.30831
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x0.5",
+    "id": "mpw-nfet_01v8_lvt-21_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        20.4,
+        31.6,
+        38.1
+      ],
+      "1800": [
+        52.9,
+        104.3,
+        159.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000479467273,
+      "vt_mv": 718.89764
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x1",
+    "id": "mpw-nfet_01v8_lvt-21_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        14.7,
+        21.4,
+        24.6
+      ],
+      "1800": [
+        34.2,
+        68.8,
+        107.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000331031818,
+      "vt_mv": 695.12612
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x2",
+    "id": "mpw-nfet_01v8_lvt-21_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        5.7,
+        7.6,
+        8.3
+      ],
+      "1800": [
+        13.5,
+        27.0,
+        41.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000127046364,
+      "vt_mv": 669.3248
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x8",
+    "id": "mpw-nfet_01v8_lvt-21_8",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "21_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        83.4,
+        132.4,
+        159.9
+      ],
+      "1800": [
+        218.4,
+        382.7,
+        540.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002398763636,
+      "vt_mv": 794.68446
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.84x0.15",
+    "id": "mpw-nfet_01v8_lvt-22_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.84
+  },
+  {
+    "columns": {
+      "100": [
+        109.0,
+        166.1,
+        197.8
+      ],
+      "1800": [
+        281.3,
+        479.5,
+        667.6
+      ]
+    },
+    "elr": {
+      "beta": 0.003053336364,
+      "vt_mv": 778.62672
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x0.15",
+    "id": "mpw-nfet_01v8_lvt-22_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        94.9,
+        149.5,
+        180.7
+      ],
+      "1800": [
+        236.9,
+        419.7,
+        596.1
+      ]
+    },
+    "elr": {
+      "beta": 0.002683627273,
+      "vt_mv": 788.40887
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x0.18",
+    "id": "mpw-nfet_01v8_lvt-22_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        84.8,
+        128.7,
+        154.8
+      ],
+      "1800": [
+        206.2,
+        365.5,
+        520.6
+      ]
+    },
+    "elr": {
+      "beta": 0.002207690909,
+      "vt_mv": 750.62253
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x0.25",
+    "id": "mpw-nfet_01v8_lvt-22_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        61.0,
+        88.5,
+        104.2
+      ],
+      "1800": [
+        153.6,
+        273.6,
+        393.9
+      ]
+    },
+    "elr": {
+      "beta": 0.001389709091,
+      "vt_mv": 691.90373
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x0.5",
+    "id": "mpw-nfet_01v8_lvt-22_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        36.4,
+        54.1,
+        63.8
+      ],
+      "1800": [
+        91.4,
+        174.4,
+        261.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000826581818,
+      "vt_mv": 699.04558
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x1",
+    "id": "mpw-nfet_01v8_lvt-22_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        23.7,
+        34.5,
+        39.5
+      ],
+      "1800": [
+        54.7,
+        109.9,
+        169.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000538089091,
+      "vt_mv": 696.9955
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x2",
+    "id": "mpw-nfet_01v8_lvt-22_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        16.0,
+        21.9,
+        24.0
+      ],
+      "1800": [
+        36.5,
+        72.4,
+        112.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000358210909,
+      "vt_mv": 676.96781
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x4",
+    "id": "mpw-nfet_01v8_lvt-22_8",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "22_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        9.4,
+        12.6,
+        13.5
+      ],
+      "1800": [
+        23.0,
+        45.2,
+        69.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000210760909,
+      "vt_mv": 664.03339
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1x8",
+    "id": "mpw-nfet_01v8_lvt-23_1",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        170.3,
+        268.6,
+        322.4
+      ],
+      "1800": [
+        438.9,
+        759.3,
+        1063.2
+      ]
+    },
+    "elr": {
+      "beta": 0.005196118182,
+      "vt_mv": 811.20686
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.65x0.15",
+    "id": "mpw-nfet_01v8_lvt-23_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        167.8,
+        254.8,
+        303.1
+      ],
+      "1800": [
+        418.0,
+        716.1,
+        999.8
+      ]
+    },
+    "elr": {
+      "beta": 0.004728836364,
+      "vt_mv": 778.60611
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.65x0.18",
+    "id": "mpw-nfet_01v8_lvt-23_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        99.6,
+        145.9,
+        172.2
+      ],
+      "1800": [
+        248.7,
+        444.3,
+        639.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002353509091,
+      "vt_mv": 710.48979
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.65x0.5",
+    "id": "mpw-nfet_01v8_lvt-23_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        63.1,
+        92.4,
+        107.7
+      ],
+      "1800": [
+        159.4,
+        298.7,
+        441.6
+      ]
+    },
+    "elr": {
+      "beta": 0.001438327273,
+      "vt_mv": 697.32467
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.65x1",
+    "id": "mpw-nfet_01v8_lvt-23_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        42.9,
+        60.5,
+        68.1
+      ],
+      "1800": [
+        101.8,
+        197.1,
+        297.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000973027273,
+      "vt_mv": 685.29594
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.65x2",
+    "id": "mpw-nfet_01v8_lvt-23_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        16.2,
+        21.3,
+        22.8
+      ],
+      "1800": [
+        40.3,
+        78.4,
+        119.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000351783636,
+      "vt_mv": 654.00282
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.65x8",
+    "id": "mpw-nfet_01v8_lvt-23_8",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "23_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        359.7,
+        533.5,
+        626.2
+      ],
+      "1800": [
+        934.2,
+        1524.2,
+        2078.4
+      ]
+    },
+    "elr": {
+      "beta": 0.009800818182,
+      "vt_mv": 764.69738
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x0.15",
+    "id": "mpw-nfet_01v8_lvt-24_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        326.8,
+        481.1,
+        565.0
+      ],
+      "1800": [
+        806.9,
+        1351.0,
+        1865.9
+      ]
+    },
+    "elr": {
+      "beta": 0.008864,
+      "vt_mv": 759.96185
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x0.18",
+    "id": "mpw-nfet_01v8_lvt-24_2",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        281.3,
+        414.0,
+        486.4
+      ],
+      "1800": [
+        659.9,
+        1143.3,
+        1602.2
+      ]
+    },
+    "elr": {
+      "beta": 0.007288309091,
+      "vt_mv": 744.27412
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x0.25",
+    "id": "mpw-nfet_01v8_lvt-24_3",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        199.9,
+        286.9,
+        333.7
+      ],
+      "1800": [
+        485.8,
+        851.0,
+        1207.1
+      ]
+    },
+    "elr": {
+      "beta": 0.004684054545,
+      "vt_mv": 700.7535
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x0.5",
+    "id": "mpw-nfet_01v8_lvt-24_4",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        133.6,
+        187.8,
+        213.7
+      ],
+      "1800": [
+        337.5,
+        605.2,
+        870.7
+      ]
+    },
+    "elr": {
+      "beta": 0.003046327273,
+      "vt_mv": 684.27107
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x1",
+    "id": "mpw-nfet_01v8_lvt-24_5",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        84.4,
+        116.5,
+        129.5
+      ],
+      "1800": [
+        206.8,
+        388.2,
+        574.5
+      ]
+    },
+    "elr": {
+      "beta": 0.001937209091,
+      "vt_mv": 679.5624
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x2",
+    "id": "mpw-nfet_01v8_lvt-24_6",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        53.8,
+        71.8,
+        77.7
+      ],
+      "1800": [
+        132.8,
+        253.3,
+        379.8
+      ]
+    },
+    "elr": {
+      "beta": 0.001216381818,
+      "vt_mv": 666.04176
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x4",
+    "id": "mpw-nfet_01v8_lvt-24_7",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        31.3,
+        40.6,
+        43.2
+      ],
+      "1800": [
+        79.4,
+        153.5,
+        232.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000703998182,
+      "vt_mv": 657.56353
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x8",
+    "id": "mpw-nfet_01v8_lvt-24_8",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "24_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        348.9,
+        526.3,
+        621.4
+      ],
+      "1800": [
+        922.9,
+        1515.5,
+        2070.1
+      ]
+    },
+    "elr": {
+      "beta": 0.009869545455,
+      "vt_mv": 780.45733
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-3.01x0.15",
+    "id": "mpw-nfet_01v8_lvt-25_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.01
+  },
+  {
+    "columns": {
+      "100": [
+        598.3,
+        878.3,
+        1029.4
+      ],
+      "1800": [
+        1571.3,
+        2552.5,
+        3472.9
+      ]
+    },
+    "elr": {
+      "beta": 0.016231818182,
+      "vt_mv": 760.48782
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x0.15",
+    "id": "mpw-nfet_01v8_lvt-25_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        568.0,
+        815.0,
+        946.9
+      ],
+      "1800": [
+        1374.8,
+        2277.0,
+        3138.1
+      ]
+    },
+    "elr": {
+      "beta": 0.014968181818,
+      "vt_mv": 743.64045
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x0.18",
+    "id": "mpw-nfet_01v8_lvt-25_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        496.8,
+        710.5,
+        826.1
+      ],
+      "1800": [
+        1176.9,
+        1976.3,
+        2736.4
+      ]
+    },
+    "elr": {
+      "beta": 0.012355454545,
+      "vt_mv": 722.18159
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x0.25",
+    "id": "mpw-nfet_01v8_lvt-25_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        353.3,
+        494.4,
+        567.7
+      ],
+      "1800": [
+        867.2,
+        1481.7,
+        2071.4
+      ]
+    },
+    "elr": {
+      "beta": 0.008073181818,
+      "vt_mv": 684.64782
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x0.5",
+    "id": "mpw-nfet_01v8_lvt-25_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        226.1,
+        313.3,
+        354.3
+      ],
+      "1800": [
+        575.4,
+        1017.3,
+        1452.7
+      ]
+    },
+    "elr": {
+      "beta": 0.005082890909,
+      "vt_mv": 675.38784
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x1",
+    "id": "mpw-nfet_01v8_lvt-25_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        146.1,
+        199.2,
+        220.3
+      ],
+      "1800": [
+        368.1,
+        679.7,
+        994.1
+      ]
+    },
+    "elr": {
+      "beta": 0.003268709091,
+      "vt_mv": 670.24741
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x2",
+    "id": "mpw-nfet_01v8_lvt-25_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        91.3,
+        120.8,
+        130.3
+      ],
+      "1800": [
+        230.1,
+        434.8,
+        647.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002053654545,
+      "vt_mv": 661.35368
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x4",
+    "id": "mpw-nfet_01v8_lvt-25_8",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "25_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        53.5,
+        68.7,
+        72.7
+      ],
+      "1800": [
+        139.1,
+        266.3,
+        400.1
+      ]
+    },
+    "elr": {
+      "beta": 0.001176636364,
+      "vt_mv": 645.10624
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-5x8",
+    "id": "mpw-nfet_01v8_lvt-26_1",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        832.3,
+        1226.2,
+        1435.4
+      ],
+      "1800": [
+        2181.1,
+        3563.1,
+        4851.8
+      ]
+    },
+    "elr": {
+      "beta": 0.022686363636,
+      "vt_mv": 764.14346
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x0.15",
+    "id": "mpw-nfet_01v8_lvt-26_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        780.8,
+        1141.8,
+        1335.3
+      ],
+      "1800": [
+        1938.4,
+        3223.1,
+        4424.6
+      ]
+    },
+    "elr": {
+      "beta": 0.020629,
+      "vt_mv": 750.40865
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x0.18",
+    "id": "mpw-nfet_01v8_lvt-26_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        692.3,
+        987.5,
+        1146.1
+      ],
+      "1800": [
+        1646.4,
+        2770.5,
+        3833.7
+      ]
+    },
+    "elr": {
+      "beta": 0.017150090909,
+      "vt_mv": 720.86445
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x0.25",
+    "id": "mpw-nfet_01v8_lvt-26_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        493.5,
+        688.8,
+        789.0
+      ],
+      "1800": [
+        1204.1,
+        2060.2,
+        2881.3
+      ]
+    },
+    "elr": {
+      "beta": 0.011361363636,
+      "vt_mv": 685.78116
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x0.5",
+    "id": "mpw-nfet_01v8_lvt-26_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        324.9,
+        447.1,
+        503.5
+      ],
+      "1800": [
+        830.3,
+        1459.4,
+        2072.4
+      ]
+    },
+    "elr": {
+      "beta": 0.007293545455,
+      "vt_mv": 672.5593
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x1",
+    "id": "mpw-nfet_01v8_lvt-26_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        211.0,
+        283.9,
+        312.2
+      ],
+      "1800": [
+        541.8,
+        986.6,
+        1429.7
+      ]
+    },
+    "elr": {
+      "beta": 0.004643,
+      "vt_mv": 657.78376
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x2",
+    "id": "mpw-nfet_01v8_lvt-26_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        76.1,
+        97.5,
+        103.1
+      ],
+      "1800": [
+        198.5,
+        379.8,
+        569.8
+      ]
+    },
+    "elr": {
+      "beta": 0.001686136364,
+      "vt_mv": 644.7559
+    },
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x8",
+    "id": "mpw-nfet_01v8_lvt-26_8",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "n",
+    "site": "26_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.9,
+        6.1
+      ],
+      "1800": [
+        8.7,
+        36.9,
+        72.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000129065636,
+      "vt_mv": 1217.97398
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.15",
+    "id": "mpw-pfet_01v8-11_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.9,
+        5.9
+      ],
+      "1800": [
+        3.5,
+        27.1,
+        59.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000126186909,
+      "vt_mv": 1213.8277
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.18",
+    "id": "mpw-pfet_01v8-11_2",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.2,
+        5.7
+      ],
+      "1800": [
+        0.4,
+        17.1,
+        45.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000121040909,
+      "vt_mv": 1264.868
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.25",
+    "id": "mpw-pfet_01v8-11_3",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.2,
+        3.6
+      ],
+      "1800": [
+        0.0,
+        5.9,
+        23.7
+      ]
+    },
+    "elr": {
+      "beta": 8.5643182e-05,
+      "vt_mv": 1311.95314
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.5",
+    "id": "mpw-pfet_01v8-11_4",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.5,
+        2.3
+      ],
+      "1800": [
+        0.0,
+        1.9,
+        12.4
+      ]
+    },
+    "elr": {
+      "beta": 6.1354e-05,
+      "vt_mv": 1377.35825
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x1",
+    "id": "mpw-pfet_01v8-11_5",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        1.1
+      ],
+      "1800": [
+        0.0,
+        0.4,
+        5.0
+      ]
+    },
+    "elr": {
+      "beta": 3.2428273e-05,
+      "vt_mv": 1422.63735
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x2",
+    "id": "mpw-pfet_01v8-11_6",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        0.5
+      ],
+      "1800": [
+        0.0,
+        0.1,
+        1.8
+      ]
+    },
+    "elr": {
+      "beta": 1.7308273e-05,
+      "vt_mv": 1456.0704
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x4",
+    "id": "mpw-pfet_01v8-11_7",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.2
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    "elr": {
+      "beta": 8.870182e-06,
+      "vt_mv": 1471.29914
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x8",
+    "id": "mpw-pfet_01v8-11_8",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "11_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.2
+      ]
+    },
+    "elr": {
+      "beta": 3.949827e-06,
+      "vt_mv": 1493.65312
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.42x20",
+    "id": "mpw-pfet_01v8-12_1",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.1,
+        8.2
+      ],
+      "1800": [
+        12.0,
+        46.4,
+        90.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000176110455,
+      "vt_mv": 1209.56706
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x0.15",
+    "id": "mpw-pfet_01v8-12_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.4,
+        5.6
+      ],
+      "1800": [
+        0.3,
+        16.7,
+        44.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000121829091,
+      "vt_mv": 1256.28078
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x0.25",
+    "id": "mpw-pfet_01v8-12_3",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.5,
+        5.1
+      ],
+      "1800": [
+        0.0,
+        7.5,
+        30.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000121126364,
+      "vt_mv": 1324.63048
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x0.5",
+    "id": "mpw-pfet_01v8-12_4",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.6,
+        2.7
+      ],
+      "1800": [
+        0.0,
+        2.1,
+        14.5
+      ]
+    },
+    "elr": {
+      "beta": 7.3026364e-05,
+      "vt_mv": 1380.21474
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x1",
+    "id": "mpw-pfet_01v8-12_5",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.2,
+        1.5
+      ],
+      "1800": [
+        0.0,
+        0.6,
+        6.4
+      ]
+    },
+    "elr": {
+      "beta": 4.4312545e-05,
+      "vt_mv": 1413.62081
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x2",
+    "id": "mpw-pfet_01v8-12_6",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        0.7
+      ],
+      "1800": [
+        0.0,
+        0.1,
+        2.2
+      ]
+    },
+    "elr": {
+      "beta": 2.3433818e-05,
+      "vt_mv": 1456.37408
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x4",
+    "id": "mpw-pfet_01v8-12_7",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.3
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.9
+      ]
+    },
+    "elr": {
+      "beta": 1.2122364e-05,
+      "vt_mv": 1480.21988
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x8",
+    "id": "mpw-pfet_01v8-12_8",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "12_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.3
+      ]
+    },
+    "elr": {
+      "beta": 4.680045e-06,
+      "vt_mv": 1488.54323
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.55x20",
+    "id": "mpw-pfet_01v8-13_1",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        5.5,
+        11.1
+      ],
+      "1800": [
+        13.5,
+        56.9,
+        112.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000237276364,
+      "vt_mv": 1218.41198
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x0.15",
+    "id": "mpw-pfet_01v8-13_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.8,
+        10.1
+      ],
+      "1800": [
+        6.7,
+        44.4,
+        94.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000209752727,
+      "vt_mv": 1221.56505
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x0.18",
+    "id": "mpw-pfet_01v8-13_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.2,
+        9.9
+      ],
+      "1800": [
+        1.1,
+        27.8,
+        71.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000211339091,
+      "vt_mv": 1251.08017
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x0.25",
+    "id": "mpw-pfet_01v8-13_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.8,
+        5.8
+      ],
+      "1800": [
+        0.0,
+        9.0,
+        34.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000136263636,
+      "vt_mv": 1319.94529
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x0.5",
+    "id": "mpw-pfet_01v8-13_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.7,
+        3.3
+      ],
+      "1800": [
+        0.0,
+        2.4,
+        16.6
+      ]
+    },
+    "elr": {
+      "beta": 9.058e-05,
+      "vt_mv": 1382.56589
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x1",
+    "id": "mpw-pfet_01v8-13_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        0.8
+      ],
+      "1800": [
+        0.0,
+        0.1,
+        2.5
+      ]
+    },
+    "elr": {
+      "beta": 2.6428e-05,
+      "vt_mv": 1460.46858
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x4",
+    "id": "mpw-pfet_01v8-13_7",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.1
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.3
+      ]
+    },
+    "elr": {
+      "beta": 5.659445e-06,
+      "vt_mv": 1491.06176
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.64x20",
+    "id": "mpw-pfet_01v8-13_8",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "13_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.64
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        5.8,
+        11.9
+      ],
+      "1800": [
+        21.2,
+        77.1,
+        146.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000243729091,
+      "vt_mv": 1208.15831
+    },
+    "family": "pfet_01v8",
+    "group": "p-0.84x0.15",
+    "id": "mpw-pfet_01v8-14_1",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.84
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        8.5,
+        16.6
+      ],
+      "1800": [
+        22.7,
+        92.1,
+        178.6
+      ]
+    },
+    "elr": {
+      "beta": 0.000348503636,
+      "vt_mv": 1202.12383
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x0.15",
+    "id": "mpw-pfet_01v8-14_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        7.9,
+        17.2
+      ],
+      "1800": [
+        9.2,
+        67.7,
+        147.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000364501818,
+      "vt_mv": 1231.31208
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x0.18",
+    "id": "mpw-pfet_01v8-14_3",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        5.9,
+        14.1
+      ],
+      "1800": [
+        0.4,
+        38.0,
+        104.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000318001818,
+      "vt_mv": 1265.15715
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x0.25",
+    "id": "mpw-pfet_01v8-14_4",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.9,
+        9.6
+      ],
+      "1800": [
+        0.0,
+        12.8,
+        53.7
+      ]
+    },
+    "elr": {
+      "beta": 0.000231421818,
+      "vt_mv": 1326.41756
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x0.5",
+    "id": "mpw-pfet_01v8-14_5",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.9,
+        4.9
+      ],
+      "1800": [
+        0.0,
+        3.3,
+        24.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000135626364,
+      "vt_mv": 1389.2106
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x1",
+    "id": "mpw-pfet_01v8-14_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.3,
+        2.6
+      ],
+      "1800": [
+        0.0,
+        0.7,
+        10.6
+      ]
+    },
+    "elr": {
+      "beta": 8.2660909e-05,
+      "vt_mv": 1433.1555
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x2",
+    "id": "mpw-pfet_01v8-14_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        1.2
+      ],
+      "1800": [
+        0.0,
+        0.1,
+        3.6
+      ]
+    },
+    "elr": {
+      "beta": 4.1519455e-05,
+      "vt_mv": 1469.29041
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x4",
+    "id": "mpw-pfet_01v8-14_8",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "14_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.5
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        1.4
+      ]
+    },
+    "elr": {
+      "beta": 2.0977727e-05,
+      "vt_mv": 1489.1153
+    },
+    "family": "pfet_01v8",
+    "group": "p-1x8",
+    "id": "mpw-pfet_01v8-15_1",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        10.6,
+        21.2
+      ],
+      "1800": [
+        26.7,
+        112.2,
+        220.4
+      ]
+    },
+    "elr": {
+      "beta": 0.00048012,
+      "vt_mv": 1224.71594
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.26x0.15",
+    "id": "mpw-pfet_01v8-15_2",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.26
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.2,
+        6.5
+      ],
+      "1800": [
+        0.0,
+        3.9,
+        32.1
+      ]
+    },
+    "elr": {
+      "beta": 0.000183436364,
+      "vt_mv": 1394.05491
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.26x1",
+    "id": "mpw-pfet_01v8-15_3",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.26
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.3
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.6
+      ]
+    },
+    "elr": {
+      "beta": 1.1295636e-05,
+      "vt_mv": 1507.22644
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.26x20",
+    "id": "mpw-pfet_01v8-15_4",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.26
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        16.1,
+        32.3
+      ],
+      "1800": [
+        36.1,
+        158.6,
+        308.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000727863636,
+      "vt_mv": 1225.64591
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.65x0.15",
+    "id": "mpw-pfet_01v8-15_5",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.65
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        16.7,
+        31.5
+      ],
+      "1800": [
+        38.0,
+        161.0,
+        309.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000692906364,
+      "vt_mv": 1203.91108
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x0.15",
+    "id": "mpw-pfet_01v8-15_6",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        14.3,
+        30.1
+      ],
+      "1800": [
+        15.5,
+        119.2,
+        257.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000672677273,
+      "vt_mv": 1236.30223
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x0.18",
+    "id": "mpw-pfet_01v8-15_7",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        12.0,
+        28.3
+      ],
+      "1800": [
+        1.1,
+        69.3,
+        184.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000656471818,
+      "vt_mv": 1266.68125
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x0.25",
+    "id": "mpw-pfet_01v8-15_8",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "15_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.5,
+        15.7
+      ],
+      "1800": [
+        0.0,
+        21.5,
+        92.7
+      ]
+    },
+    "elr": {
+      "beta": 0.000390122727,
+      "vt_mv": 1335.18392
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x0.5",
+    "id": "mpw-pfet_01v8-16_1",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.6,
+        9.3
+      ],
+      "1800": [
+        0.0,
+        5.3,
+        44.6
+      ]
+    },
+    "elr": {
+      "beta": 0.000267516364,
+      "vt_mv": 1398.29339
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x1",
+    "id": "mpw-pfet_01v8-16_2",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        2.1
+      ],
+      "1800": [
+        0.0,
+        0.2,
+        6.3
+      ]
+    },
+    "elr": {
+      "beta": 7.6888182e-05,
+      "vt_mv": 1476.28315
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x4",
+    "id": "mpw-pfet_01v8-16_3",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        2.4
+      ]
+    },
+    "elr": {
+      "beta": 3.8601545e-05,
+      "vt_mv": 1495.1229
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x8",
+    "id": "mpw-pfet_01v8-16_4",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.4
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        0.7
+      ]
+    },
+    "elr": {
+      "beta": 1.5148636e-05,
+      "vt_mv": 1515.30891
+    },
+    "family": "pfet_01v8",
+    "group": "p-1.68x20",
+    "id": "mpw-pfet_01v8-16_5",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.68
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        19.4,
+        37.6
+      ],
+      "1800": [
+        40.6,
+        186.0,
+        365.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000877713636,
+      "vt_mv": 1223.48592
+    },
+    "family": "pfet_01v8",
+    "group": "p-2x0.15",
+    "id": "mpw-pfet_01v8-16_6",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 2.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        30.3,
+        59.2
+      ],
+      "1800": [
+        54.1,
+        272.3,
+        543.6
+      ]
+    },
+    "elr": {
+      "beta": 0.001416892727,
+      "vt_mv": 1232.19689
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x0.15",
+    "id": "mpw-pfet_01v8-16_7",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        38.0,
+        74.7
+      ],
+      "1800": [
+        33.1,
+        235.9,
+        495.3
+      ]
+    },
+    "elr": {
+      "beta": 0.001767940909,
+      "vt_mv": 1230.40435
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x0.18",
+    "id": "mpw-pfet_01v8-16_8",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "16_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        21.2,
+        49.6
+      ],
+      "1800": [
+        2.8,
+        125.9,
+        337.0
+      ]
+    },
+    "elr": {
+      "beta": 0.001207603636,
+      "vt_mv": 1274.09054
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x0.25",
+    "id": "mpw-pfet_01v8-17_1",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        10.3,
+        36.0
+      ],
+      "1800": [
+        0.0,
+        40.7,
+        178.6
+      ]
+    },
+    "elr": {
+      "beta": 0.000954827273,
+      "vt_mv": 1342.16079
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x0.5",
+    "id": "mpw-pfet_01v8-17_2",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.8,
+        19.2
+      ],
+      "1800": [
+        0.0,
+        8.3,
+        82.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000575361818,
+      "vt_mv": 1410.20013
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x1",
+    "id": "mpw-pfet_01v8-17_3",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.8,
+        10.4
+      ],
+      "1800": [
+        0.0,
+        1.7,
+        37.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000352651818,
+      "vt_mv": 1455.51038
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x2",
+    "id": "mpw-pfet_01v8-17_4",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.2,
+        4.7
+      ],
+      "1800": [
+        0.0,
+        0.3,
+        12.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000181620909,
+      "vt_mv": 1490.73315
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x4",
+    "id": "mpw-pfet_01v8-17_5",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        0.8
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        1.5
+      ]
+    },
+    "elr": {
+      "beta": 3.5030909e-05,
+      "vt_mv": 1529.42882
+    },
+    "family": "pfet_01v8",
+    "group": "p-3x20",
+    "id": "mpw-pfet_01v8-17_7",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.4,
+        57.2,
+        108.3
+      ],
+      "1800": [
+        115.2,
+        503.9,
+        975.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002677072727,
+      "vt_mv": 1229.8658
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x0.15",
+    "id": "mpw-pfet_01v8-17_8",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "17_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.2,
+        50.4,
+        100.8
+      ],
+      "1800": [
+        38.7,
+        368.6,
+        807.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002527636364,
+      "vt_mv": 1245.61826
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x0.18",
+    "id": "mpw-pfet_01v8-18_1",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        36.1,
+        85.3
+      ],
+      "1800": [
+        2.5,
+        197.2,
+        555.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002152727273,
+      "vt_mv": 1281.78378
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x0.25",
+    "id": "mpw-pfet_01v8-18_2",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        17.9,
+        63.6
+      ],
+      "1800": [
+        0.0,
+        67.7,
+        302.1
+      ]
+    },
+    "elr": {
+      "beta": 0.001702627273,
+      "vt_mv": 1345.03158
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x0.5",
+    "id": "mpw-pfet_01v8-18_3",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        5.3,
+        36.2
+      ],
+      "1800": [
+        0.0,
+        15.4,
+        149.6
+      ]
+    },
+    "elr": {
+      "beta": 0.001091945455,
+      "vt_mv": 1409.84581
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x1",
+    "id": "mpw-pfet_01v8-18_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.4,
+        19.7
+      ],
+      "1800": [
+        0.0,
+        2.7,
+        68.6
+      ]
+    },
+    "elr": {
+      "beta": 0.000683045455,
+      "vt_mv": 1460.13962
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x2",
+    "id": "mpw-pfet_01v8-18_5",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.3,
+        9.2
+      ],
+      "1800": [
+        0.0,
+        0.4,
+        24.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000366807273,
+      "vt_mv": 1497.49688
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x4",
+    "id": "mpw-pfet_01v8-18_6",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        4.0
+      ],
+      "1800": [
+        0.0,
+        0.1,
+        8.7
+      ]
+    },
+    "elr": {
+      "beta": 0.000175721818,
+      "vt_mv": 1524.17561
+    },
+    "family": "pfet_01v8",
+    "group": "p-5x8",
+    "id": "mpw-pfet_01v8-18_7",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.6,
+        84.4,
+        156.2
+      ],
+      "1800": [
+        152.7,
+        706.9,
+        1373.3
+      ]
+    },
+    "elr": {
+      "beta": 0.003932027273,
+      "vt_mv": 1226.79555
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x0.15",
+    "id": "mpw-pfet_01v8-18_8",
+    "l_um": 0.15,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "18_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.2,
+        71.0,
+        141.3
+      ],
+      "1800": [
+        49.8,
+        511.6,
+        1128.2
+      ]
+    },
+    "elr": {
+      "beta": 0.003529981818,
+      "vt_mv": 1244.68527
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x0.18",
+    "id": "mpw-pfet_01v8-19_1",
+    "l_um": 0.18,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        52.9,
+        122.2
+      ],
+      "1800": [
+        3.3,
+        287.2,
+        797.1
+      ]
+    },
+    "elr": {
+      "beta": 0.003142118182,
+      "vt_mv": 1280.90567
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x0.25",
+    "id": "mpw-pfet_01v8-19_2",
+    "l_um": 0.25,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        26.6,
+        92.3
+      ],
+      "1800": [
+        0.0,
+        98.0,
+        432.3
+      ]
+    },
+    "elr": {
+      "beta": 0.0024658,
+      "vt_mv": 1342.03674
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x0.5",
+    "id": "mpw-pfet_01v8-19_3",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        7.7,
+        53.7
+      ],
+      "1800": [
+        0.0,
+        22.4,
+        217.2
+      ]
+    },
+    "elr": {
+      "beta": 0.001612854545,
+      "vt_mv": 1409.2243
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x1",
+    "id": "mpw-pfet_01v8-19_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.7,
+        29.3
+      ],
+      "1800": [
+        0.0,
+        3.3,
+        101.5
+      ]
+    },
+    "elr": {
+      "beta": 0.001036409091,
+      "vt_mv": 1466.16771
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x2",
+    "id": "mpw-pfet_01v8-19_5",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.4,
+        13.8
+      ],
+      "1800": [
+        0.0,
+        0.5,
+        37.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000571172727,
+      "vt_mv": 1507.6183
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x4",
+    "id": "mpw-pfet_01v8-19_6",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        7.4
+      ],
+      "1800": [
+        0.0,
+        0.1,
+        16.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000337335455,
+      "vt_mv": 1530.39596
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x8",
+    "id": "mpw-pfet_01v8-19_7",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.0,
+        2.2
+      ],
+      "1800": [
+        0.0,
+        0.0,
+        3.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000106551364,
+      "vt_mv": 1546.31748
+    },
+    "family": "pfet_01v8",
+    "group": "p-7x20",
+    "id": "mpw-pfet_01v8-19_8",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "19_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        3.2,
+        5.9
+      ],
+      "1800": [
+        8.0,
+        33.0,
+        65.5
+      ]
+    },
+    "elr": {
+      "beta": 0.000116898818,
+      "vt_mv": 1173.23972
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x0.35",
+    "id": "mpw-pfet_01v8_lvt-27_1",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.6,
+        5.0
+      ],
+      "1800": [
+        0.9,
+        20.8,
+        48.4
+      ]
+    },
+    "elr": {
+      "beta": 9.4932545e-05,
+      "vt_mv": 1173.10542
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x0.5",
+    "id": "mpw-pfet_01v8_lvt-27_2",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.8,
+        3.6
+      ],
+      "1800": [
+        0.0,
+        9.2,
+        26.2
+      ]
+    },
+    "elr": {
+      "beta": 7.3348364e-05,
+      "vt_mv": 1202.63822
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x1",
+    "id": "mpw-pfet_01v8_lvt-27_3",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.9,
+        2.0
+      ],
+      "1800": [
+        0.0,
+        3.8,
+        13.5
+      ]
+    },
+    "elr": {
+      "beta": 4.0043455e-05,
+      "vt_mv": 1234.26232
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x2",
+    "id": "mpw-pfet_01v8_lvt-27_4",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.3,
+        0.9
+      ],
+      "1800": [
+        0.0,
+        1.3,
+        5.8
+      ]
+    },
+    "elr": {
+      "beta": 1.8507727e-05,
+      "vt_mv": 1273.17681
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x4",
+    "id": "mpw-pfet_01v8_lvt-27_5",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.2,
+        0.6
+      ],
+      "1800": [
+        0.0,
+        0.5,
+        2.7
+      ]
+    },
+    "elr": {
+      "beta": 1.2820455e-05,
+      "vt_mv": 1284.8073
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x8",
+    "id": "mpw-pfet_01v8_lvt-27_6",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.1,
+        0.2
+      ],
+      "1800": [
+        0.0,
+        0.2,
+        1.0
+      ]
+    },
+    "elr": {
+      "beta": 5.131545e-06,
+      "vt_mv": 1294.71894
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x20",
+    "id": "mpw-pfet_01v8_lvt-27_7",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.42
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        5.0,
+        8.6
+      ],
+      "1800": [
+        11.8,
+        43.6,
+        84.2
+      ]
+    },
+    "elr": {
+      "beta": 0.000181214091,
+      "vt_mv": 1161.35277
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x0.35",
+    "id": "mpw-pfet_01v8_lvt-27_8",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "27_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.9,
+        5.6
+      ],
+      "1800": [
+        1.3,
+        25.3,
+        59.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000111499182,
+      "vt_mv": 1181.48915
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x0.5",
+    "id": "mpw-pfet_01v8_lvt-28_1",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.0,
+        2.3
+      ],
+      "1800": [
+        0.0,
+        4.3,
+        16.2
+      ]
+    },
+    "elr": {
+      "beta": 4.6625545e-05,
+      "vt_mv": 1242.32214
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x1",
+    "id": "mpw-pfet_01v8_lvt-28_2",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.1,
+        2.6
+      ],
+      "1800": [
+        0.0,
+        4.8,
+        17.0
+      ]
+    },
+    "elr": {
+      "beta": 5.1845091e-05,
+      "vt_mv": 1229.04572
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x2",
+    "id": "mpw-pfet_01v8_lvt-28_3",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.6,
+        1.4
+      ],
+      "1800": [
+        0.0,
+        1.8,
+        7.8
+      ]
+    },
+    "elr": {
+      "beta": 2.8610909e-05,
+      "vt_mv": 1243.06082
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x4",
+    "id": "mpw-pfet_01v8_lvt-28_4",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.3,
+        0.7
+      ],
+      "1800": [
+        0.0,
+        0.7,
+        3.5
+      ]
+    },
+    "elr": {
+      "beta": 1.4592182e-05,
+      "vt_mv": 1278.76322
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x8",
+    "id": "mpw-pfet_01v8_lvt-28_5",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 0.55
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        8.8,
+        15.7
+      ],
+      "1800": [
+        18.2,
+        78.7,
+        154.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000325894545,
+      "vt_mv": 1170.88523
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x0.35",
+    "id": "mpw-pfet_01v8_lvt-28_6",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        6.9,
+        12.8
+      ],
+      "1800": [
+        2.2,
+        48.8,
+        111.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000257846364,
+      "vt_mv": 1175.50095
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x0.5",
+    "id": "mpw-pfet_01v8_lvt-28_7",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.4,
+        9.0
+      ],
+      "1800": [
+        0.0,
+        21.7,
+        62.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000179111818,
+      "vt_mv": 1202.67507
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x1",
+    "id": "mpw-pfet_01v8_lvt-28_8",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "28_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        1.8,
+        4.2
+      ],
+      "1800": [
+        0.0,
+        8.3,
+        30.6
+      ]
+    },
+    "elr": {
+      "beta": 8.7598182e-05,
+      "vt_mv": 1245.77845
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x2",
+    "id": "mpw-pfet_01v8_lvt-29_1",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.9,
+        2.3
+      ],
+      "1800": [
+        0.0,
+        3.1,
+        13.9
+      ]
+    },
+    "elr": {
+      "beta": 4.9087273e-05,
+      "vt_mv": 1270.7845
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x4",
+    "id": "mpw-pfet_01v8_lvt-29_2",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.5,
+        1.3
+      ],
+      "1800": [
+        0.0,
+        1.3,
+        6.3
+      ]
+    },
+    "elr": {
+      "beta": 2.8220545e-05,
+      "vt_mv": 1272.31282
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x8",
+    "id": "mpw-pfet_01v8_lvt-29_3",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        0.2,
+        0.5
+      ],
+      "1800": [
+        0.0,
+        0.4,
+        2.3
+      ]
+    },
+    "elr": {
+      "beta": 1.2469182e-05,
+      "vt_mv": 1308.78996
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-1x20",
+    "id": "mpw-pfet_01v8_lvt-29_4",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 1.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.3,
+        35.6,
+        58.9
+      ],
+      "1800": [
+        71.6,
+        281.9,
+        532.5
+      ]
+    },
+    "elr": {
+      "beta": 0.00140904,
+      "vt_mv": 1175.31271
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x0.35",
+    "id": "mpw-pfet_01v8_lvt-29_5",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        16.2,
+        32.7
+      ],
+      "1800": [
+        0.1,
+        81.7,
+        220.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000709216364,
+      "vt_mv": 1219.38313
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x1",
+    "id": "mpw-pfet_01v8_lvt-29_6",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        11.4,
+        24.9
+      ],
+      "1800": [
+        0.0,
+        50.9,
+        153.0
+      ]
+    },
+    "elr": {
+      "beta": 0.000535315455,
+      "vt_mv": 1236.53885
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x1.5",
+    "id": "mpw-pfet_01v8_lvt-29_7",
+    "l_um": 1.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        9.6,
+        21.3
+      ],
+      "1800": [
+        0.0,
+        36.6,
+        118.1
+      ]
+    },
+    "elr": {
+      "beta": 0.00046247,
+      "vt_mv": 1243.1262
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x2",
+    "id": "mpw-pfet_01v8_lvt-29_8",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "29_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.0,
+        10.2
+      ],
+      "1800": [
+        0.0,
+        12.7,
+        52.9
+      ]
+    },
+    "elr": {
+      "beta": 0.000223407273,
+      "vt_mv": 1269.33241
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x4",
+    "id": "mpw-pfet_01v8_lvt-30_1",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.1,
+        5.5
+      ],
+      "1800": [
+        0.0,
+        5.1,
+        25.0
+      ]
+    },
+    "elr": {
+      "beta": 0.00012511,
+      "vt_mv": 1282.68622
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x8",
+    "id": "mpw-pfet_01v8_lvt-30_2",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 3.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.3,
+        61.0,
+        100.5
+      ],
+      "1800": [
+        135.2,
+        507.2,
+        949.2
+      ]
+    },
+    "elr": {
+      "beta": 0.002525545455,
+      "vt_mv": 1181.69216
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x0.35",
+    "id": "mpw-pfet_01v8_lvt-30_3",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        50.7,
+        88.8
+      ],
+      "1800": [
+        14.4,
+        321.6,
+        693.0
+      ]
+    },
+    "elr": {
+      "beta": 0.002132772727,
+      "vt_mv": 1195.54839
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x0.5",
+    "id": "mpw-pfet_01v8_lvt-30_4",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        30.9,
+        62.1
+      ],
+      "1800": [
+        0.1,
+        150.3,
+        396.7
+      ]
+    },
+    "elr": {
+      "beta": 0.001386786364,
+      "vt_mv": 1223.95352
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x1",
+    "id": "mpw-pfet_01v8_lvt-30_5",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        21.8,
+        47.3
+      ],
+      "1800": [
+        0.0,
+        95.7,
+        279.9
+      ]
+    },
+    "elr": {
+      "beta": 0.001038766364,
+      "vt_mv": 1239.61495
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x1.5",
+    "id": "mpw-pfet_01v8_lvt-30_6",
+    "l_um": 1.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        17.5,
+        39.7
+      ],
+      "1800": [
+        0.0,
+        70.6,
+        219.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000865696364,
+      "vt_mv": 1247.66729
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x2",
+    "id": "mpw-pfet_01v8_lvt-30_7",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        9.1,
+        22.3
+      ],
+      "1800": [
+        0.0,
+        27.3,
+        105.3
+      ]
+    },
+    "elr": {
+      "beta": 0.000507187273,
+      "vt_mv": 1271.09682
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x4",
+    "id": "mpw-pfet_01v8_lvt-30_8",
+    "l_um": 4.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "30_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        4.1,
+        10.6
+      ],
+      "1800": [
+        0.0,
+        9.7,
+        46.4
+      ]
+    },
+    "elr": {
+      "beta": 0.000248272727,
+      "vt_mv": 1284.54998
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x8",
+    "id": "mpw-pfet_01v8_lvt-31_1",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_1",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 5.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.4,
+        94.0,
+        151.7
+      ],
+      "1800": [
+        208.7,
+        746.8,
+        1379.0
+      ]
+    },
+    "elr": {
+      "beta": 0.003903327273,
+      "vt_mv": 1179.17455
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x0.35",
+    "id": "mpw-pfet_01v8_lvt-31_2",
+    "l_um": 0.35,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_2",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.1,
+        75.1,
+        129.2
+      ],
+      "1800": [
+        20.3,
+        463.0,
+        998.0
+      ]
+    },
+    "elr": {
+      "beta": 0.003161890909,
+      "vt_mv": 1194.75176
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x0.5",
+    "id": "mpw-pfet_01v8_lvt-31_3",
+    "l_um": 0.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_3",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        46.7,
+        91.8
+      ],
+      "1800": [
+        0.1,
+        223.3,
+        578.4
+      ]
+    },
+    "elr": {
+      "beta": 0.002086590909,
+      "vt_mv": 1221.73881
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x1",
+    "id": "mpw-pfet_01v8_lvt-31_4",
+    "l_um": 1.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_4",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        33.0,
+        71.4
+      ],
+      "1800": [
+        0.0,
+        145.3,
+        416.4
+      ]
+    },
+    "elr": {
+      "beta": 0.001581845455,
+      "vt_mv": 1240.33557
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x1.5",
+    "id": "mpw-pfet_01v8_lvt-31_5",
+    "l_um": 1.5,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_5",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        25.5,
+        58.0
+      ],
+      "1800": [
+        0.0,
+        103.5,
+        317.6
+      ]
+    },
+    "elr": {
+      "beta": 0.001273609091,
+      "vt_mv": 1249.91613
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x2",
+    "id": "mpw-pfet_01v8_lvt-31_6",
+    "l_um": 2.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_6",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        6.4,
+        16.4
+      ],
+      "1800": [
+        0.0,
+        14.9,
+        70.8
+      ]
+    },
+    "elr": {
+      "beta": 0.000391134545,
+      "vt_mv": 1287.14025
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x8",
+    "id": "mpw-pfet_01v8_lvt-31_7",
+    "l_um": 8.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_7",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  },
+  {
+    "columns": {
+      "100": [
+        0.0,
+        2.4,
+        6.4
+      ],
+      "1800": [
+        0.0,
+        4.3,
+        23.8
+      ]
+    },
+    "elr": {
+      "beta": 0.00015512,
+      "vt_mv": 1296.25862
+    },
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x20",
+    "id": "mpw-pfet_01v8_lvt-31_8",
+    "l_um": 20.0,
+    "points_per_sweep": 181,
+    "polarity": "p",
+    "site": "31_8",
+    "study": "mpw",
+    "temp_K": 4,
+    "w_um": 7.0
+  }
+]

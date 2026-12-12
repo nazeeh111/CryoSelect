@@ -1,0 +1,6566 @@
+[
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 73.28,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 73.28,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.42x0.15",
+    "hi": 214.96309194941222,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 214.96309194941222,
+    "loss": 0.0,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 135.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 214.96309194941222,
+        "lo": 214.96309194941222,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 73.28,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 73.28,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 73.28,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 254.4333333333333,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "lo": 73.28,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 135.45,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 73.28,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 254.4333333333333,
+        "lo": 73.28,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 1016.5933333333332,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1016.5933333333332,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 1016.5933333333332,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-1.68x0.15",
+    "hi": 856.0240002128695,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 856.0240002128695,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 856.0240002128695,
+        "lo": 856.0240002128695,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-1.68x0.15",
+    "hi": 1016.5933333333332,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "lo": 311.255,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 564.53,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 311.255,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1016.5933333333332,
+        "lo": 311.255,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-7x8",
+    "hi": 265.06812659984496,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 265.06812659984496,
+    "loss": 0.0,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 172.89,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 265.06812659984496,
+        "lo": 265.06812659984496,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 392.1933333333333,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "lo": 85.63000000000001,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 172.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 392.1933333333333,
+        "lo": 85.63000000000001,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 4614.733333333334,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 4614.733333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 4614.733333333334,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-7x0.15",
+    "hi": 3960.1987128784235,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 3960.1987128784235,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 3960.1987128784235,
+        "lo": 3960.1987128784235,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 4614.733333333334,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "lo": 1378.5800000000002,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 2517.9,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 4614.733333333334,
+        "lo": 1378.5800000000002,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 4.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 4.405,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 4.405,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 4.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 4.405,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 4.405,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.42x8",
+    "hi": 13.96881277118055,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 13.96881277118055,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 13.96881277118055,
+        "lo": 13.96881277118055,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 4.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 4.405,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 4.405,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 4.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 4.405,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 4.405,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 4.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 4.405,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 4.405,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x8",
+    "hi": 21.19333333333333,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "lo": 4.405,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 9.3327,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 4.405,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 21.19333333333333,
+        "lo": 4.405,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 604.2933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 604.2933333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 604.2933333333333,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.84x0.15",
+    "hi": 510.70992536905806,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 510.70992536905806,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 510.70992536905806,
+        "lo": 510.70992536905806,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.84x0.15",
+    "hi": 604.2933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "lo": 161.44,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 299.45,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 161.44,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 604.2933333333333,
+        "lo": 161.44,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 571.9533333333334,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 571.9533333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 571.9533333333334,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-7x8",
+    "hi": 356.1050743482018,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 356.1050743482018,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 356.1050743482018,
+        "lo": 356.1050743482018,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x8",
+    "hi": 571.9533333333334,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "lo": 101.685,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 207.05,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 101.685,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 571.9533333333334,
+        "lo": 101.685,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 5459.913333333333,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 5459.913333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 5459.913333333333,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-7x0.15",
+    "hi": 4680.55909431,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 4680.55909431,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 4680.55909431,
+        "lo": 4680.55909431,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 10000.0,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      100
+    ],
+    "points": 181,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-7x0.15",
+    "hi": 5459.913333333333,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "lo": 1483.745,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      100
+    ],
+    "points": 362,
+    "reference_ua": 2625.5,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 1483.745,
+        "status": "single"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 5459.913333333333,
+        "lo": 1483.745,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.42x1",
+    "hi": 90.22575964961374,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 90.22575964961374,
+    "loss": 0.0,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 56.177,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 90.22575964961374,
+        "lo": 90.22575964961374,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x1",
+    "hi": 132.49333333333334,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "lo": 29.770000000000003,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 56.177,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 132.49333333333334,
+        "lo": 29.770000000000003,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 76.32,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 76.32,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "n-0.42x0.15",
+    "hi": 223.08236451419995,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 223.08236451419995,
+    "loss": 0.0,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 144.62,
+    "refused": false,
+    "regret": 0.0,
+    "status": "single",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 223.08236451419995,
+        "lo": 223.08236451419995,
+        "status": "single"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 76.32,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 76.32,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 76.32,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "n-0.42x0.15",
+    "hi": 287.1933333333333,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "lo": 76.32,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 144.62,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 76.32,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 287.1933333333333,
+        "lo": 76.32,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x8",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.48e-06,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x0.15",
+    "hi": 2.707509806650843e-06,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 2.707509806650843e-06,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 2.707509806650843e-06,
+        "lo": 2.707509806650843e-06,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 28.72,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 16.928,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 28.72,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-1.68x0.15",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 84.16,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 46.44,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 84.16,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x8",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": false,
+    "group": "p-7x8",
+    "hi": 0.47333333333333333,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -1.2e-07,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.47333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x0.15",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.40632,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 140.632,
+    "refused": false,
+    "regret": 0.40632,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "single",
+    "wrong": true
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 244.18,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "lo": 0.0,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 140.632,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 244.18,
+        "lo": 0.0,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x8",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": -0.0,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x0.15",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.15",
+    "hi": 3.9399999999999995,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.8476,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.9399999999999995,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-1.68x0.15",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-1.68x0.15",
+    "hi": 3.52,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 1.56192,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 3.52,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x8",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 0.3333333333333333,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 8e-08,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 0.3333333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x0.15",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.15",
+    "hi": 10.66,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 5.7712,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 10.66,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x8",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.00087596,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-0.42x0.35",
+    "hi": 0.27096591041726464,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.27096591041726464,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.27096591041726464,
+        "lo": 0.27096591041726464,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-0.42x0.35",
+    "hi": 45.519999999999996,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 15.785,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 45.519999999999996,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-3x1",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-3x1",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.124464,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x8",
+    "hi": 0.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 181,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x8",
+    "hi": 1.0,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "lo": 0.0,
+    "loss": 0.0,
+    "lower_bound": 1,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": [
+      1800
+    ],
+    "points": 362,
+    "reference_ua": 0.0065548,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 1.0,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "grid",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "high-first",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "fixed-trained",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 1,
+    "covered": null,
+    "group": "p-7x0.35",
+    "hi": 0.5332164419577332,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.5332164419577332,
+    "loss": 1.0,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr",
+    "optimal_subset": null,
+    "points": 181,
+    "reference_ua": 336.89,
+    "refused": false,
+    "regret": 1.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 0.5332164419577332,
+        "lo": 0.5332164419577332,
+        "status": "fallback"
+      }
+    ],
+    "truth": "single",
+    "wrong": true
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "elr-guarded",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "uncertainty",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "decision",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.0,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 100,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  },
+  {
+    "cost": 2,
+    "covered": true,
+    "group": "p-7x0.35",
+    "hi": 599.92,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "lo": 0.1399999999999999,
+    "loss": 0.05,
+    "lower_bound": null,
+    "measured_seconds": null,
+    "method": "dense",
+    "optimal_subset": null,
+    "points": 362,
+    "reference_ua": 336.89,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 599.92,
+        "lo": 0.1399999999999999,
+        "status": "ambiguous"
+      }
+    ],
+    "truth": "single",
+    "wrong": false
+  }
+]

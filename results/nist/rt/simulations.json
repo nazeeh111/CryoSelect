@@ -1,0 +1,450 @@
+[
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      984.829756,
+      342.450436,
+      209.067543
+    ],
+    "capacity_ua": 96.4452362,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.856e-10,
+    "max_probe_error_ua": 1.698e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1102.773023,
+      755.287326,
+      552.746114
+    ],
+    "capacity_ua": 49.9411765,
+    "converged": true,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.437e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      601.530216,
+      281.537343,
+      186.960575
+    ],
+    "capacity_ua": 107.4850835,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.061e-09,
+    "max_probe_error_ua": 3.553e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      958.145286,
+      662.911243,
+      493.444172
+    ],
+    "capacity_ua": 54.3176471,
+    "converged": true,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.143e-10,
+    "max_probe_error_ua": 4.118e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1427.650485,
+      1197.083195,
+      1006.634805
+    ],
+    "capacity_ua": 15.6117647,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.417e-10,
+    "max_probe_error_ua": 1.765e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1439.232409,
+      1219.879518,
+      1035.805627
+    ],
+    "capacity_ua": 9.2222222,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.939e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1427.650485,
+      1197.083195,
+      1006.634805
+    ],
+    "capacity_ua": 15.6117647,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.417e-10,
+    "max_probe_error_ua": 1.765e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1532.493522,
+      1161.416537,
+      793.074518
+    ],
+    "capacity_ua": 24.3489237,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.234e-10,
+    "max_probe_error_ua": 4.514e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1427.650485,
+      1197.083195,
+      1006.634805
+    ],
+    "capacity_ua": 15.6117647,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.417e-10,
+    "max_probe_error_ua": 1.765e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1427.650485,
+      1197.083195,
+      1006.634805
+    ],
+    "capacity_ua": 15.6117647,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.417e-10,
+    "max_probe_error_ua": 1.765e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1427.650485,
+      1197.083195,
+      1006.634805
+    ],
+    "capacity_ua": 15.6117647,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.417e-10,
+    "max_probe_error_ua": 1.765e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1427.650485,
+      1197.083195,
+      1006.634805
+    ],
+    "capacity_ua": 15.6117647,
+    "converged": true,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.417e-10,
+    "max_probe_error_ua": 1.765e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1440.141121,
+      1251.121076,
+      1084.802889
+    ],
+    "capacity_ua": 13.5235294,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.059e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1451.612903,
+      1271.186441,
+      1110.197368
+    ],
+    "capacity_ua": 7.7666667,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.126e-10,
+    "max_probe_error_ua": 3.333e-11,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1440.141121,
+      1251.121076,
+      1084.802889
+    ],
+    "capacity_ua": 13.5235294,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.059e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1456.30179,
+      1134.60588,
+      848.6912
+    ],
+    "capacity_ua": 21.1178292,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.395e-10,
+    "max_probe_error_ua": 4.4e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1440.141121,
+      1251.121076,
+      1084.802889
+    ],
+    "capacity_ua": 13.5235294,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.059e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1440.141121,
+      1251.121076,
+      1084.802889
+    ],
+    "capacity_ua": 13.5235294,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.059e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1440.141121,
+      1251.121076,
+      1084.802889
+    ],
+    "capacity_ua": 13.5235294,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.059e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1440.141121,
+      1251.121076,
+      1084.802889
+    ],
+    "capacity_ua": 13.5235294,
+    "converged": true,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.059e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "dense"
+  }
+]

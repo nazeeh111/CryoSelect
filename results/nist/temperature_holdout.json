@@ -1,0 +1,102 @@
+[
+  {
+    "covered": true,
+    "donors_4K": 79,
+    "held_group": "n-0.36x0.15",
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "loss": 0.05,
+    "reference_ua": 77.503,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 39.65,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 164.27333333333334,
+        "lo": 39.65,
+        "status": "ambiguous"
+      }
+    ],
+    "study": "RT reference",
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "covered": true,
+    "donors_4K": 54,
+    "held_group": "n-0.42x0.15",
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "loss": 0.05,
+    "reference_ua": 83.972,
+    "refused": true,
+    "regret": null,
+    "status": "ambiguous",
+    "steps": [
+      {
+        "drain_mv": 100,
+        "hi": 10000.0,
+        "lo": 42.5,
+        "status": "ambiguous"
+      },
+      {
+        "drain_mv": 1800,
+        "hi": 198.15333333333334,
+        "lo": 42.5,
+        "status": "ambiguous"
+      }
+    ],
+    "study": "RT reference",
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "covered": true,
+    "donors_4K": 70,
+    "held_group": "p-0.42x0.15",
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "loss": 0.0,
+    "reference_ua": 21.892,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 75.23333333333333,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "study": "RT reference",
+    "truth": "fallback",
+    "wrong": false
+  },
+  {
+    "covered": true,
+    "donors_4K": 39,
+    "held_group": "p-0.42x0.35",
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "loss": 0.0,
+    "reference_ua": 19.186,
+    "refused": false,
+    "regret": 0.0,
+    "status": "fallback",
+    "steps": [
+      {
+        "drain_mv": 1800,
+        "hi": 65.85333333333334,
+        "lo": 0.0,
+        "status": "fallback"
+      }
+    ],
+    "study": "RT reference",
+    "truth": "fallback",
+    "wrong": false
+  }
+]

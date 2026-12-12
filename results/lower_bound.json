@@ -1,0 +1,130 @@
+[
+  {
+    "actions": [
+      1480
+    ],
+    "answer": "fallback",
+    "bits": [
+      0,
+      0,
+      0
+    ],
+    "certificate": [
+      370
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480
+    ],
+    "answer": "fallback",
+    "bits": [
+      0,
+      0,
+      1
+    ],
+    "certificate": [
+      740
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480
+    ],
+    "answer": "fallback",
+    "bits": [
+      0,
+      1,
+      0
+    ],
+    "certificate": [
+      370
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480
+    ],
+    "answer": "fallback",
+    "bits": [
+      0,
+      1,
+      1
+    ],
+    "certificate": [
+      1480
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480,
+      740
+    ],
+    "answer": "fallback",
+    "bits": [
+      1,
+      0,
+      0
+    ],
+    "certificate": [
+      370
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480,
+      740
+    ],
+    "answer": "fallback",
+    "bits": [
+      1,
+      0,
+      1
+    ],
+    "certificate": [
+      740
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480,
+      740,
+      370
+    ],
+    "answer": "fallback",
+    "bits": [
+      1,
+      1,
+      0
+    ],
+    "certificate": [
+      370
+    ],
+    "optimum": 1
+  },
+  {
+    "actions": [
+      1480,
+      740,
+      370
+    ],
+    "answer": "single",
+    "bits": [
+      1,
+      1,
+      1
+    ],
+    "certificate": [
+      370,
+      740,
+      1480
+    ],
+    "optimum": 3
+  }
+]

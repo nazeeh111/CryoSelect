@@ -1,0 +1,1058 @@
+[
+  {
+    "id": "U01",
+    "method": "grid",
+    "norm_mae": 0.026488868160844087,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "direct",
+    "norm_mae": 0.1862891930762125,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "fixed-trained",
+    "norm_mae": 0.1862891930762125,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "elr",
+    "norm_mae": 2.377163901427994,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "elr-guarded",
+    "norm_mae": 0.07310008649849761,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "uncertainty",
+    "norm_mae": 0.029878132105958754,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "decision",
+    "norm_mae": 0.1862891930762125,
+    "points": 558
+  },
+  {
+    "id": "U01",
+    "method": "dense",
+    "norm_mae": 0.026488868160844087,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "grid",
+    "norm_mae": 0.9403705050867891,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "direct",
+    "norm_mae": 0.1758161248661839,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "fixed-trained",
+    "norm_mae": 0.1758161248661839,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "elr",
+    "norm_mae": 0.812767338773006,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "elr-guarded",
+    "norm_mae": 0.9403705050867891,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "uncertainty",
+    "norm_mae": 0.029467142912844094,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "decision",
+    "norm_mae": 0.1758161248661839,
+    "points": 558
+  },
+  {
+    "id": "U02",
+    "method": "dense",
+    "norm_mae": 0.025971836894688387,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "grid",
+    "norm_mae": 0.027203500877371126,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "direct",
+    "norm_mae": 0.1739564052438683,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "fixed-trained",
+    "norm_mae": 0.1739564052438683,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "elr",
+    "norm_mae": 2.139375066951867,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "elr-guarded",
+    "norm_mae": 0.05577296265198596,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "uncertainty",
+    "norm_mae": 0.030449186521637153,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "decision",
+    "norm_mae": 0.1739564052438683,
+    "points": 558
+  },
+  {
+    "id": "U03",
+    "method": "dense",
+    "norm_mae": 0.027203500877371126,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "grid",
+    "norm_mae": 0.020732536802518475,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "direct",
+    "norm_mae": 0.3400996638677545,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "fixed-trained",
+    "norm_mae": 0.3400996638677545,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "elr",
+    "norm_mae": 1.0653167073214593,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "elr-guarded",
+    "norm_mae": 0.3388211593251421,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "uncertainty",
+    "norm_mae": 0.022011041345130922,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "decision",
+    "norm_mae": 0.3400996638677545,
+    "points": 558
+  },
+  {
+    "id": "U04",
+    "method": "dense",
+    "norm_mae": 0.020732536802518475,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "grid",
+    "norm_mae": 0.02435987649825946,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "direct",
+    "norm_mae": 0.22047192416359726,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "fixed-trained",
+    "norm_mae": 0.22047192416359726,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "elr",
+    "norm_mae": 1.985956412318134,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "elr-guarded",
+    "norm_mae": 0.21780179156593607,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "uncertainty",
+    "norm_mae": 0.027030009095920685,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "decision",
+    "norm_mae": 0.22047192416359726,
+    "points": 558
+  },
+  {
+    "id": "U05",
+    "method": "dense",
+    "norm_mae": 0.02435987649825946,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "grid",
+    "norm_mae": 0.023300731763496882,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "direct",
+    "norm_mae": 0.21604692557331687,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "fixed-trained",
+    "norm_mae": 0.21604692557331687,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "elr",
+    "norm_mae": 2.2466148810486355,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "elr-guarded",
+    "norm_mae": 0.21288771948475343,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "uncertainty",
+    "norm_mae": 0.026459937852060324,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "decision",
+    "norm_mae": 0.21604692557331687,
+    "points": 558
+  },
+  {
+    "id": "U06",
+    "method": "dense",
+    "norm_mae": 0.023300731763496882,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "grid",
+    "norm_mae": 0.34080326373221587,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "direct",
+    "norm_mae": 0.3500077593516459,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "fixed-trained",
+    "norm_mae": 0.3500077593516459,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "elr",
+    "norm_mae": 1.0262674898978583,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "elr-guarded",
+    "norm_mae": 0.34858787094999694,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "uncertainty",
+    "norm_mae": 0.12882847185955043,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "decision",
+    "norm_mae": 0.3500077593516459,
+    "points": 558
+  },
+  {
+    "id": "U07",
+    "method": "dense",
+    "norm_mae": 0.01809307406734532,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "grid",
+    "norm_mae": 0.15485047314383169,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "direct",
+    "norm_mae": 0.2862037107048116,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "fixed-trained",
+    "norm_mae": 0.2862037107048116,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "elr",
+    "norm_mae": 1.208815496421571,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "elr-guarded",
+    "norm_mae": 0.28465543779664915,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "uncertainty",
+    "norm_mae": 0.10468952675258855,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "decision",
+    "norm_mae": 0.2862037107048116,
+    "points": 558
+  },
+  {
+    "id": "U08",
+    "method": "dense",
+    "norm_mae": 0.01771452633506675,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "grid",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "direct",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "fixed-trained",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "elr",
+    "norm_mae": 0.6784102434086918,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "elr-guarded",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "uncertainty",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "decision",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U09",
+    "method": "dense",
+    "norm_mae": 0.012153836586597393,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "grid",
+    "norm_mae": 0.31180473036114953,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "direct",
+    "norm_mae": 0.07433761862637679,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "fixed-trained",
+    "norm_mae": 0.018086448141326844,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "elr",
+    "norm_mae": 0.41315218821152966,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "elr-guarded",
+    "norm_mae": 0.2202913958283612,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "uncertainty",
+    "norm_mae": 0.049251435822323275,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "decision",
+    "norm_mae": 0.024516703736674493,
+    "points": 558
+  },
+  {
+    "id": "U10",
+    "method": "dense",
+    "norm_mae": 0.012483979707744912,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "grid",
+    "norm_mae": 0.33671168019540293,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "direct",
+    "norm_mae": 0.36161235541258313,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "fixed-trained",
+    "norm_mae": 0.23480034888059273,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "elr",
+    "norm_mae": 0.7102999492988468,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "elr-guarded",
+    "norm_mae": 0.23313625122575046,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "uncertainty",
+    "norm_mae": 0.1331208173714171,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "decision",
+    "norm_mae": 0.23480034888059273,
+    "points": 558
+  },
+  {
+    "id": "U11",
+    "method": "dense",
+    "norm_mae": 0.014490528178303671,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "grid",
+    "norm_mae": 0.2885736535966601,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "direct",
+    "norm_mae": 0.46526730669612815,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "fixed-trained",
+    "norm_mae": 0.18680325124128286,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "elr",
+    "norm_mae": 0.8799449442970602,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "elr-guarded",
+    "norm_mae": 0.1665916687323877,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "uncertainty",
+    "norm_mae": 0.16616903945807437,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "decision",
+    "norm_mae": 0.18680325124128286,
+    "points": 558
+  },
+  {
+    "id": "U12",
+    "method": "dense",
+    "norm_mae": 0.011652637127244054,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "grid",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "direct",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "fixed-trained",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "elr",
+    "norm_mae": 0.6762916059023093,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "elr-guarded",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "uncertainty",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "decision",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U13",
+    "method": "dense",
+    "norm_mae": 0.011757080389338218,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "grid",
+    "norm_mae": 0.32684659522195064,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "direct",
+    "norm_mae": 0.37137123914734743,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "fixed-trained",
+    "norm_mae": 0.21472957970893553,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "elr",
+    "norm_mae": 0.7626408255819727,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "elr-guarded",
+    "norm_mae": 0.21377482652065843,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "uncertainty",
+    "norm_mae": 0.14003426564191218,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "decision",
+    "norm_mae": 0.21472957970893553,
+    "points": 558
+  },
+  {
+    "id": "U14",
+    "method": "dense",
+    "norm_mae": 0.014396319605350007,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "grid",
+    "norm_mae": 0.3371268957655806,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "direct",
+    "norm_mae": 0.36576273067395987,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "fixed-trained",
+    "norm_mae": 0.23104084749445722,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "elr",
+    "norm_mae": 0.8402936574044239,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "elr-guarded",
+    "norm_mae": 0.22984467333426975,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "uncertainty",
+    "norm_mae": 0.13108068074688584,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "decision",
+    "norm_mae": 0.23104084749445722,
+    "points": 558
+  },
+  {
+    "id": "U15",
+    "method": "dense",
+    "norm_mae": 0.013597262366845707,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "grid",
+    "norm_mae": 0.3024194493721188,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "direct",
+    "norm_mae": 0.44580960348331183,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "fixed-trained",
+    "norm_mae": 0.19696223084489817,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "elr",
+    "norm_mae": 0.7278163127366795,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "elr-guarded",
+    "norm_mae": 0.1960341034169344,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "uncertainty",
+    "norm_mae": 0.1612658603941373,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "decision",
+    "norm_mae": 0.19696223084489817,
+    "points": 558
+  },
+  {
+    "id": "U16",
+    "method": "dense",
+    "norm_mae": 0.0125609799111326,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "grid",
+    "norm_mae": 0.387630355166586,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "direct",
+    "norm_mae": 0.07265423406712611,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "fixed-trained",
+    "norm_mae": 0.2801355233391711,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "elr",
+    "norm_mae": 0.6001564698101783,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "elr-guarded",
+    "norm_mae": 0.2763614571847755,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "uncertainty",
+    "norm_mae": 0.10803217542613165,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "decision",
+    "norm_mae": 0.2801355233391711,
+    "points": 558
+  },
+  {
+    "id": "U17",
+    "method": "dense",
+    "norm_mae": 0.017768998936543053,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "grid",
+    "norm_mae": 0.39806286633764476,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "direct",
+    "norm_mae": 0.07552784172702957,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "fixed-trained",
+    "norm_mae": 0.2965010921773274,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "elr",
+    "norm_mae": 0.7804928432886896,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "elr-guarded",
+    "norm_mae": 0.0996671325100032,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "uncertainty",
+    "norm_mae": 0.10126063476383976,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "decision",
+    "norm_mae": 0.2965010921773274,
+    "points": 558
+  },
+  {
+    "id": "U18",
+    "method": "dense",
+    "norm_mae": 0.022890384559440053,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "grid",
+    "norm_mae": 0.4111546528143637,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "direct",
+    "norm_mae": 0.23397658744122435,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "fixed-trained",
+    "norm_mae": 0.3065969236785593,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "elr",
+    "norm_mae": 0.8510009805702228,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "elr-guarded",
+    "norm_mae": 0.09995860552149803,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "uncertainty",
+    "norm_mae": 0.10141858781817907,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "decision",
+    "norm_mae": 0.3065969236785593,
+    "points": 558
+  },
+  {
+    "id": "U19",
+    "method": "dense",
+    "norm_mae": 0.03418771240482789,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "grid",
+    "norm_mae": 0.40694251706165274,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "direct",
+    "norm_mae": 0.22961378354347453,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "fixed-trained",
+    "norm_mae": 0.3028376936923075,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "elr",
+    "norm_mae": 0.7321477665223852,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "elr-guarded",
+    "norm_mae": 0.2976350396712091,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "uncertainty",
+    "norm_mae": 0.09532782252242523,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "decision",
+    "norm_mae": 0.3028376936923075,
+    "points": 558
+  },
+  {
+    "id": "U20",
+    "method": "dense",
+    "norm_mae": 0.025737152778041554,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "grid",
+    "norm_mae": 0.4058627982298047,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "direct",
+    "norm_mae": 0.22609993062091918,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "fixed-trained",
+    "norm_mae": 0.29981300704718056,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "elr",
+    "norm_mae": 0.7401334494517887,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "elr-guarded",
+    "norm_mae": 0.09304335933859219,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "uncertainty",
+    "norm_mae": 0.09392402607179154,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "decision",
+    "norm_mae": 0.29981300704718056,
+    "points": 558
+  },
+  {
+    "id": "U21",
+    "method": "dense",
+    "norm_mae": 0.02260082657959294,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "grid",
+    "norm_mae": 0.4007163943374606,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "direct",
+    "norm_mae": 0.24012754549974233,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "fixed-trained",
+    "norm_mae": 0.2983707899116037,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "elr",
+    "norm_mae": 0.5286624500044668,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "elr-guarded",
+    "norm_mae": 0.29268952333563836,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "uncertainty",
+    "norm_mae": 0.1058324400446311,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "decision",
+    "norm_mae": 0.2983707899116037,
+    "points": 558
+  },
+  {
+    "id": "U22",
+    "method": "dense",
+    "norm_mae": 0.026026817257076198,
+    "points": 558
+  }
+]

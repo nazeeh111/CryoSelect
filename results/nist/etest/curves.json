@@ -1,0 +1,1202 @@
+[
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "grid",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "high-first",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "fixed-trained",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "elr",
+    "norm_mae": 0.7424436332100012,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "elr-guarded",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "uncertainty",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "decision",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_11_12",
+    "method": "dense",
+    "norm_mae": 0.20867229713055763,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "grid",
+    "norm_mae": 0.5925078445611277,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "high-first",
+    "norm_mae": 0.20244552009101113,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "fixed-trained",
+    "norm_mae": 0.5925078445611277,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "elr",
+    "norm_mae": 0.717841212583907,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "elr-guarded",
+    "norm_mae": 0.5925078445611277,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "uncertainty",
+    "norm_mae": 0.5925078445611277,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "decision",
+    "norm_mae": 0.5925078445611277,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_3_4",
+    "method": "dense",
+    "norm_mae": 0.20244552009101113,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "grid",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "high-first",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "fixed-trained",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "elr",
+    "norm_mae": 0.48624672231776683,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "elr-guarded",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "uncertainty",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "decision",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_5_6",
+    "method": "dense",
+    "norm_mae": 0.2863627447834429,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "grid",
+    "norm_mae": 0.5965269113769198,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "high-first",
+    "norm_mae": 0.21560067314557926,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "fixed-trained",
+    "norm_mae": 0.5965269113769198,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "elr",
+    "norm_mae": 0.7469243282131129,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "elr-guarded",
+    "norm_mae": 0.5965269113769198,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "uncertainty",
+    "norm_mae": 0.5965269113769198,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "decision",
+    "norm_mae": 0.5965269113769198,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_7_8",
+    "method": "dense",
+    "norm_mae": 0.21560067314557926,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "grid",
+    "norm_mae": 0.28630366208104846,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "high-first",
+    "norm_mae": 0.40778857704867366,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "fixed-trained",
+    "norm_mae": 0.28630366208104846,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "elr",
+    "norm_mae": 0.4430459978050767,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "elr-guarded",
+    "norm_mae": 0.28630366208104846,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "uncertainty",
+    "norm_mae": 0.28630366208104846,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "decision",
+    "norm_mae": 0.28630366208104846,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8-8392_9_10",
+    "method": "dense",
+    "norm_mae": 0.28630366208104846,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "grid",
+    "norm_mae": 0.6158459507538461,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "high-first",
+    "norm_mae": 0.21840684305329075,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "fixed-trained",
+    "norm_mae": 0.6158459507538461,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "elr",
+    "norm_mae": 0.8894287784714484,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "elr-guarded",
+    "norm_mae": 0.6158459507538461,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "uncertainty",
+    "norm_mae": 0.6158459507538461,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "decision",
+    "norm_mae": 0.6158459507538461,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "method": "dense",
+    "norm_mae": 0.21840684305329075,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "grid",
+    "norm_mae": 0.7266625454915484,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "high-first",
+    "norm_mae": 0.2899186710617737,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "fixed-trained",
+    "norm_mae": 0.7266625454915484,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "elr",
+    "norm_mae": 0.5840979028369936,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "elr-guarded",
+    "norm_mae": 0.7266625454915484,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "uncertainty",
+    "norm_mae": 0.7266625454915484,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "decision",
+    "norm_mae": 0.7266625454915484,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "method": "dense",
+    "norm_mae": 0.2899186710617737,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "grid",
+    "norm_mae": 0.601605752911989,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "high-first",
+    "norm_mae": 0.20852419633364172,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "fixed-trained",
+    "norm_mae": 0.601605752911989,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "elr",
+    "norm_mae": 0.7915487298767223,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "elr-guarded",
+    "norm_mae": 0.601605752911989,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "uncertainty",
+    "norm_mae": 0.601605752911989,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "decision",
+    "norm_mae": 0.601605752911989,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "method": "dense",
+    "norm_mae": 0.20852419633364172,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "grid",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "high-first",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "fixed-trained",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "elr",
+    "norm_mae": 0.670565402658163,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "elr-guarded",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "uncertainty",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "decision",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "method": "dense",
+    "norm_mae": 0.2645383959688506,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "grid",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "high-first",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "fixed-trained",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "elr",
+    "norm_mae": 0.7410990243785628,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "elr-guarded",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "uncertainty",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "decision",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "method": "dense",
+    "norm_mae": 0.22308763519181102,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "grid",
+    "norm_mae": 0.5454697913372423,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "high-first",
+    "norm_mae": 0.5667660545805113,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "fixed-trained",
+    "norm_mae": 0.5667660545805113,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "elr",
+    "norm_mae": 0.28092621093578907,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "elr-guarded",
+    "norm_mae": 0.5454697913372423,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "uncertainty",
+    "norm_mae": 0.5454697913372423,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "decision",
+    "norm_mae": 0.5667660545805113,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_10_9",
+    "method": "dense",
+    "norm_mae": 0.5454697913372423,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "grid",
+    "norm_mae": 0.25028372437787344,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "high-first",
+    "norm_mae": 0.2794894309849224,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "fixed-trained",
+    "norm_mae": 0.2794894309849224,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "elr",
+    "norm_mae": 0.6043856904183705,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "elr-guarded",
+    "norm_mae": 0.25028372437787344,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "uncertainty",
+    "norm_mae": 0.25028372437787344,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "decision",
+    "norm_mae": 0.2794894309849224,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_12_11",
+    "method": "dense",
+    "norm_mae": 0.25028372437787344,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "grid",
+    "norm_mae": 0.22966967617387563,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "high-first",
+    "norm_mae": 0.27587498644814556,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "fixed-trained",
+    "norm_mae": 0.27587498644814556,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "elr",
+    "norm_mae": 0.5485719697000352,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "elr-guarded",
+    "norm_mae": 0.22966967617387563,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "uncertainty",
+    "norm_mae": 0.22966967617387563,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "decision",
+    "norm_mae": 0.27587498644814556,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_4_3",
+    "method": "dense",
+    "norm_mae": 0.22966967617387563,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "grid",
+    "norm_mae": 0.259585763881799,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "high-first",
+    "norm_mae": 0.4664633382077131,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "fixed-trained",
+    "norm_mae": 0.4664633382077131,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "elr",
+    "norm_mae": 0.22228859407175255,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "elr-guarded",
+    "norm_mae": 0.259585763881799,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "uncertainty",
+    "norm_mae": 0.259585763881799,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "decision",
+    "norm_mae": 0.4664633382077131,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_6_5",
+    "method": "dense",
+    "norm_mae": 0.259585763881799,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "grid",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "high-first",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "fixed-trained",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "elr",
+    "norm_mae": 0.49513175306298035,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "elr-guarded",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "uncertainty",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "decision",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8-8397_8_7",
+    "method": "dense",
+    "norm_mae": 0.24079066121282303,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "grid",
+    "norm_mae": 0.5908824875479288,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "high-first",
+    "norm_mae": 0.6098720824579488,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "fixed-trained",
+    "norm_mae": 0.6098720824579488,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "elr",
+    "norm_mae": 0.2854910418512414,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "elr-guarded",
+    "norm_mae": 0.5908824875479288,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "uncertainty",
+    "norm_mae": 0.5908824875479288,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "decision",
+    "norm_mae": 0.6098720824579488,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "method": "dense",
+    "norm_mae": 0.5908824875479288,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "grid",
+    "norm_mae": 0.27521516913933525,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "high-first",
+    "norm_mae": 0.324629299167667,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "fixed-trained",
+    "norm_mae": 0.324629299167667,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "elr",
+    "norm_mae": 0.5311348138505677,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "elr-guarded",
+    "norm_mae": 0.27521516913933525,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "uncertainty",
+    "norm_mae": 0.27521516913933525,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "decision",
+    "norm_mae": 0.324629299167667,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "method": "dense",
+    "norm_mae": 0.27521516913933525,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "grid",
+    "norm_mae": 0.26505679265477444,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "high-first",
+    "norm_mae": 0.3332219697242601,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "fixed-trained",
+    "norm_mae": 0.3332219697242601,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "elr",
+    "norm_mae": 0.48099359536860375,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "elr-guarded",
+    "norm_mae": 0.26505679265477444,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "uncertainty",
+    "norm_mae": 0.26505679265477444,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "decision",
+    "norm_mae": 0.3332219697242601,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "method": "dense",
+    "norm_mae": 0.26505679265477444,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "grid",
+    "norm_mae": 0.22320321142006647,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "high-first",
+    "norm_mae": 0.4786272159755241,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "fixed-trained",
+    "norm_mae": 0.4786272159755241,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "elr",
+    "norm_mae": 0.16794600944424717,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "elr-guarded",
+    "norm_mae": 0.22320321142006647,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "uncertainty",
+    "norm_mae": 0.22320321142006647,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "decision",
+    "norm_mae": 0.4786272159755241,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "method": "dense",
+    "norm_mae": 0.22320321142006647,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "grid",
+    "norm_mae": 0.26003647160772364,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "high-first",
+    "norm_mae": 0.33501582618673564,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "fixed-trained",
+    "norm_mae": 0.33501582618673564,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "elr",
+    "norm_mae": 0.4426782331385614,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "elr-guarded",
+    "norm_mae": 0.26003647160772364,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "uncertainty",
+    "norm_mae": 0.26003647160772364,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "decision",
+    "norm_mae": 0.33501582618673564,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "method": "dense",
+    "norm_mae": 0.26003647160772364,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "grid",
+    "norm_mae": 0.3358894051931991,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "high-first",
+    "norm_mae": 0.42460669381985783,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "fixed-trained",
+    "norm_mae": 0.42460669381985783,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "elr",
+    "norm_mae": 0.37252228605878207,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "elr-guarded",
+    "norm_mae": 0.3358894051931991,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "uncertainty",
+    "norm_mae": 0.3358894051931991,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "decision",
+    "norm_mae": 0.42460669381985783,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "method": "dense",
+    "norm_mae": 0.3358894051931991,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "grid",
+    "norm_mae": 0.2561546810197056,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "high-first",
+    "norm_mae": 0.28079562956023024,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "fixed-trained",
+    "norm_mae": 0.28079562956023024,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "elr",
+    "norm_mae": 0.6319096683945509,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "elr-guarded",
+    "norm_mae": 0.2561546810197056,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "uncertainty",
+    "norm_mae": 0.2561546810197056,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "decision",
+    "norm_mae": 0.28079562956023024,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "method": "dense",
+    "norm_mae": 0.2561546810197056,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "grid",
+    "norm_mae": 0.30161461892984615,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "high-first",
+    "norm_mae": 0.3668184451697515,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "fixed-trained",
+    "norm_mae": 0.3668184451697515,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "elr",
+    "norm_mae": 0.4617596443406851,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "elr-guarded",
+    "norm_mae": 0.30161461892984615,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "uncertainty",
+    "norm_mae": 0.30161461892984615,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "decision",
+    "norm_mae": 0.3668184451697515,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "method": "dense",
+    "norm_mae": 0.30161461892984615,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "grid",
+    "norm_mae": 0.2911331146683569,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "high-first",
+    "norm_mae": 0.4186917412336762,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "fixed-trained",
+    "norm_mae": 0.4186917412336762,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "elr",
+    "norm_mae": 0.21903677853636885,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "elr-guarded",
+    "norm_mae": 0.2911331146683569,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "uncertainty",
+    "norm_mae": 0.2911331146683569,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "decision",
+    "norm_mae": 0.4186917412336762,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "method": "dense",
+    "norm_mae": 0.2911331146683569,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "grid",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "high-first",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "fixed-trained",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "elr",
+    "norm_mae": 0.5106976651705505,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "elr-guarded",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "uncertainty",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "decision",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  },
+  {
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "method": "dense",
+    "norm_mae": 0.2632212751821981,
+    "points": 219
+  }
+]

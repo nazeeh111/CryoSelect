@@ -1,0 +1,20 @@
+{
+  "by_tile": {
+    "ETest": 2340,
+    "MPW-5": 7006
+  },
+  "checksums": {
+    "2997_README_v4.txt": "41ce98d3030beef114dcc3889e9e3c059bc65d27f5ff3eff844081b0c781007e",
+    "ETest Tile.zip": "b1c8374056cf9288d5e2ea2b63f50d22a3956fbc46f9dee3c89088b75e7c1383",
+    "MPW-5 Test Tile.zip": "3a2cd00d40a059ade77b36afbeb45bc819e77ca80858668226809e3e932a03e3"
+  },
+  "errors": [],
+  "files": 1110,
+  "paired_keys": 406,
+  "readings": 1400298,
+  "roles": {
+    "dc": 812,
+    "other": 298
+  },
+  "sweep_blocks": 9346
+}

@@ -1,0 +1,189 @@
+{
+  "final": {
+    "budget": 6,
+    "id": "dry-U01",
+    "length_um": 0.15,
+    "pol": "n",
+    "pool": [
+      [
+        7,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "protocol": "02f1b4a9f1e7985507f7b7863477a009e933d52a0724ba7127ad1a777bffc53d",
+    "transcript": [
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          276.2,
+          630.1,
+          884.0
+        ],
+        "state": "e8907e7fd0541a145ff1e804718fa09bd0d03105d396287b4198db9e837208f8",
+        "vd_mv": 370
+      }
+    ],
+    "width_um": 1.6
+  },
+  "initial": {
+    "budget": 6,
+    "id": "dry-U01",
+    "length_um": 0.15,
+    "pol": "n",
+    "pool": [
+      [
+        7,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        7,
+        3,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        1,
+        0
+      ]
+    ],
+    "protocol": "02f1b4a9f1e7985507f7b7863477a009e933d52a0724ba7127ad1a777bffc53d",
+    "transcript": [],
+    "width_um": 1.6
+  },
+  "requests": [
+    {
+      "id": "dry-U01",
+      "kind": "request",
+      "points": 186,
+      "report_vg_mv": [
+        1110,
+        1480,
+        1850
+      ],
+      "sequence": 1,
+      "state": "e8907e7fd0541a145ff1e804718fa09bd0d03105d396287b4198db9e837208f8",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": 370,
+      "vg_start_mv": 0,
+      "vg_step_mv": 10,
+      "vs_mv": 0
+    }
+  ],
+  "retrospective_audit": {
+    "covered": true,
+    "id": "dry-U01",
+    "loss": 0.0,
+    "refused": false,
+    "regret": 0.0,
+    "state": "4d29e7e73bca27f54f9d7d1811f2276c162fe639219fd17f715579fdc9037c67",
+    "truth": "single",
+    "wrong": false
+  },
+  "stop": {
+    "answer": "single",
+    "interval_ua": [
+      797.7933333333334,
+      928.45
+    ],
+    "kind": "stop",
+    "measured_seconds": null,
+    "points": 186,
+    "state": "4d29e7e73bca27f54f9d7d1811f2276c162fe639219fd17f715579fdc9037c67",
+    "sweeps": 1
+  }
+}

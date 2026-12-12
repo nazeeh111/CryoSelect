@@ -1,0 +1,156 @@
+[
+  {
+    "bottleneck": 3,
+    "id": "U01",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 884.3
+  },
+  {
+    "bottleneck": 3,
+    "id": "U02",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 3562.0
+  },
+  {
+    "bottleneck": 3,
+    "id": "U03",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 729.4
+  },
+  {
+    "bottleneck": 3,
+    "id": "U04",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 418.0
+  },
+  {
+    "bottleneck": 3,
+    "id": "U05",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 364.79
+  },
+  {
+    "bottleneck": 3,
+    "id": "U06",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 668.0
+  },
+  {
+    "bottleneck": 3,
+    "id": "U07",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 12.53
+  },
+  {
+    "bottleneck": 3,
+    "id": "U08",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 67.99
+  },
+  {
+    "bottleneck": 1,
+    "id": "U09",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 106.24
+  },
+  {
+    "bottleneck": 1,
+    "id": "U10",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 30.48
+  },
+  {
+    "bottleneck": 1,
+    "id": "U11",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 7.0
+  },
+  {
+    "bottleneck": 1,
+    "id": "U12",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 8.04
+  },
+  {
+    "bottleneck": 1,
+    "id": "U13",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 103.6
+  },
+  {
+    "bottleneck": 1,
+    "id": "U14",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 3.72
+  },
+  {
+    "bottleneck": 1,
+    "id": "U15",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 4.24
+  },
+  {
+    "bottleneck": 1,
+    "id": "U16",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 7.96
+  },
+  {
+    "bottleneck": 1,
+    "id": "U17",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 3.0
+  },
+  {
+    "bottleneck": 1,
+    "id": "U18",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 1.76
+  },
+  {
+    "bottleneck": 1,
+    "id": "U19",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 0.084
+  },
+  {
+    "bottleneck": 1,
+    "id": "U20",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 0.196
+  },
+  {
+    "bottleneck": 1,
+    "id": "U21",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 0.56
+  },
+  {
+    "bottleneck": 1,
+    "id": "U22",
+    "n_sealed": 5,
+    "n_swept": 930,
+    "reference_ua": 1.6
+  }
+]

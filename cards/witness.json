@@ -1,0 +1,184 @@
+{
+  "after": "single",
+  "after_interval": [
+    839.55,
+    928.45
+  ],
+  "capacity_interval": [
+    45.065000000000005,
+    1000.7733333333334
+  ],
+  "dense_ambiguity": {
+    "U09": [
+      99.7,
+      112.3
+    ],
+    "U13": [
+      97.41999999999999,
+      109.78
+    ]
+  },
+  "id": "U01",
+  "models": {
+    "strong": {
+      "capacity": 922.35,
+      "consistent": true,
+      "grid": [
+        [
+          27.1,
+          267.05499999999995,
+          309.4,
+          332.75,
+          356.1,
+          356.1
+        ],
+        [
+          40.9,
+          613.545,
+          714.6,
+          749.6500000000001,
+          784.7,
+          784.7
+        ],
+        [
+          47.7,
+          922.35,
+          1076.7,
+          1123.75,
+          1170.8,
+          1170.8
+        ]
+      ],
+      "survives": true
+    },
+    "weak": {
+      "capacity": 73.42500000000001,
+      "consistent": true,
+      "grid": [
+        [
+          27.1,
+          34.1575,
+          309.4,
+          332.75,
+          356.1,
+          356.1
+        ],
+        [
+          40.9,
+          57.7425,
+          714.6,
+          749.6500000000001,
+          784.7,
+          784.7
+        ],
+        [
+          47.7,
+          73.42500000000001,
+          1076.7,
+          1123.75,
+          1170.8,
+          1170.8
+        ]
+      ],
+      "survives": false
+    }
+  },
+  "partial": {
+    "10": [
+      27.1,
+      40.9,
+      47.7
+    ],
+    "740": [
+      309.4,
+      714.6,
+      1076.7
+    ],
+    "1480": [
+      356.1,
+      784.7,
+      1170.8
+    ]
+  },
+  "revealed": {
+    "370": [
+      276.2,
+      630.1,
+      884.0
+    ]
+  },
+  "spice": {
+    "U09_lower": {
+      "abs_vout_mv": [
+        1480.950994,
+        331.504139,
+        188.989878
+      ],
+      "capacity_ua": 99.7,
+      "converged": true,
+      "load_choice": "fallback",
+      "max_kcl_error_ua": 5.684e-14,
+      "max_probe_error_ua": 8.527e-14
+    },
+    "U09_upper": {
+      "abs_vout_mv": [
+        1442.257422,
+        304.207762,
+        172.376464
+      ],
+      "capacity_ua": 112.3,
+      "converged": true,
+      "load_choice": "single",
+      "max_kcl_error_ua": 5.684e-14,
+      "max_probe_error_ua": 2.842e-14
+    },
+    "U13_lower": {
+      "abs_vout_mv": [
+        1487.495289,
+        207.663703,
+        109.749022
+      ],
+      "capacity_ua": 97.42,
+      "converged": true,
+      "load_choice": "fallback",
+      "max_kcl_error_ua": 7.105e-14,
+      "max_probe_error_ua": 1.137e-13
+    },
+    "U13_upper": {
+      "abs_vout_mv": [
+        1451.852831,
+        189.424247,
+        99.899428
+      ],
+      "capacity_ua": 109.78,
+      "converged": true,
+      "load_choice": "single",
+      "max_kcl_error_ua": 5.684e-14,
+      "max_probe_error_ua": 2.274e-13
+    },
+    "strong": {
+      "abs_vout_mv": [
+        142.438498,
+        60.30871,
+        40.684699
+      ],
+      "capacity_ua": 922.35,
+      "converged": true,
+      "load_choice": "single",
+      "max_kcl_error_ua": 4.263e-14,
+      "max_probe_error_ua": 1.137e-13
+    },
+    "weak": {
+      "abs_vout_mv": [
+        451.140162,
+        392.930414,
+        379.562374
+      ],
+      "capacity_ua": 73.425,
+      "converged": true,
+      "load_choice": "fallback",
+      "max_kcl_error_ua": 1.563e-13,
+      "max_probe_error_ua": 1.137e-13
+    }
+  }
+}

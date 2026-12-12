@@ -1,0 +1,325 @@
+{
+  "final": {
+    "budget": 6,
+    "id": "dry-U10",
+    "length_um": 0.35,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "protocol": "02f1b4a9f1e7985507f7b7863477a009e933d52a0724ba7127ad1a777bffc53d",
+    "transcript": [
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -3.9,
+          -84.6,
+          -199.6
+        ],
+        "state": "3d4565f60b191129336f38fcc6641bbab2702ddbd2f2c6c677f5b49a8f7b1f41",
+        "vd_mv": -740
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -1.5,
+          -60.8,
+          -126.4
+        ],
+        "state": "d4ded45d74830c844ac1fac0949351cf88bd578a87234abfd2c82db6f999e62c",
+        "vd_mv": -370
+      },
+      {
+        "elapsed_s": null,
+        "id_ua": [
+          -7.4,
+          -102.5,
+          -241.2
+        ],
+        "state": "31285811dfc64dc2092aac23c631eaa9bfc83c9ef755b09b9556ec9c4d7bb781",
+        "vd_mv": -1480
+      }
+    ],
+    "width_um": 1.6
+  },
+  "initial": {
+    "budget": 6,
+    "id": "dry-U10",
+    "length_um": 0.35,
+    "pol": "p",
+    "pool": [
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        6,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        4,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        -1,
+        -1
+      ]
+    ],
+    "protocol": "02f1b4a9f1e7985507f7b7863477a009e933d52a0724ba7127ad1a777bffc53d",
+    "transcript": [],
+    "width_um": 1.6
+  },
+  "requests": [
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 1,
+      "state": "3d4565f60b191129336f38fcc6641bbab2702ddbd2f2c6c677f5b49a8f7b1f41",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -740,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 2,
+      "state": "d4ded45d74830c844ac1fac0949351cf88bd578a87234abfd2c82db6f999e62c",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -370,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    },
+    {
+      "id": "dry-U10",
+      "kind": "request",
+      "points": 186,
+      "report_vg_mv": [
+        -1110,
+        -1480,
+        -1850
+      ],
+      "sequence": 3,
+      "state": "31285811dfc64dc2092aac23c631eaa9bfc83c9ef755b09b9556ec9c4d7bb781",
+      "temp_K": 77,
+      "vb_mv": 0,
+      "vd_mv": -1480,
+      "vg_start_mv": 0,
+      "vg_step_mv": -10,
+      "vs_mv": 0
+    }
+  ],
+  "retrospective_audit": {
+    "covered": true,
+    "id": "dry-U10",
+    "loss": 0.0,
+    "refused": false,
+    "regret": 0.0,
+    "state": "b6243002788e459b05a4c2d1b5793f9cd77ccea36f0c80b7958e5cb426c5ebd1",
+    "truth": "fallback",
+    "wrong": false
+  },
+  "stop": {
+    "answer": "fallback",
+    "interval_ua": [
+      27.12,
+      32.08
+    ],
+    "kind": "stop",
+    "measured_seconds": null,
+    "points": 558,
+    "state": "b6243002788e459b05a4c2d1b5793f9cd77ccea36f0c80b7958e5cb426c5ebd1",
+    "sweeps": 3
+  }
+}

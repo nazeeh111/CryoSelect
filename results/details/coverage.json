@@ -1,0 +1,14 @@
+{
+  "decision": {
+    "all_knots": 18,
+    "all_modes": 22,
+    "covered_knots": 390,
+    "covered_modes": 66
+  },
+  "dense": {
+    "all_knots": 5,
+    "all_modes": 22,
+    "covered_knots": 361,
+    "covered_modes": 66
+  }
+}

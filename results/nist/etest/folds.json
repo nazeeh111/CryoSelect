@@ -1,0 +1,302 @@
+[
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8-8392_3_4",
+      "etest-nfet_01v8-8392_5_6",
+      "etest-nfet_01v8-8392_7_8",
+      "etest-nfet_01v8-8392_9_10"
+    ],
+    "family": "nfet_01v8",
+    "group": "n-0.42x0.15",
+    "id": "etest-nfet_01v8-8392_11_12"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8-8392_11_12",
+      "etest-nfet_01v8-8392_5_6",
+      "etest-nfet_01v8-8392_7_8",
+      "etest-nfet_01v8-8392_9_10"
+    ],
+    "family": "nfet_01v8",
+    "group": "n-1.68x0.15",
+    "id": "etest-nfet_01v8-8392_3_4"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8-8392_11_12",
+      "etest-nfet_01v8-8392_3_4",
+      "etest-nfet_01v8-8392_7_8",
+      "etest-nfet_01v8-8392_9_10"
+    ],
+    "family": "nfet_01v8",
+    "group": "n-7x8",
+    "id": "etest-nfet_01v8-8392_5_6"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8-8392_11_12",
+      "etest-nfet_01v8-8392_3_4",
+      "etest-nfet_01v8-8392_5_6",
+      "etest-nfet_01v8-8392_9_10"
+    ],
+    "family": "nfet_01v8",
+    "group": "n-7x0.15",
+    "id": "etest-nfet_01v8-8392_7_8"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8-8392_11_12",
+      "etest-nfet_01v8-8392_3_4",
+      "etest-nfet_01v8-8392_5_6",
+      "etest-nfet_01v8-8392_7_8"
+    ],
+    "family": "nfet_01v8",
+    "group": "n-0.42x8",
+    "id": "etest-nfet_01v8-8392_9_10"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8_lvt-8391_3_4",
+      "etest-nfet_01v8_lvt-8391_5_6",
+      "etest-nfet_01v8_lvt-8391_7_8",
+      "etest-nfet_01v8_lvt-8391_9_10"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.84x0.15",
+    "id": "etest-nfet_01v8_lvt-8391_11_12"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8_lvt-8391_11_12",
+      "etest-nfet_01v8_lvt-8391_5_6",
+      "etest-nfet_01v8_lvt-8391_7_8",
+      "etest-nfet_01v8_lvt-8391_9_10"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x8",
+    "id": "etest-nfet_01v8_lvt-8391_3_4"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8_lvt-8391_11_12",
+      "etest-nfet_01v8_lvt-8391_3_4",
+      "etest-nfet_01v8_lvt-8391_7_8",
+      "etest-nfet_01v8_lvt-8391_9_10"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x0.15",
+    "id": "etest-nfet_01v8_lvt-8391_5_6"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8_lvt-8391_11_12",
+      "etest-nfet_01v8_lvt-8391_3_4",
+      "etest-nfet_01v8_lvt-8391_5_6",
+      "etest-nfet_01v8_lvt-8391_9_10"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x1",
+    "id": "etest-nfet_01v8_lvt-8391_7_8"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-nfet_01v8_lvt-8391_11_12",
+      "etest-nfet_01v8_lvt-8391_3_4",
+      "etest-nfet_01v8_lvt-8391_5_6",
+      "etest-nfet_01v8_lvt-8391_7_8"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x0.15",
+    "id": "etest-nfet_01v8_lvt-8391_9_10"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8-8397_12_11",
+      "etest-pfet_01v8-8397_4_3",
+      "etest-pfet_01v8-8397_6_5",
+      "etest-pfet_01v8-8397_8_7"
+    ],
+    "family": "pfet_01v8",
+    "group": "p-0.42x8",
+    "id": "etest-pfet_01v8-8397_10_9"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8-8397_10_9",
+      "etest-pfet_01v8-8397_4_3",
+      "etest-pfet_01v8-8397_6_5",
+      "etest-pfet_01v8-8397_8_7"
+    ],
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.15",
+    "id": "etest-pfet_01v8-8397_12_11"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8-8397_10_9",
+      "etest-pfet_01v8-8397_12_11",
+      "etest-pfet_01v8-8397_6_5",
+      "etest-pfet_01v8-8397_8_7"
+    ],
+    "family": "pfet_01v8",
+    "group": "p-1.68x0.15",
+    "id": "etest-pfet_01v8-8397_4_3"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8-8397_10_9",
+      "etest-pfet_01v8-8397_12_11",
+      "etest-pfet_01v8-8397_4_3",
+      "etest-pfet_01v8-8397_8_7"
+    ],
+    "family": "pfet_01v8",
+    "group": "p-7x8",
+    "id": "etest-pfet_01v8-8397_6_5"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8-8397_10_9",
+      "etest-pfet_01v8-8397_12_11",
+      "etest-pfet_01v8-8397_4_3",
+      "etest-pfet_01v8-8397_6_5"
+    ],
+    "family": "pfet_01v8",
+    "group": "p-7x0.15",
+    "id": "etest-pfet_01v8-8397_8_7"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_hvt-8394_12_11",
+      "etest-pfet_01v8_hvt-8394_4_3",
+      "etest-pfet_01v8_hvt-8394_6_5",
+      "etest-pfet_01v8_hvt-8394_8_7"
+    ],
+    "family": "pfet_01v8_hvt",
+    "group": "p-0.42x8",
+    "id": "etest-pfet_01v8_hvt-8394_10_9"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_hvt-8394_10_9",
+      "etest-pfet_01v8_hvt-8394_4_3",
+      "etest-pfet_01v8_hvt-8394_6_5",
+      "etest-pfet_01v8_hvt-8394_8_7"
+    ],
+    "family": "pfet_01v8_hvt",
+    "group": "p-0.42x0.15",
+    "id": "etest-pfet_01v8_hvt-8394_12_11"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_hvt-8394_10_9",
+      "etest-pfet_01v8_hvt-8394_12_11",
+      "etest-pfet_01v8_hvt-8394_6_5",
+      "etest-pfet_01v8_hvt-8394_8_7"
+    ],
+    "family": "pfet_01v8_hvt",
+    "group": "p-1.68x0.15",
+    "id": "etest-pfet_01v8_hvt-8394_4_3"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_hvt-8394_10_9",
+      "etest-pfet_01v8_hvt-8394_12_11",
+      "etest-pfet_01v8_hvt-8394_4_3",
+      "etest-pfet_01v8_hvt-8394_8_7"
+    ],
+    "family": "pfet_01v8_hvt",
+    "group": "p-7x8",
+    "id": "etest-pfet_01v8_hvt-8394_6_5"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_hvt-8394_10_9",
+      "etest-pfet_01v8_hvt-8394_12_11",
+      "etest-pfet_01v8_hvt-8394_4_3",
+      "etest-pfet_01v8_hvt-8394_6_5"
+    ],
+    "family": "pfet_01v8_hvt",
+    "group": "p-7x0.15",
+    "id": "etest-pfet_01v8_hvt-8394_8_7"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_lvt-8396_12_11",
+      "etest-pfet_01v8_lvt-8396_4_3",
+      "etest-pfet_01v8_lvt-8396_6_5",
+      "etest-pfet_01v8_lvt-8396_8_7"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x8",
+    "id": "etest-pfet_01v8_lvt-8396_10_9"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_lvt-8396_10_9",
+      "etest-pfet_01v8_lvt-8396_4_3",
+      "etest-pfet_01v8_lvt-8396_6_5",
+      "etest-pfet_01v8_lvt-8396_8_7"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x0.35",
+    "id": "etest-pfet_01v8_lvt-8396_12_11"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_lvt-8396_10_9",
+      "etest-pfet_01v8_lvt-8396_12_11",
+      "etest-pfet_01v8_lvt-8396_6_5",
+      "etest-pfet_01v8_lvt-8396_8_7"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-3x1",
+    "id": "etest-pfet_01v8_lvt-8396_4_3"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_lvt-8396_10_9",
+      "etest-pfet_01v8_lvt-8396_12_11",
+      "etest-pfet_01v8_lvt-8396_4_3",
+      "etest-pfet_01v8_lvt-8396_8_7"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x8",
+    "id": "etest-pfet_01v8_lvt-8396_6_5"
+  },
+  {
+    "consistent_donors": 4,
+    "eligible": [
+      "etest-pfet_01v8_lvt-8396_10_9",
+      "etest-pfet_01v8_lvt-8396_12_11",
+      "etest-pfet_01v8_lvt-8396_4_3",
+      "etest-pfet_01v8_lvt-8396_6_5"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x0.35",
+    "id": "etest-pfet_01v8_lvt-8396_8_7"
+  }
+]

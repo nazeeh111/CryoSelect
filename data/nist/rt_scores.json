@@ -1,0 +1,30 @@
+[
+  {
+    "bottleneck": 3,
+    "id": "rt-nfet_01v8-W0u36_L0u15",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 77.503
+  },
+  {
+    "bottleneck": 3,
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 83.972
+  },
+  {
+    "bottleneck": 3,
+    "id": "rt-pfet_01v8-W0u42_L0u15",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 21.892
+  },
+  {
+    "bottleneck": 3,
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35",
+    "n_sealed": 7,
+    "n_swept": 637,
+    "reference_ua": 19.186
+  }
+]

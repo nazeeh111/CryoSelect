@@ -1,0 +1,414 @@
+[
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06",
+      "U07",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.6x0.15",
+    "id": "U01"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U03",
+      "U04",
+      "U05",
+      "U06",
+      "U07",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-7x0.19",
+    "id": "U02"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U02",
+      "U04",
+      "U05",
+      "U06",
+      "U07",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.6x0.25",
+    "id": "U03"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U02",
+      "U03",
+      "U05",
+      "U06",
+      "U07",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-100x100",
+    "id": "U04"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U06",
+      "U07",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.6x1",
+    "id": "U05"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U07",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-3x1",
+    "id": "U06"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06",
+      "U08"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.64x20",
+    "id": "U07"
+  },
+  {
+    "consistent_donors": 7,
+    "eligible": [
+      "U01",
+      "U02",
+      "U03",
+      "U04",
+      "U05",
+      "U06",
+      "U07"
+    ],
+    "family": "nfet_01v8_lvt",
+    "group": "n-1.6x8",
+    "id": "U08"
+  },
+  {
+    "consistent_donors": 12,
+    "eligible": [
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-1.6x0.35",
+    "id": "U09"
+  },
+  {
+    "consistent_donors": 12,
+    "eligible": [
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-1.6x0.35",
+    "id": "U10"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.84x0.5",
+    "id": "U11"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x0.35",
+    "id": "U12"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x0.35",
+    "id": "U13"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x0.5",
+    "id": "U14"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.55x0.5",
+    "id": "U15"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.64x0.5",
+    "id": "U16"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U18",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x2",
+    "id": "U17"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U19",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x4",
+    "id": "U18"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U20",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.84x8",
+    "id": "U19"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U21",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-1.6x8",
+    "id": "U20"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U22"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-5x8",
+    "id": "U21"
+  },
+  {
+    "consistent_donors": 13,
+    "eligible": [
+      "U09",
+      "U10",
+      "U11",
+      "U12",
+      "U13",
+      "U14",
+      "U15",
+      "U16",
+      "U17",
+      "U18",
+      "U19",
+      "U20",
+      "U21"
+    ],
+    "family": "pfet_01v8_lvt",
+    "group": "p-7x8",
+    "id": "U22"
+  }
+]

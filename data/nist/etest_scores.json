@@ -1,0 +1,177 @@
+[
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 135.45
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 564.53
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 172.89
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 2517.9
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 9.3327
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 299.45
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 207.05
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 2625.5
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 56.177
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "n_sealed": 7,
+    "n_swept": 511,
+    "reference_ua": 144.62
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": -1.48e-06
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 16.928
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 46.44
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": -1.2e-07
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 140.632
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": -0.0
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 1.8476
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 1.56192
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 8e-08
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 5.7712
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 0.00087596
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 15.785
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 0.124464
+  },
+  {
+    "bottleneck": 1,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 0.0065548
+  },
+  {
+    "bottleneck": 3,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "n_sealed": 9,
+    "n_swept": 657,
+    "reference_ua": 336.89
+  }
+]

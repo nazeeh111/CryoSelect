@@ -1,0 +1,2802 @@
+[
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      623.138514,
+      144.71398,
+      93.642205
+    ],
+    "capacity_ua": 214.963092,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.407e-09,
+    "max_probe_error_ua": 1.763e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      807.868852,
+      428.361858,
+      269.033259
+    ],
+    "capacity_ua": 88.2176471,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_11_12",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.646e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 327.9,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 369.9647059,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 327.9,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      75.353155,
+      36.91763,
+      24.447598
+    ],
+    "capacity_ua": 856.0240002,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.687e-09,
+    "max_probe_error_ua": 3.861e-08,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 327.9,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 327.9,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 327.9,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      75.732077,
+      42.221805,
+      33.667515
+    ],
+    "capacity_ua": 369.9647059,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      195.243852,
+      108.323625,
+      77.286935
+    ],
+    "capacity_ua": 265.0681266,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.514e-10,
+    "max_probe_error_ua": 4.653e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      579.560011,
+      244.237371,
+      157.519479
+    ],
+    "capacity_ua": 111.7058824,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.692e-09,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1451.4,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 0.0,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1638.3941176,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 4.706e-08,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1451.4,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 0.0,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      15.493427,
+      7.958881,
+      5.354807
+    ],
+    "capacity_ua": 3960.1987129,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.121e-09,
+    "max_probe_error_ua": 3.603e-08,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1451.4,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 0.0,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1451.4,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 0.0,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1451.4,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 0.0,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      15.752993,
+      9.443069,
+      7.717902
+    ],
+    "capacity_ua": 1638.3941176,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_7_8",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.263e-14,
+    "max_probe_error_ua": 4.706e-08,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1696.50159,
+      1583.226359,
+      1471.229606
+    ],
+    "capacity_ua": 6.0411765,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.901e-10,
+    "max_probe_error_ua": 4.117e-11,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1698.825503,
+      1589.481947,
+      1480.263158
+    ],
+    "capacity_ua": 2.7,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.844e-11,
+    "max_probe_error_ua": 3.333e-11,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1696.50159,
+      1583.226359,
+      1471.229606
+    ],
+    "capacity_ua": 6.0411765,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.901e-10,
+    "max_probe_error_ua": 4.117e-11,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1676.175043,
+      1462.942701,
+      1179.285031
+    ],
+    "capacity_ua": 13.9688128,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.007e-10,
+    "max_probe_error_ua": 4.584e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1696.50159,
+      1583.226359,
+      1471.229606
+    ],
+    "capacity_ua": 6.0411765,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.901e-10,
+    "max_probe_error_ua": 4.117e-11,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1696.50159,
+      1583.226359,
+      1471.229606
+    ],
+    "capacity_ua": 6.0411765,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.901e-10,
+    "max_probe_error_ua": 4.117e-11,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1696.50159,
+      1583.226359,
+      1471.229606
+    ],
+    "capacity_ua": 6.0411765,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.901e-10,
+    "max_probe_error_ua": 4.117e-11,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1696.50159,
+      1583.226359,
+      1471.229606
+    ],
+    "capacity_ua": 6.0411765,
+    "converged": true,
+    "id": "etest-nfet_01v8-8392_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.901e-10,
+    "max_probe_error_ua": 4.117e-11,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      235.2,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 170.2,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      153.731064,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 195.1647059,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 9.482e-10,
+    "max_probe_error_ua": 3.53e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      235.2,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 170.2,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      103.488061,
+      58.432532,
+      40.846706
+    ],
+    "capacity_ua": 510.7099254,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 4.874e-10,
+    "max_probe_error_ua": 2.826e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      235.2,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 170.2,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      235.2,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 170.2,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      235.2,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 170.2,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.842e-14,
+    "max_probe_error_ua": 2.842e-14,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      153.731064,
+      74.577395,
+      63.757438
+    ],
+    "capacity_ua": 195.1647059,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_11_12",
+    "load_choice": "single",
+    "max_kcl_error_ua": 9.482e-10,
+    "max_probe_error_ua": 3.53e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      520.0,
+      174.4,
+      99.075297
+    ],
+    "capacity_ua": 107.3,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 0.0,
+    "max_probe_error_ua": 1.421e-14,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      285.358255,
+      119.142753,
+      99.075297
+    ],
+    "capacity_ua": 136.8352941,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.181e-10,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      520.0,
+      174.4,
+      99.075297
+    ],
+    "capacity_ua": 107.3,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 0.0,
+    "max_probe_error_ua": 1.421e-14,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      124.099254,
+      78.568914,
+      58.433738
+    ],
+    "capacity_ua": 356.1050743,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 7.064e-10,
+    "max_probe_error_ua": 4.605e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      520.0,
+      174.4,
+      99.075297
+    ],
+    "capacity_ua": 107.3,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 0.0,
+    "max_probe_error_ua": 1.421e-14,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      520.0,
+      174.4,
+      99.075297
+    ],
+    "capacity_ua": 107.3,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 0.0,
+    "max_probe_error_ua": 1.421e-14,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      520.0,
+      174.4,
+      99.075297
+    ],
+    "capacity_ua": 107.3,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 0.0,
+    "max_probe_error_ua": 1.421e-14,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      285.358255,
+      119.142753,
+      99.075297
+    ],
+    "capacity_ua": 136.8352941,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_3_4",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.181e-10,
+    "max_probe_error_ua": 3.529e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1562.1,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.274e-13,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1778.0764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.353e-08,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1562.1,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.274e-13,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      11.220775,
+      6.481705,
+      4.557046
+    ],
+    "capacity_ua": 4680.5590943,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.917e-09,
+    "max_probe_error_ua": 3e-08,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1562.1,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.274e-13,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1562.1,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.274e-13,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1562.1,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.274e-13,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      11.949652,
+      8.33673,
+      7.173144
+    ],
+    "capacity_ua": 1778.0764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_5_6",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.421e-14,
+    "max_probe_error_ua": 2.353e-08,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      790.334243,
+      341.496945,
+      225.493991
+    ],
+    "capacity_ua": 90.2257597,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 6.596e-10,
+    "max_probe_error_ua": 1.159e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1148.161371,
+      872.637966,
+      705.607254
+    ],
+    "capacity_ua": 37.6764706,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_7_8",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.521e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      345.288675,
+      132.509981,
+      90.885822
+    ],
+    "capacity_ua": 223.0823645,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "single",
+    "max_kcl_error_ua": 2.636e-09,
+    "max_probe_error_ua": 4.2e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      677.278987,
+      368.60489,
+      238.099762
+    ],
+    "capacity_ua": 92.9235294,
+    "converged": true,
+    "id": "etest-nfet_01v8_lvt-8391_9_10",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 9.48e-10,
+    "max_probe_error_ua": 1.765e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1787.259953
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.052e-13,
+    "max_probe_error_ua": 4.118e-12,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1787.29038
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.651e-14,
+    "max_probe_error_ua": 3.332e-13,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1787.29038
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.651e-14,
+    "max_probe_error_ua": 3.332e-13,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1799.923149,
+      1790.420677
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 7.133e-13,
+    "max_probe_error_ua": 2e-12,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1787.259953
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.052e-13,
+    "max_probe_error_ua": 4.118e-12,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1787.259953
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.052e-13,
+    "max_probe_error_ua": 4.118e-12,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1787.29038
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.651e-14,
+    "max_probe_error_ua": 3.332e-13,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1787.259953
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.052e-13,
+    "max_probe_error_ua": 4.118e-12,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1700.465735,
+      1384.235727,
+      1110.056699
+    ],
+    "capacity_ua": 10.3058824,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.083e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1700.251889,
+      1389.842141,
+      1121.883657
+    ],
+    "capacity_ua": 7.5555556,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.151e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1700.251889,
+      1389.842141,
+      1121.883657
+    ],
+    "capacity_ua": 7.5555556,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.151e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1799.999989,
+      1691.451983,
+      1365.945068
+    ],
+    "capacity_ua": 2.7e-06,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.088e-10,
+    "max_probe_error_ua": 3.028e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1700.465735,
+      1384.235727,
+      1110.056699
+    ],
+    "capacity_ua": 10.3058824,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.083e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1700.465735,
+      1384.235727,
+      1110.056699
+    ],
+    "capacity_ua": 10.3058824,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.083e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1700.251889,
+      1389.842141,
+      1121.883657
+    ],
+    "capacity_ua": 7.5555556,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.151e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1700.465735,
+      1384.235727,
+      1110.056699
+    ],
+    "capacity_ua": 10.3058824,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.083e-10,
+    "max_probe_error_ua": 2.353e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1532.698035,
+      801.322691,
+      462.327473
+    ],
+    "capacity_ua": 46.8941176,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.066e-09,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1530.612245,
+      839.20431,
+      528.306809
+    ],
+    "capacity_ua": 30.0888889,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.307e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1530.612245,
+      839.20431,
+      528.306809
+    ],
+    "capacity_ua": 30.0888889,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.307e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1388.071243,
+      362.143866
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.727e-09,
+    "max_probe_error_ua": 2.722e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1532.698035,
+      801.322691,
+      462.327473
+    ],
+    "capacity_ua": 46.8941176,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.066e-09,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1532.698035,
+      801.322691,
+      462.327473
+    ],
+    "capacity_ua": 46.8941176,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.066e-09,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1530.612245,
+      839.20431,
+      528.306809
+    ],
+    "capacity_ua": 30.0888889,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.307e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1532.698035,
+      801.322691,
+      462.327473
+    ],
+    "capacity_ua": 46.8941176,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.066e-09,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1797.16,
+      1653.435115
+    ],
+    "capacity_ua": 0.2366667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.066e-14,
+    "max_probe_error_ua": 8.882e-16,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1797.164474,
+      1658.476658
+    ],
+    "capacity_ua": 0.0788889,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.177e-11,
+    "max_probe_error_ua": 3.333e-11,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1797.164474,
+      1658.476658
+    ],
+    "capacity_ua": 0.0788889,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.177e-11,
+    "max_probe_error_ua": 3.333e-11,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1800.0,
+      1680.869747
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.852e-12,
+    "max_probe_error_ua": 4.495e-11,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1797.16,
+      1653.435115
+    ],
+    "capacity_ua": 0.2366667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.066e-14,
+    "max_probe_error_ua": 8.882e-16,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1797.16,
+      1653.435115
+    ],
+    "capacity_ua": 0.2366667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.066e-14,
+    "max_probe_error_ua": 8.882e-16,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1797.164474,
+      1658.476658
+    ],
+    "capacity_ua": 0.0788889,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.177e-11,
+    "max_probe_error_ua": 3.333e-11,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1797.16,
+      1653.435115
+    ],
+    "capacity_ua": 0.2366667,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.066e-14,
+    "max_probe_error_ua": 8.882e-16,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      170.406459,
+      55.178373
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.519e-09,
+    "max_probe_error_ua": 1.887e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1199.716416,
+      192.002133,
+      67.385445
+    ],
+    "capacity_ua": 177.2729412,
+    "converged": true,
+    "id": "etest-pfet_01v8-8397_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 3.247e-09,
+    "max_probe_error_ua": 4.118e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1788.842007
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.542e-14,
+    "max_probe_error_ua": 4.706e-12,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1788.869258
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.281e-13,
+    "max_probe_error_ua": 3.335e-13,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1788.869258
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.281e-13,
+    "max_probe_error_ua": 3.335e-13,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1800.0,
+      1791.965114
+    ],
+    "capacity_ua": -0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.182e-12,
+    "max_probe_error_ua": 4.288e-12,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1788.842007
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.542e-14,
+    "max_probe_error_ua": 4.706e-12,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1788.842007
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.542e-14,
+    "max_probe_error_ua": 4.706e-12,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1788.869258
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.281e-13,
+    "max_probe_error_ua": 3.335e-13,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1788.842007
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.542e-14,
+    "max_probe_error_ua": 4.706e-12,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1788.860286,
+      1533.659731,
+      1243.428571
+    ],
+    "capacity_ua": 2.2588235,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.35e-10,
+    "max_probe_error_ua": 4.118e-11,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1788.869258,
+      1537.585421,
+      1256.203474
+    ],
+    "capacity_ua": 2.1777778,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.187e-10,
+    "max_probe_error_ua": 1.111e-11,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1788.869258,
+      1537.585421,
+      1256.203474
+    ],
+    "capacity_ua": 2.1777778,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.187e-10,
+    "max_probe_error_ua": 1.111e-11,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1726.914914,
+      1441.699267
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.449e-10,
+    "max_probe_error_ua": 2.38e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1788.860286,
+      1533.659731,
+      1243.428571
+    ],
+    "capacity_ua": 2.2588235,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.35e-10,
+    "max_probe_error_ua": 4.118e-11,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1788.860286,
+      1533.659731,
+      1243.428571
+    ],
+    "capacity_ua": 2.2588235,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.35e-10,
+    "max_probe_error_ua": 4.118e-11,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1788.869258,
+      1537.585421,
+      1256.203474
+    ],
+    "capacity_ua": 2.1777778,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.187e-10,
+    "max_probe_error_ua": 1.111e-11,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1788.860286,
+      1533.659731,
+      1243.428571
+    ],
+    "capacity_ua": 2.2588235,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.35e-10,
+    "max_probe_error_ua": 4.118e-11,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1790.442727,
+      1078.787879,
+      583.760524
+    ],
+    "capacity_ua": 1.9529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.634e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1790.450928,
+      1113.861386,
+      666.776424
+    ],
+    "capacity_ua": 1.8666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.983e-10,
+    "max_probe_error_ua": 4.444e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1790.450928,
+      1113.861386,
+      666.776424
+    ],
+    "capacity_ua": 1.8666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.983e-10,
+    "max_probe_error_ua": 4.444e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1527.454348,
+      451.341763
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.296e-10,
+    "max_probe_error_ua": 4.296e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1790.442727,
+      1078.787879,
+      583.760524
+    ],
+    "capacity_ua": 1.9529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.634e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1790.442727,
+      1078.787879,
+      583.760524
+    ],
+    "capacity_ua": 1.9529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.634e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1790.450928,
+      1113.861386,
+      666.776424
+    ],
+    "capacity_ua": 1.8666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.983e-10,
+    "max_probe_error_ua": 4.444e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1790.442727,
+      1078.787879,
+      583.760524
+    ],
+    "capacity_ua": 1.9529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.634e-10,
+    "max_probe_error_ua": 2.941e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1694.090701
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 6.245e-12,
+    "max_probe_error_ua": 5.885e-12,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1697.401509
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.863e-12,
+    "max_probe_error_ua": 4.445e-12,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1697.401509
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.863e-12,
+    "max_probe_error_ua": 4.445e-12,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1800.0,
+      1710.654128
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.342e-11,
+    "max_probe_error_ua": 2.958e-11,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1694.090701
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 6.245e-12,
+    "max_probe_error_ua": 5.885e-12,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1694.090701
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 6.245e-12,
+    "max_probe_error_ua": 5.885e-12,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1798.00222,
+      1697.401509
+    ],
+    "capacity_ua": 0.0555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.863e-12,
+    "max_probe_error_ua": 4.445e-12,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1798.0,
+      1694.090701
+    ],
+    "capacity_ua": 0.1666667,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 6.245e-12,
+    "max_probe_error_ua": 5.885e-12,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1763.938206,
+      355.481342,
+      76.765609
+    ],
+    "capacity_ua": 7.1529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.793e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1763.937282,
+      499.876574,
+      213.968724
+    ],
+    "capacity_ua": 7.1555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.453e-10,
+    "max_probe_error_ua": 4.445e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1763.937282,
+      499.876574,
+      213.968724
+    ],
+    "capacity_ua": 7.1555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.453e-10,
+    "max_probe_error_ua": 4.445e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      668.891624,
+      64.068746
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.7e-10,
+    "max_probe_error_ua": 1.155e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1763.938206,
+      355.481342,
+      76.765609
+    ],
+    "capacity_ua": 7.1529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.793e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1763.938206,
+      355.481342,
+      76.765609
+    ],
+    "capacity_ua": 7.1529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.793e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1763.937282,
+      499.876574,
+      213.968724
+    ],
+    "capacity_ua": 7.1555556,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 5.453e-10,
+    "max_probe_error_ua": 4.445e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1763.938206,
+      355.481342,
+      76.765609
+    ],
+    "capacity_ua": 7.1529412,
+    "converged": true,
+    "id": "etest-pfet_01v8_hvt-8394_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.793e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1788.842007,
+      1745.437873
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.608e-12,
+    "max_probe_error_ua": 3.53e-12,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1788.869258,
+      1745.689655
+    ],
+    "capacity_ua": 0.3111111,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.043e-12,
+    "max_probe_error_ua": 3.333e-12,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1788.869258,
+      1745.689655
+    ],
+    "capacity_ua": 0.3111111,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.043e-12,
+    "max_probe_error_ua": 3.333e-12,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1793.430457,
+      1766.410573
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.779e-11,
+    "max_probe_error_ua": 1.86e-12,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1788.842007,
+      1745.437873
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.608e-12,
+    "max_probe_error_ua": 3.53e-12,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1788.842007,
+      1745.437873
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.608e-12,
+    "max_probe_error_ua": 3.53e-12,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1788.869258,
+      1745.689655
+    ],
+    "capacity_ua": 0.3111111,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.043e-12,
+    "max_probe_error_ua": 3.333e-12,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1788.842007,
+      1745.437873
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_10_9",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.608e-12,
+    "max_probe_error_ua": 3.53e-12,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1645.620047,
+      1386.402058,
+      1141.399328
+    ],
+    "capacity_ua": 9.3764706,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.216e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1645.004062,
+      1390.796703,
+      1151.222285
+    ],
+    "capacity_ua": 7.0444444,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.432e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1645.004062,
+      1390.796703,
+      1151.222285
+    ],
+    "capacity_ua": 7.0444444,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.432e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1798.916136,
+      1691.503258,
+      1408.305784
+    ],
+    "capacity_ua": 0.2709659,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.817e-10,
+    "max_probe_error_ua": 2.591e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1645.620047,
+      1386.402058,
+      1141.399328
+    ],
+    "capacity_ua": 9.3764706,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.216e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1645.620047,
+      1386.402058,
+      1141.399328
+    ],
+    "capacity_ua": 9.3764706,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.216e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1645.004062,
+      1390.796703,
+      1151.222285
+    ],
+    "capacity_ua": 7.0444444,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.432e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1645.620047,
+      1386.402058,
+      1141.399328
+    ],
+    "capacity_ua": 9.3764706,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_12_11",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.216e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1081.809672,
+      592.895667
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.249e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1123.751387,
+      667.435728
+    ],
+    "capacity_ua": 0.3888889,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.06e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1123.751387,
+      667.435728
+    ],
+    "capacity_ua": 0.3888889,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.06e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1427.701997,
+      441.777361
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 3.042e-09,
+    "max_probe_error_ua": 4.331e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1081.809672,
+      592.895667
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.249e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1081.809672,
+      592.895667
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.249e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1123.751387,
+      667.435728
+    ],
+    "capacity_ua": 0.3888889,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.06e-10,
+    "max_probe_error_ua": 3.333e-10,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1081.809672,
+      592.895667
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_4_3",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.249e-10,
+    "max_probe_error_ua": 3.529e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1585.357299,
+      1081.751358
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.113e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1595.744681,
+      1133.818589
+    ],
+    "capacity_ua": 0.3888889,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.85e-10,
+    "max_probe_error_ua": 4.444e-11,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1595.744681,
+      1133.818589
+    ],
+    "capacity_ua": 0.3888889,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.85e-10,
+    "max_probe_error_ua": 4.444e-11,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1800.0,
+      1648.46447,
+      973.982609
+    ],
+    "capacity_ua": 0.0,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 4.685e-10,
+    "max_probe_error_ua": 4.649e-10,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1585.357299,
+      1081.751358
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.113e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1585.357299,
+      1081.751358
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.113e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      1798.00222,
+      1595.744681,
+      1133.818589
+    ],
+    "capacity_ua": 0.3888889,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.85e-10,
+    "max_probe_error_ua": 4.444e-11,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      1798.0,
+      1585.357299,
+      1081.751358
+    ],
+    "capacity_ua": 0.5,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_6_5",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 2.113e-10,
+    "max_probe_error_ua": 4.706e-10,
+    "method": "dense"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "grid"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "high-first"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "fixed-trained"
+  },
+  {
+    "abs_vout_mv": [
+      1797.867134,
+      126.149737,
+      55.9904
+    ],
+    "capacity_ua": 0.5332164,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "fallback",
+    "max_kcl_error_ua": 1.668e-09,
+    "max_probe_error_ua": 4.041e-09,
+    "method": "elr"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "elr-guarded"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "uncertainty"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "decision"
+  },
+  {
+    "abs_vout_mv": [
+      824.663046,
+      157.309107,
+      75.834176
+    ],
+    "capacity_ua": 206.2294118,
+    "converged": true,
+    "id": "etest-pfet_01v8_lvt-8396_8_7",
+    "load_choice": "single",
+    "max_kcl_error_ua": 1.011e-09,
+    "max_probe_error_ua": 4.706e-09,
+    "method": "dense"
+  }
+]

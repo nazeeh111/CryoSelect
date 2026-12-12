@@ -1,0 +1,30 @@
+[
+  {
+    "consistent_donors": 0,
+    "eligible": [],
+    "family": "nfet_01v8",
+    "group": "n-0.36x0.15",
+    "id": "rt-nfet_01v8-W0u36_L0u15"
+  },
+  {
+    "consistent_donors": 0,
+    "eligible": [],
+    "family": "nfet_01v8_lvt",
+    "group": "n-0.42x0.15",
+    "id": "rt-nfet_01v8_lvt-W0u42_L0u15"
+  },
+  {
+    "consistent_donors": 0,
+    "eligible": [],
+    "family": "pfet_01v8",
+    "group": "p-0.42x0.15",
+    "id": "rt-pfet_01v8-W0u42_L0u15"
+  },
+  {
+    "consistent_donors": 0,
+    "eligible": [],
+    "family": "pfet_01v8_lvt",
+    "group": "p-0.42x0.35",
+    "id": "rt-pfet_01v8_lvt-W0u42_L0u35"
+  }
+]

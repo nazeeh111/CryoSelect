@@ -1,0 +1,27 @@
+Three DC loads and compliance probes
+.include late4.inc
+.options reltol=1e-8 abstol=1e-14 vntol=1e-10
+Vrail rail 0 1.8
+Vg0 g0 0 1.2
+R0 rail y0 16000
+X0 y0 g0 0 CELL
+Vtest0 test0 0 1.4
+Xtest0 test0 g0 0 CELL
+Vg1 g1 0 1.5
+R1 rail y1 16000
+X1 y1 g1 0 CELL
+Vtest1 test1 0 0.6
+Xtest1 test1 g1 0 CELL
+Vg2 g2 0 1.8
+R2 rail y2 16000
+X2 y2 g2 0 CELL
+Vtest2 test2 0 0.2
+Xtest2 test2 g2 0 CELL
+.control
+set wr_singlescale
+set numdgt=15
+op
+wrdata op.dat v(y0) i(vtest0) v(y1) i(vtest1) v(y2) i(vtest2)
+quit
+.endc
+.end
