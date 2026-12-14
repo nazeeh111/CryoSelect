@@ -11,6 +11,49 @@ All current values are sign-corrected µA. At 100 µA demand the three modes mus
 
 The labels use zero-body output sweeps, acquired along the other axis on the same device. Each gate's actual drain-current reading at its specified limit is divided by its required fraction. The minimum of the three is the scalar reference. There is no interpolation, train/test row split or averaging across studies. Acquisition is simulated by revealing whole archive columns once. The bounded methods retain the three gate readings, rounded to 0.1 µA, in the order model. Other values do not constrain it. Every point delivered by the archive sweep is charged. Full transfer data additionally supply the extraction baseline. A shorter three-reading laboratory sweep is a separate, untested protocol.
 
+## Decimal inputs
+
+`python3 -m cryoselect plan` reads the supplied JSON numbers as exact
+decimal values, using the [JSON decoder's numeric hooks](https://docs.python.org/3/library/json.html)
+and [rational arithmetic](https://docs.python.org/3/library/fractions.html).
+It compares the lower bound to the inclusive target and the upper bound
+to the strict shortfall condition **before** formatting either endpoint.
+No epsilon is added. A client that already rounded a number before
+sending it cannot recover discarded digits.
+
+- `interval_ua_exact` and `target_ua_exact` contain integers or fractions
+  written as strings. The two endpoints are null for inconsistent data.
+- `interval_ua` keeps numeric endpoints, rounded outward for display.
+  The displayed interval can include a boundary that the exact interval
+  misses. Use the exact fields and status for comparisons.
+- `screened` and `polarity` require reports on the signed 0.1 µA grid.
+  An off-grid number is rejected even when it would round to a valid tenth.
+  An expired budget does not prove a full-menu refusal. Check
+  `proved_full_menu_refusal` to distinguish the two cases.
+
+For screening, write the absolute and relative allowances as $a$ and $r$.
+At a feasible current $x$, the highest compatible signed reading is
+$(x+a)/(1-r)$ rounded down to a tenth. The lowest is $(x-a)/(1+r)$
+rounded up when $x\ge a$, and $(x-a)/(1-r)$ rounded up otherwise.
+Clip both to the signed cap. These are the two end reports in the
+[completion argument](full-verdict.md). The packaged custom planner
+checks their feasibility using the original order propagation.
+
+For a custom job, omit `spec.available` to use all drain knots. A restriction
+must be a nonempty, strictly increasing list of integer knots. Empty arrays,
+nulls, booleans and numeric placeholders are rejected. Use the budget to
+limit requests to the existing transcript. Earlier custom inputs with
+`"available": []` can omit that field to retain the old full-menu behavior.
+
+The uncertainty order compares squared widths as fractions, including
+widths measured from zero. Only an exact tie uses the central-index and
+lower-bias preferences.
+
+This path is specific to custom JSON jobs. The eight files hashed by
+the historical blind protocol and the released cohort replays remain
+unchanged. The independent integer checker uses a finer internal grid of
+1/200 µA for the original bands.
+
 ## Instrument and model assumptions
 
 The absolute allowance of 0.25 µA covers a chosen 0.10 µA instrument term, 0.05 µA rounding and 0.10 µA mismatch allowance. The relative term is 0.05 of reported magnitude, partitioned as 0.01 gain and 0.04 discrepancy. These decompositions are scenarios. The 77 K study reports a noise floor of 100 nA. That does not establish a simultaneous bound for either study. No trace is treated as Gaussian or independent. Correlated offsets are permitted within the bands. Current is bounded by 10 mA. Reverse-biased polarity, body effects, geometry extrapolation, temperature drift, self-heating and sweep hysteresis require separate data. A violation can trigger an empty set or remain undetected. No confidence coefficient is assigned to these bounds.
