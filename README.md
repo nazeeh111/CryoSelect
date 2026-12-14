@@ -39,7 +39,7 @@ The [order proof](docs/bound.md) gives a three-sweep worst case for three indepe
 
 ## Plan a new measurement
 
-`plan` reads a JSON object on stdin. Use positive voltage magnitudes in mV and three sign-normalized drain currents per column in µA. For pMOS negate the measured signed current. Keep the order of the specified gates. An empty specification uses the 77 K example. The [NIST specification](data/nist/spec.json) restricts the available drain biases. With no training pool the planner tries unresolved direct tests first.
+`plan` reads a JSON object on stdin. Use positive voltage magnitudes in mV and three sign-normalized drain currents per column in µA. For pMOS negate the measured signed current. Keep the order of the specified gates. An empty specification uses the 77 K example. The [NIST specification](data/nist/spec.json) restricts the available drain biases. Omit `spec.available` for the full menu or give a nonempty, strictly increasing array of integer drain knots. Use `"budget": 0` to request no columns on an empty job. With no training pool the planner tries unresolved direct tests first.
 
 ```sh
 echo '{"spec":{},"seen":{"370":[276.2,630.1,884.0]},"budget":3}' | python3 -m cryoselect plan --method screened

@@ -117,6 +117,21 @@ def _choose(spec, seen, box, state, preferred):
     )
 
 
+def _uncertainty(spec, seen, box):
+    """Keep the pooled column widths exact, including the inherited 0.0 floor."""
+
+    def rank(j):
+        total = sum(
+            (Fraction(high[j]) - Fraction(low[j])) ** 2
+            for low, high in zip(box.lower, box.upper, strict=True)
+        )
+        # Twice the distance from the lattice center avoids a fractional tie key.
+        return total, -abs(2 * j - (len(spec.drains) - 1)), -j
+
+    candidates = (spec.drains.index(d) for d in spec.menu if d not in seen)
+    return spec.drains[max(candidates, key=rank)]
+
+
 def decimal_token(token):
     """Decode before binary rounding. Keep a finite display range for JSON clients."""
     value = Decimal(token)
@@ -152,6 +167,10 @@ def plan(stream, method):
         raise ValueError("each seen column must be an array")
     if not isinstance(job.get("spec"), dict):
         raise ValueError("spec must be an object")
+    if "available" in job["spec"]:
+        menu = job["spec"]["available"]
+        if not isinstance(menu, list) or not menu:
+            raise ValueError("spec.available must be a nonempty array. Omit it for all drains.")
     spec = DecimalSpec.load(job["spec"])
     seen = {int(k): v for k, v in job["seen"].items()}
     if any(str(d) not in job["seen"] for d in seen) or len(seen) != len(job["seen"]):
@@ -170,11 +189,12 @@ def plan(stream, method):
         if b.status == "ambiguous" and len(seen) < budget:
             action = _choose(spec, seen, b, state, first)
     elif b.status == "ambiguous" and len(seen) < budget:
-        action = (
-            _choose(spec, seen, b, None, None)
-            if method == "decision"
-            else next_sweep(method, spec, seen)
-        )
+        if method == "decision":
+            action = _choose(spec, seen, b, None, None)
+        elif method == "uncertainty":
+            action = _uncertainty(spec, seen, b)
+        else:
+            action = next_sweep(method, spec, seen)
     result = advice(spec, b, request=action, proved_refusal=state is not None and state.exhausted)
     if result["worst_loss"] is not None:
         # Subtract before display conversion, including a small positive regret.

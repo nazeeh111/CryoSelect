@@ -39,6 +39,16 @@ Clip both to the signed cap. These are the two end reports in the
 [completion argument](full-verdict.md). The packaged custom planner
 checks their feasibility using the original order propagation.
 
+For a custom job, omit `spec.available` to use all drain knots. A restriction
+must be a nonempty, strictly increasing list of integer knots. Empty arrays,
+nulls, booleans and numeric placeholders are rejected. Use the budget to
+limit requests to the existing transcript. Earlier custom inputs with
+`"available": []` can omit that field to retain the old full-menu behavior.
+
+The uncertainty order compares squared widths as fractions, including
+widths measured from zero. Only an exact tie uses the central-index and
+lower-bias preferences.
+
 This path is specific to custom JSON jobs. The eight files hashed by
 the historical blind protocol and the released cohort replays remain
 unchanged. The independent integer checker uses a finer internal grid of

@@ -1,6 +1,8 @@
 """The custom plan has exact decimal semantics and no training pool."""
 
 import json
+import subprocess
+import sys
 import unittest
 from decimal import Decimal
 from fractions import Fraction as F
@@ -61,6 +63,46 @@ class DecimalPlan(unittest.TestCase):
         ]:
             with self.subTest(settings=settings), self.assertRaises(ValueError):
                 ask(settings, data, "screened")
+
+    def test_uncertainty_uses_exact_widths_before_lattice_ties(self):
+        spec = (
+            '{"drains":[100,200,300],"compliance":[100,200,300],'
+            '"cap":99.999999999999999,"target":60,"absolute":0,"relative":0}'
+        )
+        y = "49.999999999999999"
+        seen = '{"200":[' + ",".join([y] * 3) + "]}"
+        self.assertLess(3 * F(y) ** 2, 3 * 50**2)
+        self.assertEqual(ask(spec, seen, "uncertainty", 2)["request_drain_mv"], 300)
+        high = seen[:-1] + ',"300":[55,55,55]}'
+        low = seen[:-1] + ',"100":[40,40,40]}'
+        self.assertEqual(ask(spec, high, "uncertainty", 2)["action"], "fallback")
+        self.assertEqual(ask(spec, low, "uncertainty", 2)["action"], "abstain")
+
+        tie_spec = spec.replace("99.999999999999999", "100")
+        self.assertEqual(ask(tie_spec, "{}", "uncertainty")["request_drain_mv"], 200)
+        tied = ask(tie_spec, seen.replace(y, "50"), "uncertainty", 2)
+        self.assertEqual(tied["request_drain_mv"], 100)
+
+    def test_available_must_not_silently_expand_the_menu(self):
+        command = [sys.executable, "-B", "-S", "-m", "cryoselect", "plan", "--method", "screened"]
+        for menu in (False, None, 0, "", {}, [], True, 370):
+            job = json.dumps({"spec": {"available": menu}, "seen": {}})
+            with self.subTest(menu=menu):
+                process = subprocess.run(
+                    command,
+                    input=job,
+                    text=True,
+                    capture_output=True,
+                )
+                self.assertEqual((process.returncode, process.stdout), (2, ""))
+                self.assertIn("spec.available", process.stderr)
+                self.assertNotIn("Traceback", process.stderr)
+        self.assertEqual(ask("{}", "{}", "screened")["request_drain_mv"], 1480)
+        limited = '{"available":[10,370]}'
+        self.assertEqual(ask(limited, "{}", "screened")["request_drain_mv"], 370)
+        for method in ("decision", "screened", "uncertainty", "direct", "grid"):
+            with self.subTest(method=method):
+                self.assertIn(ask(limited, "{}", method)["request_drain_mv"], (10, 370))
 
     def test_exact_signed_extremes_against_exhaustive_reports(self):
         reports = [F(k, 10) for k in range(-10, 11)]
