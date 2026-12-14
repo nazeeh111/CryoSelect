@@ -47,6 +47,26 @@ echo '{"spec":{},"seen":{"370":[276.2,630.1,884.0]},"budget":3}' | python3 -m cr
 
 The default simultaneous allowance is ±(0.25 µA + 5% of the reported magnitude). Capacity is the minimum of the three boundary currents divided by their required fractions of 0.25, 0.75 and 1. Every feasible surface must agree before a choice is certified. The result reports a capacity interval, worst losses, and an action of `measure`, `single`, `fallback` or `abstain`. A contradiction is a `mismatch`. The screened method uses reports on the signed 0.1 µA grid. A different error model can change the answer. See [loss and evaluation](docs/evaluation.md).
 
+For the archived U01 example above, expect `action` to be `single` and
+`interval_ua_exact` to be `["119669/150", "18569/20"]`. The exact
+limits and `target_ua_exact` are strings in µA. The numeric
+`interval_ua` is a display enclosure. JSON numbers are read as written,
+including scientific notation. Keep the original tokens when passing a
+job between programs.
+
+A synthetic boundary example shows why this matters. With zero error,
+an exact tie at 100 qualifies. A value just below 100 fails. With a
+positive allowance on both sides and no remaining budget, the correct
+action can instead be `abstain`.
+
+```sh
+echo '{"spec":{"absolute":1e-15,"relative":0},"seen":{"370":[25,75,100]},"budget":1}' | python3 -m cryoselect plan
+```
+
+Here the interval straddles 100 and the budget is exhausted. The tiny
+allowance demonstrates arithmetic only. It says nothing about instrument
+resolution. See [decimal inputs and the refusal rule](docs/evaluation.md#decimal-inputs).
+
 ## Reproduce and test
 
 ```sh

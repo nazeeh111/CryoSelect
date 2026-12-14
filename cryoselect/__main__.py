@@ -4,12 +4,15 @@ import argparse
 import json
 import sys
 from dataclasses import replace
+from decimal import InvalidOperation
 from pathlib import Path
 
 from . import completion
 from .benchmark import acquire, benchmark, export, inputs, load_cases, sensitivity, train
-from .core import Spec, advice, bounds, unique_object
-from .policy import METHODS, next_sweep
+from .core import Spec, advice
+from .core import unique_object as unique_object
+from .planning import plan
+from .policy import METHODS
 from .sources import fetch_nist, fetch_uta, inventory_uta, save
 from .spice import card
 from .witness import examples, prove, representative
@@ -36,10 +39,14 @@ def main():
     check.add_argument("--out", type=Path, default=Path(".work/cards"))
     check.add_argument("--spice", action="store_true")
     actions.add_parser("bound", help="exhaust the three-bit hard instance")
-    plan = actions.add_parser(
-        "plan", help="read a custom specification and acquired columns on stdin"
+    plan_parser = actions.add_parser(
+        "plan",
+        help="check an exact decimal job on stdin",
+        description="Read a JSON object with spec and seen, optionally budget and polarity. "
+        "Return a decision, request or abstention. Compare interval_ua_exact with "
+        "target_ua_exact before rounding. See docs/evaluation.md.",
     )
-    plan.add_argument(
+    plan_parser.add_argument(
         "--method",
         choices=("decision", "grid", "direct", "uncertainty", "screened", "polarity"),
         default="decision",
@@ -80,42 +87,10 @@ def main():
     elif args.cmd == "bound":
         emit(prove())
     elif args.cmd == "plan":
-        job = json.load(sys.stdin, object_pairs_hook=unique_object)
-        spec = Spec.load(job["spec"])
-        seen = {int(k): v for k, v in job["seen"].items()}
-        if any(str(d) not in job["seen"] for d in seen) or len(seen) != len(job["seen"]):
-            raise ValueError("expected distinct canonical mV keys")
-        if set(seen) - set(spec.menu):
-            raise ValueError("acquired bias is not in the menu")
-        b = bounds(spec, seen)
-        budget = job.get("budget", len(spec.menu))
-        if type(budget) is not int or not len(seen) <= budget <= len(spec.menu):
-            raise ValueError("invalid budget")
-        action = None
-        state = None
-        if args.method in ("screened", "polarity"):
-            state = completion.inspect(spec, seen)
-            first = (
-                completion.polarity_order(spec, job["polarity"])
-                if args.method == "polarity"
-                else None
-            )
-            if len(seen) < budget:
-                action = completion.choose(spec, seen, state, first=first)
-        elif b.status == "ambiguous" and len(seen) < budget:
-            action = next_sweep(args.method, spec, seen)
-        emit(
-            dict(
-                status=b.status,
-                interval_ua=[b.lo, b.hi],
-                request_drain_mv=action,
-                stop=action is None,
-                **advice(
-                    spec, b, request=action, proved_refusal=state is not None and state.exhausted
-                ),
-                **(state.summary() if state else {}),
-            )
-        )
+        try:
+            emit(plan(sys.stdin, args.method))
+        except (ValueError, KeyError, TypeError, OverflowError, InvalidOperation) as exc:
+            plan_parser.error(str(exc))
     elif args.cmd == "witness":
         cases = load_cases(folder / "uta_inputs.json")
         emit(examples(cases, args.out, args.spice))
